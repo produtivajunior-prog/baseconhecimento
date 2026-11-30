@@ -1,0 +1,1060 @@
+{
+  "titulo": "Perguntas das sabatinas do trainee aprovadas para o banco de questões do PSGP",
+  "origem": "sabatinas",
+  "fonte": "perguntas recorrentes das sabatinas do trainee (25.1 a 26.2)",
+  "descricao": "Temas que se repetiram nas sabatinas do trainee de 25.1 a 26.2 (15 sabatinas, 2.183 perguntas registradas) e que o baralho Anki não cobria ou só definia. As perguntas foram reescritas a partir das melhores versões das planilhas, no nível de quem estuda para o PSGP. As planilhas não ficam no repositório: têm nome e nota dos trainees.",
+  "relatorio": {
+    "nome": "Análise das sabatinas do trainee (25.1 a 26.2)",
+    "url": "https://claude.ai/artifact/Q996ssQrfeY6hKWb3LCdZk"
+  },
+  "revisao": {
+    "status": "aprovado",
+    "por": "produtivajunior@gmail.com",
+    "em": "2026-11-30",
+    "nota": "As 52 perguntas foram aprovadas na coluna Revisão do relatório."
+  },
+  "gabaritos": {
+    "escritosEm": "2026-11-30",
+    "base": "fichas da Biblioteca do Hangar, treinamento de Gestão de Estoque, cards do Anki e literatura de referência",
+    "status": "a validar por quem aplica o PSGP"
+  },
+  "aviso": "Gabarito novo (nov/2026), montado a partir das fichas do Hangar e ainda em validação por quem aplica o PSGP.",
+  "legenda": {
+    "recorrencia": "em quantos semestres e sabatinas o tema apareceu",
+    "notaMedia": "nota média dos avaliadores aos trainees no tema (3 = bom, 2 = médio, 1 = ruim); abaixo de 1,8 = difícil",
+    "fichas": "fichas de src/data/ferramentas.json que sustentam o gabarito"
+  },
+  "temasNovos": [
+    {
+      "area": "gestao-da-producao",
+      "id": "qualidade-e-melhoria-continua",
+      "nome": "Qualidade e melhoria contínua"
+    }
+  ],
+  "cards": [
+    {
+      "id": "q500000001",
+      "n": 1,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Explique o gráfico dente de serra e mostre nele o estoque de segurança, o ponto de pedido e o lead time de reposição. Qual a diferença entre estoque mínimo e estoque de segurança?",
+      "resposta": "O dente de serra mostra o saldo de um item ao longo do tempo (eixo X: tempo; eixo Y: quantidade) no sistema de reposição por ponto de pedido.\n\n• Descidas: o consumo (a inclinação é a demanda). Subidas verticais: a chegada de cada lote Q (ex.: o LEC). O topo do dente é o estoque máximo = ES + Q, e o estoque médio ≈ ES + Q ÷ 2.\n• Estoque de segurança: linha horizontal na base dos dentes. No modelo ideal, o lote chega quando o saldo encosta nela; na prática, demanda acima da média ou atraso fazem o saldo entrar no ES e, se ele zerar, há ruptura.\n• Ponto de pedido: linha horizontal acima do ES, em PP = demanda média diária × LT + ES. Quando a descida cruza essa linha, emite-se o pedido. Se o LT for maior que o intervalo entre pedidos, compara-se o PP com a posição de estoque (saldo + pedidos em aberto).\n• Lead time de reposição: trecho do eixo do tempo entre o cruzamento com o PP (pedido) e a subida vertical (lote disponível). Nele se consome, em média, demanda × LT, que é a distância entre as linhas do PP e do ES.\n\nEstoque mínimo × estoque de segurança:\n• O ES é uma quantidade de proteção contra a variabilidade da demanda e do lead time (ES = z × σ × √LT); não serve ao consumo normal.\n• O estoque mínimo é um nível de controle fixado pela empresa. A literatura clássica brasileira (Dias, Viana) o trata como sinônimo de ES; no sistema máximo-mínimo dos ERPs, porém, o mínimo é o nível que dispara a compra, ou seja, o PP (consumo no lead time + ES), sempre maior que o ES.\n• No projeto, confirme o uso do termo com o cliente e parametrize com ES e PP.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 4
+      },
+      "notaMedia": 2.47,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "lote-economico",
+        "gestao-de-estoque"
+      ]
+    },
+    {
+      "id": "q500000002",
+      "n": 2,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "O que significa trabalhar com nível de serviço alto e como isso afeta o estoque de segurança, os custos e os indicadores de estoque?",
+      "resposta": "Nível de serviço (NS) é a probabilidade de o item estar disponível quando a demanda aparece. Tecnicamente, o z da fórmula do ES dá o nível de serviço de ciclo: a chance de não faltar durante o lead time de cada reposição. Trabalhar com NS alto (ex.: 99%) significa aceitar falta em cerca de 1 a cada 100 ciclos, priorizando disponibilidade em vez de capital.\n\nEstoque de segurança: ES = z × σ × √LT, e o z cresce cada vez mais rápido perto de 100% (90% → 1,28; 95% → 1,65; 99% → 2,33; 99,9% → 3,09). No exemplo do treinamento (σ = 20 un/mês, LT = 0,5 mês), passar de 95% para 99% aumenta o ES em cerca de 40% (de ≈ 23 para ≈ 33 un), e o PP sobe junto (de 73 para 83 un).\n\nCustos:\n• Sobe o custo de manter: capital parado, espaço, seguro, obsolescência e vencimento, porque o ES fica permanentemente no estoque (estoque médio = Q ÷ 2 + ES).\n• Cai o custo de falta: venda e cliente perdidos, compras e fretes emergenciais, paradas de produção.\n• O nível certo é aquele em que o custo de manter a unidade extra de ES se iguala ao custo da falta que ela evita. Por isso não se aplica NS alto a tudo: diferencia-se por classe ABC e criticidade.\n\nIndicadores:\n• Ruptura cai e nível de atendimento sobe.\n• Giro cai e cobertura sobe, pelo estoque médio maior.\n• Exposição à ruptura (dias abaixo do ES) praticamente não muda: o PP sobe junto com o ES, e o saldo continua entrando no ES nos ciclos de demanda acima da média. O que cai é a falta real (saldo zero).\n• Acuracidade não muda, mas precisa ser alta: NS alto calculado sobre saldo errado é ilusório.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 6
+      },
+      "notaMedia": 2.06,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "gestao-de-estoque",
+        "curva-abc"
+      ]
+    },
+    {
+      "id": "q500000003",
+      "n": 3,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Um item classe A sempre vai exigir um estoque de segurança grande? Justifique.",
+      "resposta": "Não. Classe A quer dizer que o item concentra valor (consumo × custo), não que sua demanda seja instável. O tamanho do ES depende de outros fatores:\n\nES = z × σ × √LT (com lead time variável: ES = z × √(LT × σd² + d² × σLT²), em que d e σd são a média e o desvio da demanda por período e σLT é o desvio do lead time)\n• z: nível de serviço escolhido;\n• σ: variabilidade da demanda (ou do erro de previsão);\n• LT: tempo de reposição e sua variação.\n\nUm item A com demanda estável e fornecedor próximo e confiável tem ES pequeno mesmo com nível de serviço alto. Já um item C importado e de consumo irregular pode precisar de ES grande.\n\nO que a classe A exige é controle mais rigoroso, porque cada unidade parada imobiliza muito capital:\n• previsão cuidadosa e monitorada pelo MAD, para reduzir σ;\n• revisão frequente do saldo e dos parâmetros (recalcular ES e PP quando a demanda ou o fornecedor mudam);\n• lead time curto e confiável negociado com o fornecedor, com reposições mais frequentes;\n• inventário cíclico com acuracidade próxima de 100%.\n\nNa Produtiva, o treinamento reserva o nível de serviço alto aos itens A, o que se justifica pelo impacto da falta (faturamento, margem, cliente estratégico). Mas a alavanca preferida para A é reduzir σ e LT, não inflar o ES. Para itens C, baratos, um ES folgado custa pouco e poupa esforço de gestão.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 10
+      },
+      "notaMedia": 2.39,
+      "motivo": "Anki só define a Curva ABC",
+      "fichas": [
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "curva-abc",
+        "monitoramento-da-previsao-mad"
+      ]
+    },
+    {
+      "id": "q500000004",
+      "n": 4,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Como a Curva ABC orienta a política de reposição e o planejamento de capacidade quando há produtos sazonais e demanda variável? Dê uma estratégia para cada classe.",
+      "resposta": "A Curva ABC diz onde concentrar esforço de previsão, controle e capacidade. Com sazonalidade e demanda variável, ela precisa de três ajustes:\n• Critério certo para cada decisão: valor do consumo (quantidade × custo) para reposição e capital; volume ou horas no gargalo para capacidade.\n• Curva refeita por estação ou calculada sobre a demanda prevista, porque um item sazonal pode ser A no pico e C fora dele. Na Produtiva, a ficha da Curva ABC já pede tratar sazonais à parte e atualizar a curva periodicamente.\n• Cruzamento com a variabilidade (XYZ pelo coeficiente de variação = σ ÷ média): um A estável e um A errático pedem políticas diferentes.\n\nEstratégia por classe:\n• Classe A: reposição planejada mês a mês pela previsão com índice de sazonalidade, monitorada pelo MAD; ES e PP recalculados por estação, com a demanda e o σ (do erro de previsão) do período, não com médias anuais; estoque de antecipação formado antes do pico. Na capacidade, prioridade no gargalo durante o pico e plano agregado que nivela a produção com antecipação e prevê horas extras ou temporários.\n• Classe B: previsão por família, com sazonalidade; revisão periódica (quinzenal ou mensal) e nível de serviço intermediário. Na capacidade, produção em lotes maiores na entressafra, liberando o gargalo para os A no pico. Comercialmente, vender como complemento dos A.\n• Classe C: regras simples, como duas gavetas ou revisão periódica longa, com lotes maiores e compras consolidadas; ES folgado, que custa pouco. Na capacidade, encaixar em horários ociosos ou produzir sob encomenda, sem disputar o gargalo no pico. Se for sazonal, compra única antes da estação e promoção ou queima do que sobrar, sem carregar para o ano seguinte.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 10
+      },
+      "notaMedia": 2.39,
+      "motivo": "Anki só define a Curva ABC",
+      "fichas": [
+        "curva-abc",
+        "previsao-de-demanda",
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "monitoramento-da-previsao-mad",
+        "pcp",
+        "estudo-de-capacidade-produtiva"
+      ]
+    },
+    {
+      "id": "q500000005",
+      "n": 5,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Quais custos compõem o custo total do estoque e que ações reduzem o custo de armazenagem sem comprometer o nível de serviço?",
+      "resposta": "Custo total do estoque (modelo clássico):\nCT = D × P + (D ÷ Q) × Cp + (Q ÷ 2 + ES) × Cc + custo de falta\n• Aquisição (D × P): preço, frete de compra e impostos não recuperáveis.\n• Pedido (ou setup, na produção): cotação, emissão, recebimento e conferência; cresce com o número de pedidos (D ÷ Q).\n• Manter ou carregar (Cc, por unidade por ano): capital parado (custo de oportunidade, em geral o maior), armazenagem (espaço, energia, equipamentos, pessoas), seguro, controle (inventários, sistema) e perdas (obsolescência, vencimento, avaria, furto).\n• Falta: venda e cliente perdidos, compras e fretes emergenciais, parada de produção.\n\nNa Produtiva, o treinamento detalha seis custos: aquisição, pedido, transporte, armazenamento, controle e oportunidade de venda. Transporte entra na aquisição ou no pedido; armazenamento e controle, no custo de manter; oportunidade de venda é o custo de falta.\n\nAções que reduzem a armazenagem sem baixar o nível de serviço, porque cortam estoque que não protege o atendimento:\n1. Eliminar excesso e itens parados (ABC e taxa de itens parados): promoção, devolução ao fornecedor ou descontinuação dos C sem giro.\n2. Ajustar o lote ao LEC e negociar entregas fracionadas: reduz o estoque de ciclo (Q ÷ 2) sem mexer no ES.\n3. Reduzir o ES necessário para o mesmo nível de serviço: previsão melhor (σ menor) e lead time mais curto e estável. Pela fórmula, LT pela metade reduz o ES em cerca de 29%.\n4. Diferenciar o nível de serviço por classe e criticidade, em vez de 99% para tudo.\n5. Garantir acuracidade com inventário cíclico, eliminando o estoque extra mantido por desconfiança do sistema.\n6. Centralizar estoques de lojas ou depósitos: o ES conjunto é menor que a soma dos ES separados.\n7. Transferir ou evitar a armazenagem: consignação (VMI) e cross docking.\n8. Usar melhor o espaço: endereçamento por giro (A perto da expedição), verticalização e 5S.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 7
+      },
+      "notaMedia": 2.0,
+      "motivo": "Anki não trata o custo total",
+      "fichas": [
+        "gestao-de-estoque",
+        "lote-economico",
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "curva-abc",
+        "5s"
+      ]
+    },
+    {
+      "id": "q500000006",
+      "n": 6,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Como a política de troca de uma empresa impacta a gestão de estoque?",
+      "resposta": "A política de troca cria um fluxo reverso de mercadorias que, se não for desenhado, desmonta o controle:\n• Acuracidade: troca não registrada (entrada do item devolvido e saída do novo) faz o saldo do sistema divergir do físico.\n• Dados de demanda: trocas inflam vendas e devoluções. Previsão e Curva ABC devem usar a venda líquida, e a troca por outro tamanho revela a demanda real da grade (ex.: P trocado por M).\n• Disponibilidade: quanto mais liberal a política (prazo longo, troca por gosto), mais unidades ficam paradas em análise e mais estoque de grade é preciso para atender as trocas; itens devolvidos depois da estação viram estoque sem giro.\n• Custos e perdas: inspeção, reembalagem, frete reverso e baixa de itens avariados.\n• Fornecedor: devolução por defeito precisa de acordo de garantia ou troca com o fornecedor; sem ele, o prejuízo fica com a empresa.\n\nRecomendação:\n1. Mapear o fluxo reverso e criar um POP de troca, com registro no sistema no ato.\n2. Manter um estoque de devolução segregado e bloqueado até a triagem: revenda, recondicionamento, devolução ao fornecedor ou descarte com baixa.\n3. Medir a taxa de troca por SKU e por motivo e usá-la para corrigir a grade de compras, cobrar qualidade do fornecedor e melhorar a descrição e a tabela de medidas.\n4. Alinhar a política à lei e ao ciclo do produto: no e-commerce, o arrependimento em 7 dias (CDC, art. 49) é obrigatório; em loja física, troca por gosto ou tamanho é política comercial, e o prazo deve caber na estação do produto.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 3
+      },
+      "notaMedia": 2.67,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "gestao-de-estoque",
+        "pop",
+        "bpmn",
+        "previsao-de-demanda",
+        "curva-abc"
+      ]
+    },
+    {
+      "id": "q500000007",
+      "n": 7,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Qual a relação entre LEC/LEP e CMV/CPV? Em que tipo de empresa cada par aparece?",
+      "resposta": "Os dois pares tratam do mesmo estoque em planos diferentes: LEC/LEP é a decisão operacional de quanto comprar ou produzir de cada vez; CMV/CPV é o registro contábil do custo do que foi vendido, que entra na DRE logo abaixo da receita líquida.\n\n• Comércio (varejo, atacado, distribuidora): compra pronto e revende.\n    ◦ LEC = √(2 × D × Cp ÷ Cc);\n    ◦ CMV = estoque inicial + compras − estoque final.\n• Indústria: transforma matéria-prima.\n    ◦ LEP = √(2 × A × D ÷ (Cc × (1 − d ÷ p))), com A = custo de setup, d = taxa de consumo e p = taxa de produção;\n    ◦ CPV = estoque inicial de produtos acabados + custo da produção acabada no período (MP + MOD + CIF) − estoque final de produtos acabados;\n    ◦ a indústria também usa LEC para comprar matéria-prima, que vira CPV quando é consumida e vendida.\n\nLigações:\n1. Giro: o lote define o estoque médio (Q ÷ 2 + ES), e o giro em valor é CMV (ou CPV) ÷ estoque médio a custo. Lotes maiores derrubam o giro.\n2. No comércio, o que vai para o CMV é o custo de aquisição (preço, frete, impostos não recuperáveis); custos de pedir e de manter são, em geral, despesas. Por isso um desconto por quantidade, que reduz o CMV, deve ser comparado com o custo extra de manter o lote maior.\n3. Na indústria, setup e produção entram no custo do produto: lote maior dilui o setup por unidade, mas aumenta o estoque. No custeio por absorção, produzir além da venda deixa custos fixos no estoque e reduz o CPV do período, inflando o lucro.\n\nServiços usam o CSP (custo dos serviços prestados), com LEC apenas para os insumos.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 8
+      },
+      "notaMedia": 2.02,
+      "motivo": "Anki define os termos separados",
+      "fichas": [
+        "lote-economico",
+        "dre",
+        "metodos-de-custeio",
+        "banco-de-indicadores"
+      ]
+    },
+    {
+      "id": "q500000008",
+      "n": 8,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Diferencie giro e cobertura de estoque e explique como a acuracidade do inventário afeta a confiança nesses indicadores.",
+      "resposta": "• Giro: quantas vezes o estoque se renovou no período. Giro = saídas do período ÷ estoque médio do período, na mesma base (unidades com unidades, ou CMV ÷ estoque médio a custo). Olha para trás e mede a eficiência do capital: giro baixo indica excesso; giro alto com ruptura alta indica estoque curto demais.\n• Cobertura: por quanto tempo o saldo atual atende a demanda sem reposição. Cobertura = estoque atual ÷ demanda média por dia (ou semana). Olha para frente e orienta a compra item a item.\n• Relação: cobertura média ≈ dias do período ÷ giro. Ex.: giro de 12 ao ano ≈ 30 dias de cobertura.\n\nA acuracidade (itens com saldo correto ÷ itens verificados × 100) mede se o número do sistema é o número da prateleira, e os dois indicadores são calculados com esse número:\n• Saldo fantasma (sistema > físico): a cobertura parece maior do que é, o PP não dispara e vem a ruptura; o giro aparece menor.\n• Estoque oculto (físico > sistema): compra-se o que já existe, a cobertura parece curta e o giro aparece maior.\n• Saídas não registradas (perdas, trocas, consumo interno) também distorcem a demanda média usada nos dois.\n\nCom acuracidade baixa, os indicadores descrevem o sistema, não o estoque. Por isso, antes de publicar giro e cobertura (e antes de calcular ES e PP), faça inventário, meça a acuracidade e corrija as causas. Depois, mantenha contagem cíclica por ABC com meta alta (ex.: 95% ou mais, com itens A perto de 100%). Na Produtiva, o case Mídia Digital priorizou a contagem pela Curva ABC: A semanal, B a cada duas semanas e C mensal.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 2.51,
+      "motivo": "Anki só lista os indicadores",
+      "fichas": [
+        "gestao-de-estoque",
+        "banco-de-indicadores",
+        "curva-abc"
+      ]
+    },
+    {
+      "id": "q500000009",
+      "n": 9,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "No sistema de duas gavetas, que parâmetro define a quantidade da segunda gaveta? O que muda no sistema de três gavetas?",
+      "resposta": "O parâmetro é o ponto de pedido. A segunda gaveta guarda exatamente a quantidade do PP:\nGaveta 2 = PP = demanda média × LT + ES\n\nComo funciona:\n• Consome-se a gaveta 1. Quando ela esvazia, o saldo chegou no PP: dispara-se o pedido e passa-se a usar a gaveta 2 durante o lead time.\n• Quando o lote chega, completa-se primeiro a gaveta 2 até o PP, e o restante vai para a gaveta 1.\n• Dispensa controle de saldo, porque o próprio esvaziamento é o sinal. Funciona melhor para itens de consumo regular e baixo valor, como os da classe C.\n\nNo sistema de três gavetas, a segunda gaveta é dividida em duas:\n• Gaveta 2: o consumo esperado durante o lead time (demanda média × LT), o nível de ressuprimento;\n• Gaveta 3: o estoque de segurança, separado e lacrado ou sinalizado.\n\nO que muda: o gatilho do pedido continua o mesmo (esvaziar a gaveta 1), mas o ES fica visível e controlado. Abrir a gaveta 3 significa que a demanda ou o lead time passaram do esperado: é o alerta para cobrar o fornecedor, registrar a exposição à ruptura e, se acontecer com frequência, recalcular ES e PP. Exige mais espaço e disciplina, por isso compensa em itens de demanda ou prazo variáveis e em itens críticos.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 7
+      },
+      "notaMedia": 2.3,
+      "motivo": "Anki só diferencia os sistemas",
+      "fichas": [
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "gestao-de-estoque"
+      ]
+    },
+    {
+      "id": "q500000010",
+      "n": 10,
+      "area": "gestao-da-producao",
+      "tema": "gestao-de-estoque",
+      "pergunta": "Qual a diferença entre FIFO (PEPS), LIFO (UEPS) e FEFO? Qual usar numa loja de celulares e por quê?",
+      "resposta": "São regras para decidir qual unidade sai primeiro (fluxo físico); PEPS e UEPS também são critérios de valoração do estoque na contabilidade.\n• FIFO/PEPS (primeiro que entra, primeiro que sai): sai a unidade mais antiga. Evita envelhecimento e obsolescência; na contabilidade, o estoque final fica avaliado pelos custos mais recentes.\n• LIFO/UEPS (último que entra, primeiro que sai): sai a mais recente. Fisicamente, aparece quando o que chega fica por cima ou na frente (pilhas, granéis, porta-paletes drive-in). Na contabilidade, não é aceito pelo fisco brasileiro nem pelo CPC 16, que admitem custo médio ponderado ou PEPS.\n• FEFO (primeiro que vence, primeiro que sai): sai o que vence primeiro, independentemente da data de entrada. É a regra para perecíveis (alimentos, medicamentos, cosméticos).\n\nLoja de celulares: FIFO (PEPS).\n• Celular não tem validade, então FEFO não se aplica. O risco é a obsolescência: lançamentos derrubam o preço dos modelos anteriores, e a unidade parada há meses perde valor e saúde da bateria.\n• LIFO deixaria as unidades antigas envelhecendo no fundo do estoque.\n• Como operar: controle por IMEI ou número de série com data de entrada, separação orientada pelo sistema (sai o IMEI mais antigo do modelo) e reposição da prateleira por trás. A valoração contábil pode ser PEPS ou custo médio.\n• Se a loja vender algum item com validade, esse item específico segue FEFO.",
+      "recorrencia": {
+        "semestres": 2,
+        "sabatinas": 3
+      },
+      "notaMedia": 1.16,
+      "motivo": "84% de notas ruins; Anki não aplica",
+      "fichas": [
+        "sequenciamento-da-producao",
+        "estoque-de-seguranca-e-ponto-de-pedido"
+      ]
+    },
+    {
+      "id": "q500000011",
+      "n": 11,
+      "area": "gestao-da-producao",
+      "tema": "pcp",
+      "pergunta": "Um cliente contrata previsão de demanda, capacidade produtiva, gestão de estoque e adequação de layout. Em que ordem você executa e por quê? O que se perde começando pelo estoque?",
+      "resposta": "Ordem: 1. Previsão de demanda → 2. Capacidade produtiva → 3. Gestão de estoque → 4. Adequação de layout.\n\n• Previsão primeiro: é a entrada de todos os outros. Define quanto e quando produzir, dá D e σ para ES, PP e lote, e o volume × variedade que orienta o layout. Na Produtiva, a ficha de Previsão de Demanda indica usá-la antes de capacidade e de parâmetros de estoque.\n• Capacidade em seguida: comparada com a previsão, mostra falta ou folga, o gargalo, a taxa e o lead time de produção. Isso alimenta o estoque: estoque de antecipação quando o pico passa da capacidade, LEP (que usa a taxa de produção) e LT de reposição do produto acabado no PP.\n• Estoque depois: com demanda e capacidade conhecidas, ES, PP, lotes e ABC saem corretos, e fica definido quanto espaço cada item precisa (até ES + Q) e onde deve ficar (ABC).\n• Layout por último: é a mudança física mais cara e precisa de volumes, tempos, gargalo e área de estoque. O mapeamento e os tempos da capacidade são reaproveitados como linha de base: depois do novo layout, recalcula-se a capacidade para medir o ganho.\n\nO que se perde começando pelo estoque:\n• Parâmetros feitos com vendas passadas, que escondem rupturas e ignoram tendência e sazonalidade, e com σ da demanda bruta em vez do erro da previsão: ES e PP errados, em geral superdimensionados, e nenhum plano de estoque de antecipação.\n• Sem capacidade, não se conhece o LT de produção, a taxa do LEP nem se o pico cabe na fábrica.\n• Retrabalho: recalcular parâmetros e reorganizar o armazém depois, com desgaste da credibilidade com o cliente.\n\nDo estoque, só vale antecipar o diagnóstico de dados (inventário, acuracidade e cadastro), que ainda ajuda a achar rupturas no histórico usado na previsão.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 10
+      },
+      "notaMedia": 1.78,
+      "motivo": "Anki tem só a ordem de 3 serviços",
+      "fichas": [
+        "previsao-de-demanda",
+        "estudo-de-capacidade-produtiva",
+        "gestao-de-estoque",
+        "adequacao-de-layout",
+        "pcp",
+        "lote-economico",
+        "curva-abc"
+      ]
+    },
+    {
+      "id": "q500000012",
+      "n": 12,
+      "area": "gestao-da-producao",
+      "tema": "previsao-da-demanda",
+      "pergunta": "Quando usar previsão qualitativa e quando usar quantitativa? Indique o método e os dados necessários para: uma empresa recém-aberta, sem histórico; uma marca de shorts com picos de julho a setembro; uma demanda estável.",
+      "resposta": "• Qualitativa: quando não há histórico ou ele não representa o futuro (produto ou mercado novo, mudança estrutural, horizonte longo). Usa julgamento estruturado: Delphi, júri de executivos, força de vendas, pesquisa de mercado e analogia histórica.\n• Quantitativa: quando há histórico confiável (6 a 12 períodos no mínimo; para sazonalidade, pelo menos dois ciclos completos) e o padrão deve se manter. Usa séries temporais (médias, exponencial, tendência, sazonalidade) ou modelos causais (regressão).\nNa prática, combina-se uma base quantitativa com ajuste por julgamento para promoções e lançamentos.\n\n1. Empresa recém-aberta, sem histórico: qualitativa.\n    ◦ Método: pesquisa de mercado (intenção de compra, com amostra calculada) somada à analogia com negócios semelhantes e ao dimensionamento por TAM-SAM-SOM (mercado × participação esperada).\n    ◦ Dados: tamanho do público (IBGE, associações), vendas de concorrentes ou franquias análogas, ticket médio, sazonalidade do setor.\n    ◦ Migrar para quantitativa ao juntar 6 meses de vendas registradas.\n2. Marca de shorts com pico de julho a setembro: quantitativa com sazonalidade.\n    ◦ Método: índice de sazonalidade. Para cada mês, IS = demanda do mês ÷ média mensal do ano (ou ÷ valor da tendência, se houver crescimento), com a média entre os anos. Dessazonaliza-se a série, projeta-se a base (média ou equação linear) e multiplica-se pelo IS: previsão(mês) = base × IS(mês). Alternativa: Holt-Winters.\n    ◦ Dados: 2 a 3 anos de vendas mensais por família e grade, calendário de coleções e promoções, meses de ruptura no pico (venda abaixo da demanda).\n    ◦ Média móvel e exponencial simples não servem: atrasam o pico.\n3. Demanda estável: quantitativa simples.\n    ◦ Método: média móvel simples ou ponderada (n de 3 a 6) ou exponencial com α baixo (0,1 a 0,2); fica a de menor MAD.\n    ◦ Dados: 6 a 12 períodos sem rupturas nem eventos atípicos, confirmando no gráfico que não há tendência nem sazonalidade.\n\nEm todos os casos: MAD = Σ|E| ÷ n. Na Produtiva, o modelo é aceito se |ΣE| ≤ 4 × MAD.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 12
+      },
+      "notaMedia": 2.21,
+      "motivo": "Anki define os métodos; aqui é a escolha",
+      "fichas": [
+        "previsao-de-demanda",
+        "media-movel",
+        "media-exponencial-movel",
+        "previsao-de-tendencia-equacao-linear",
+        "regressao-linear-simples",
+        "monitoramento-da-previsao-mad",
+        "pesquisa-de-mercado",
+        "tam-sam-som",
+        "calculo-amostral"
+      ]
+    },
+    {
+      "id": "q500000013",
+      "n": 13,
+      "area": "gestao-da-producao",
+      "tema": "pcp",
+      "pergunta": "No escopo de capacidade produtiva, o cálculo do N (número de tomadas de tempo) deu muito alto. O que isso indica e o que você faria?",
+      "resposta": "O N vem de N = (z × R ÷ (Er × d2 × X̄))². Ele cresce com o quadrado da amplitude relativa (R ÷ X̄) e de z ÷ Er: dobrar a dispersão relativa quadruplica o N. N muito alto indica que as tomadas variam demais em relação à média. Causas típicas:\n• leituras anormais (interrupção, falta de material, retrabalho) ou erro de anotação e de unidade;\n• elemento mal definido (início e fim ambíguos) ou que mistura partes que não ocorrem em todo ciclo (setup, buscar material);\n• elemento curto demais, em que o erro de leitura do cronômetro pesa muito;\n• mistura de produtos, tamanhos, operadores ou métodos no mesmo elemento;\n• processo despadronizado, que o próprio escopo lista como risco;\n• precisão exigida alta (Er de 5% com 95% de confiança) ou poucas tomadas preliminares, que deixam o R instável.\n\nO que fazer, nesta ordem:\n1. Conferir os dados: descartar leituras anormais registrando o motivo (como pede a ficha de cronoanálise) e checar unidades e o Er em decimal.\n2. Redefinir os elementos: pontos de início e fim claros; elementos ocasionais cronometrados à parte e rateados por unidade; elementos muito curtos agrupados ou filmados.\n3. Estratificar: calcular por produto ou família e por operador ou método.\n4. Se a variação vem do processo, padronizar antes de medir (modelagem, POP e treinamento) e registrar a variabilidade no relatório como achado: capacidade de processo instável não é confiável.\n5. Recalcular o N com mais tomadas, já que R e X̄ estimados com 3 leituras são instáveis, e completar as tomadas exigidas.\n6. Se ainda for inviável no prazo, combinar com o cliente relaxar a precisão (Er de 5% para 10% divide o N por 4) ou a confiança (95% para 90% reduz cerca de 30%), documentando, ou triangular com amostragem do trabalho ou dados históricos de produção.\n\nNunca escolher leituras a dedo para baixar o N.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 4
+      },
+      "notaMedia": 2.53,
+      "motivo": "Anki só descreve a tomada de tempo",
+      "fichas": [
+        "cronoanalise-tempo-padrao",
+        "estudo-de-capacidade-produtiva",
+        "pop"
+      ]
+    },
+    {
+      "id": "q500000014",
+      "n": 14,
+      "area": "gestao-da-producao",
+      "tema": "pcp",
+      "pergunta": "Classifique os sistemas de produção pelo trade-off volume x variedade e diga quais objetivos de desempenho tendem a ser prioritários em cada extremo.",
+      "resposta": "Do menor volume e maior variedade para o maior volume e menor variedade:\n\n1. Projeto: produto único e customizado, com longo tempo de execução (ex.: obra, navio, software sob medida).\n2. Jobbing: pedidos unitários ou pequenos, produtos diferentes que compartilham os mesmos recursos (ex.: marcenaria sob medida, ferramentaria).\n3. Lotes: produz certa quantidade de cada item e alterna produtos nos mesmos recursos (ex.: confecção, padaria industrial).\n4. Massa: alto volume e pouca variedade de produtos padronizados (ex.: montadora, eletrodomésticos, bebidas).\n5. Contínuo: volume altíssimo de produto homogêneo, em fluxo ininterrupto (ex.: refinaria, papel e celulose, energia).\n\nEm serviços, a mesma lógica gera serviço profissional, loja de serviços e serviço de massa.\n\nObjetivos de desempenho prioritários:\n\n• Baixo volume e alta variedade (projeto, jobbing, serviço profissional): flexibilidade (de produto e de mix) e qualidade de especificação, isto é, entregar exatamente o que foi personalizado. Como cada pedido tem prazo negociado, cumprir a data prometida (confiabilidade) também pesa. O custo unitário é alto e não é o principal critério do cliente.\n• Alto volume e baixa variedade (massa, contínuo, serviço de massa): custo (escala, produtividade, alta utilização), qualidade de conformidade (sem variação em relação ao padrão) e confiabilidade do processo e das entregas. A flexibilidade é baixa e cara.\n• Lotes ficam no meio e equilibram custo e flexibilidade pelo tamanho de lote e pelo tempo de setup.\n\nO trade-off: cada passo rumo à variedade ganha flexibilidade e encarece a unidade; rumo ao volume, reduz o custo e perde flexibilidade. A posição também orienta o arranjo físico: posicional (projeto), funcional (jobbing e lotes), celular (lotes repetitivos) e linear (massa e contínuo).",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 11
+      },
+      "notaMedia": 1.87,
+      "motivo": "Objetivos de desempenho não existem no Anki",
+      "fichas": [
+        "pcp"
+      ]
+    },
+    {
+      "id": "q500000015",
+      "n": 15,
+      "area": "gestao-da-producao",
+      "tema": "pcp",
+      "pergunta": "Num cenário de nível de serviço alto e demanda instável, qual estratégia de resposta à demanda (MTS, ATO, MTO ou ETO) faz mais sentido? Qual o impacto no estoque?",
+      "resposta": "Recomendação: assemble to order (ATO).\n\n• MTS entrega na hora, mas com demanda instável exige estoque de segurança alto de cada produto acabado: ES = z × σ × √TR, e o nível de serviço alto eleva o z enquanto a instabilidade eleva o σ. O resultado é capital parado, sobra de alguns itens e falta de outros.\n• MTO e ETO quase não têm estoque de produto acabado, mas o cliente espera todo o lead time de produção (ou de projeto), o que não sustenta nível de serviço alto.\n• ATO adia a diferenciação: a empresa mantém estoque de componentes e módulos padronizados e só monta o produto final quando o pedido chega. Entrega em prazo curto sem precisar acertar qual variante vai vender.\n\nImpacto no estoque:\n• O estoque de produto acabado cai para perto de zero e passa a ser de componentes, de menor valor agregado e menor risco de obsolescência.\n• Um componente comum atende várias variantes, e a soma dessas demandas oscila relativamente menos que cada uma isolada. Por isso, o mesmo nível de serviço é atingido com menos estoque de segurança total do que no MTS.\n• O estoque não some: os componentes precisam de estoque de segurança e ponto de pedido calculados para o nível de serviço desejado (priorizando a classe A), e a montagem final precisa de capacidade e flexibilidade para responder rápido.\n\nCondição: o produto precisa ser modular e ter montagem final curta, como na mudança do McDonald's de lanches prontos para montagem no pedido. Se não for, a alternativa é MTS com estoque de segurança diferenciado por classe ABC, aceitando o custo maior.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 2.05,
+      "motivo": "Anki só classifica as estratégias",
+      "fichas": [
+        "pcp",
+        "estoque-de-seguranca-e-ponto-de-pedido"
+      ]
+    },
+    {
+      "id": "q500000016",
+      "n": 16,
+      "area": "gestao-da-producao",
+      "tema": "pcp",
+      "pergunta": "Para que serve a matriz importância x desempenho, que critérios ela cruza e como ela ajuda a priorizar os objetivos do PCP?",
+      "resposta": "Serve para decidir em quais objetivos de desempenho a operação deve concentrar esforço, comparando o que o cliente valoriza com o quanto a empresa entrega em relação aos concorrentes (Slack).\n\nCritérios que cruza:\n• Importância para o cliente (eixo X): cada fator é classificado como ganhador de pedido, qualificador ou pouco importante.\n• Desempenho frente aos concorrentes (eixo Y): melhor, igual ou pior.\n\nOs fatores são os 5 objetivos de desempenho (qualidade, velocidade, confiabilidade, flexibilidade e custo), desdobrados na realidade do cliente: prazo de entrega, pontualidade, variedade de modelos, preço, índice de defeitos. Na Produtiva, cada fator recebe nota de 1 a 9 em importância (pesquisa com clientes) e em desempenho (cliente oculto, benchmarking, avaliações).\n\nZonas da matriz:\n• Ação urgente: alta importância e desempenho pior que a concorrência.\n• Melhorar: desempenho abaixo do aceitável para aquela importância.\n• Adequado: desempenho compatível com a importância.\n• Excesso: desempenho acima do que o cliente valoriza; os recursos podem ser realocados.\n\nComo prioriza o PCP: ordena os fatores pelo gap (importância − desempenho) e mostra qual objetivo proteger nos trade-offs. Ex.: se a pontualidade é ganhadora de pedido e está na zona urgente, o PCP passa a sequenciar pela menor data de entrega, proteger a capacidade do gargalo e acompanhar o índice de entregas no prazo. Se a variedade de modelos está em excesso, dá para reduzir trocas de setup e aumentar lotes para baixar o custo. Assim, regras de sequenciamento, tamanho de lote, política de estoque e indicadores de controle passam a seguir a voz do cliente, e não a percepção do dono.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 6
+      },
+      "notaMedia": 1.5,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "matriz-importancia-desempenho",
+        "pcp",
+        "sequenciamento-da-producao"
+      ]
+    },
+    {
+      "id": "q500000017",
+      "n": 17,
+      "area": "gestao-da-producao",
+      "tema": "qualidade-e-melhoria-continua",
+      "pergunta": "Diferencie carta de controle, diagrama de dispersão e folha de verificação. Em que fase do DMAIC cada uma é usada?",
+      "resposta": "• Folha de verificação: formulário padronizado para registrar e contar ocorrências por categoria e período (tipo de defeito, causa, turno). É ferramenta de coleta: mostra quanto e onde o problema acontece e alimenta Pareto e histograma.\n• Diagrama de dispersão: gráfico que cruza pares de dados de duas variáveis (X = causa suspeita, Y = efeito) para ver se há correlação positiva, negativa ou nenhuma, e com que força (coeficiente r). Testa hipóteses de causa, mas correlação não prova causalidade.\n• Carta de controle: gráfico de uma medida ao longo do tempo com linha média e limites de controle (média ± 3σ). Separa a variação natural (causas comuns) das causas especiais e mostra se o processo está estável. Limite de controle não é especificação do cliente.\n\nFase do DMAIC:\n• Medir: folha de verificação, para levantar a linha de base e estratificar o problema com dados confiáveis.\n• Analisar: diagrama de dispersão, para confirmar quais X influenciam o Y antes de propor solução.\n• Controlar: carta de controle, para garantir que o ganho da melhoria se mantém e disparar ação quando surgir causa especial.\n\nAs fases não são exclusivas: a folha de verificação volta no Melhorar e no Controlar para comparar antes e depois, e a carta de controle também pode ser usada no Medir para avaliar a estabilidade inicial.\n\nExemplo (pacotes de 1 kg saindo abaixo do peso): a folha registra os pacotes fora do peso por turno e por dosadora; a dispersão cruza umidade da farinha × peso; a carta X̄-R monitora o peso depois do ajuste.\n\nNa Produtiva, essas ferramentas são ensinadas dentro do PDCA/MASP: folha de verificação na análise do fenômeno e na verificação, dispersão na análise do processo e carta de controle na verificação e após a padronização.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 13
+      },
+      "notaMedia": 2.14,
+      "motivo": "Anki só lista as 7 ferramentas",
+      "fichas": [
+        "folha-de-verificacao",
+        "grafico-de-dispersao",
+        "carta-de-controle",
+        "pdca"
+      ]
+    },
+    {
+      "id": "q500000018",
+      "n": 18,
+      "area": "gestao-da-producao",
+      "tema": "qualidade-e-melhoria-continua",
+      "pergunta": "Como usar o diagrama de Ishikawa (6M) e os 5 porquês em conjunto para chegar à causa raiz?",
+      "resposta": "Os dois se completam: o Ishikawa dá amplitude (levanta todas as causas possíveis) e os 5 porquês dão profundidade (descem em cada causa até a raiz).\n\n1. Definir o efeito com dados na cabeça do peixe (ex.: 8% das peças com rebarba na linha 2 em outubro).\n2. Montar o Ishikawa com quem executa o processo, distribuindo as causas nos 6M: método, máquina, mão de obra, material, medida e meio ambiente. Isso evita culpar só a pessoa e esquecer causas do sistema. Na Produtiva, o treinamento usa 8M, acrescentando management (gestão) e maintenance (manutenção).\n3. Validar e priorizar: conferir as causas com dados (folha de verificação, Pareto, observação no posto) e escolher as 3 a 5 mais prováveis.\n4. Aplicar um 5 porquês para cada causa priorizada, perguntando \"por quê?\" sobre cada resposta até chegar a uma causa sobre a qual a empresa pode agir e que, se eliminada, impede o problema de voltar. Cinco é referência, não regra; confira a cadeia lendo de baixo para cima com \"portanto\".\n5. Levar a causa raiz para o plano de ação (5W2H) e verificar o resultado.\n\nExemplo: rebarba → espinha Máquina: ferramenta de corte gasta. Por quê? Continua em uso além da vida útil. Por quê? Só é trocada quando quebra. Por quê? Não há critério de troca. Por quê? O plano de manutenção não inclui ferramentas de corte. Causa raiz: falta de troca preventiva por vida útil; ação: incluir a troca no plano de manutenção e no POP de setup.\n\nUsados separados, falham: o Ishikawa para em causas superficiais e o 5 porquês segue uma linha só, ignorando as demais.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 1.95,
+      "motivo": "Anki explica cada um separado",
+      "fichas": [
+        "ishikawa",
+        "cinco-porques",
+        "folha-de-verificacao",
+        "diagrama-de-pareto",
+        "plano-de-acao-5w2h"
+      ]
+    },
+    {
+      "id": "q500000019",
+      "n": 19,
+      "area": "gestao-da-producao",
+      "tema": "qualidade-e-melhoria-continua",
+      "pergunta": "Cite 3 metodologias de melhoria contínua e diga em que situação cada uma é mais indicada.",
+      "resposta": "1. PDCA/MASP\nCiclo planejar, executar, verificar e agir, desdobrado em 8 etapas de solução de problemas e fechado pela padronização (SDCA). Mais indicado para problemas recorrentes da rotina, de complexidade baixa a média, que a própria equipe resolve com as ferramentas básicas da qualidade e dados simples. Ex.: atrasos de entrega ou reclamações frequentes numa pequena empresa. Na Produtiva, é o trilho do treinamento de ferramentas da qualidade.\n\n2. DMAIC (Seis Sigma)\nDefinir, medir, analisar, melhorar e controlar, com forte base estatística (análise do sistema de medição, capabilidade, testes de hipótese, DOE, CEP). Mais indicado para problemas crônicos de variabilidade ou defeito, em processos repetitivos com muitos dados, causa desconhecida e alto impacto financeiro, conduzidos como projeto de alguns meses. Ex.: refugo de 4% numa linha de envase.\n\n3. Kaizen (evento kaizen)\nEquipe multifuncional dedicada por 3 a 5 dias a um processo delimitado, observando no local de trabalho (gemba) e implantando as melhorias na hora. Mais indicado quando o problema é desperdício visível e a solução está ao alcance da equipe: reduzir setup, reorganizar posto ou célula, cortar movimentação e espera. Ex.: reduzir a troca de molde de 60 para 20 minutos.\n\nRegra prática: problema do dia a dia → PDCA; problema complexo, crônico e com muitos dados → DMAIC; desperdício visível com solução rápida → kaizen. O 5S costuma ser a base de qualquer um deles, porque sem organização e padrão nenhuma melhoria se sustenta.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 8
+      },
+      "notaMedia": 1.62,
+      "motivo": "53% de notas ruins; Anki só tem DMAIC e PDCA",
+      "fichas": [
+        "pdca",
+        "5s"
+      ]
+    },
+    {
+      "id": "q500000020",
+      "n": 20,
+      "area": "gestao-da-producao",
+      "tema": "qualidade-e-melhoria-continua",
+      "pergunta": "Em uma fábrica, os operadores produzem 200 peças por dia para uma demanda de 150. O excedente fica armazenado, um funcionário caminha várias vezes até outro setor para buscar ferramentas e algumas peças saem com defeito e são refeitas. Quais desperdícios do Lean aparecem e o que você proporia para cada um?",
+      "resposta": "Desperdícios presentes e propostas:\n\n• Superprodução\n    ◦ Produzir 200 peças para uma demanda de 150, ou seja, 50 a mais por dia. É o pior desperdício, porque gera os outros (estoque, transporte, defeitos escondidos).\n    ◦ Proposta: programar 150 por dia a partir da demanda, calcular o takt time (tempo disponível ÷ 150) e puxar a produção (kanban); investigar por que se produz a mais (meta por volume, medo de faltar, falta de programação). A capacidade liberada vai para manutenção, treinamento ou outros produtos.\n• Estoque\n    ◦ O excedente armazenado imobiliza capital, ocupa espaço, corre risco de avaria e esconde problemas.\n    ◦ Proposta: consumir o excedente antes de voltar a produzir o item, definir estoque máximo, estoque de segurança e ponto de pedido, usar FIFO e acompanhar giro e cobertura.\n• Movimentação desnecessária\n    ◦ O funcionário anda várias vezes até outro setor para buscar ferramentas.\n    ◦ Proposta: medir o trajeto com diagrama de espaguete e aplicar 5S (senso de organização): ferramentas no ponto de uso, quadro de sombras ou kit por posto; se preciso, ajustar o layout.\n• Defeitos e retrabalho\n    ◦ Peças refeitas consomem material, máquina e mão de obra duas vezes.\n    ◦ Proposta: registrar os defeitos em folha de verificação, priorizar com Pareto, achar a causa raiz com Ishikawa e 5 porquês, padronizar com POP e usar poka-yoke e inspeção na fonte.\n\nTambém aparecem como consequência: transporte (levar o excedente ao armazém e trazê-lo de volta) e espera (o posto para enquanto a ferramenta não chega). Atacar a superprodução e a movimentação elimina boa parte deles.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 2.29,
+      "motivo": "Anki só lista os 8 desperdícios",
+      "fichas": [
+        "analise-de-agregacao-de-valor",
+        "5s",
+        "diagrama-de-espaguete",
+        "estoque-de-seguranca-e-ponto-de-pedido",
+        "folha-de-verificacao",
+        "diagrama-de-pareto",
+        "ishikawa",
+        "cinco-porques",
+        "pop"
+      ]
+    },
+    {
+      "id": "q500000021",
+      "n": 21,
+      "area": "gestao-da-producao",
+      "tema": "mapeamento-de-processos",
+      "pergunta": "Em que situação o Blueprint é a linguagem de mapeamento mais indicada, em vez de BPMN ou ASME?",
+      "resposta": "O blueprint de serviço é a linguagem de mapeamento mais indicada quando o processo é um serviço com participação do cliente e o objetivo é analisar ou redesenhar a experiência dele, ligando o que o cliente vê ao que acontece nos bastidores.\n\nEle organiza o fluxo em camadas: evidências físicas, ações do cliente, linha de interação, ações de linha de frente (visíveis), linha de visibilidade, ações de retaguarda (invisíveis), linha de interação interna e processos de apoio. Assim mostra pontos de contato, pontos de falha e esperas do cliente, e qual atividade interna os provoca.\n\nUse quando:\n• O serviço é de alto contato e a qualidade percebida depende dos momentos de interação (clínica, hotel, restaurante, escola, oficina, atendimento);\n• Há reclamações de atendimento, espera ou falhas e é preciso achar a origem interna;\n• É preciso criar ou redesenhar um serviço e alinhar linha de frente e retaguarda.\n\nPor que não os outros nesses casos:\n• BPMN detalha o fluxo interno (quem faz o quê, decisões, exceções, sistemas) para padronizar ou automatizar, mas não separa o que o cliente vê do que não vê;\n• ASME acompanha o fluxo físico do material (operação, transporte, inspeção, espera, armazenagem), próprio de fábrica, layout e estudo de tempos.\n\nExemplo: numa clínica, o blueprint mostra que a espera do paciente na recepção (visível) vem do prontuário não separado na véspera (retaguarda). Depois, o processo interno escolhido para melhorar pode ser detalhado em BPMN.\n\nNo Hangar, a ficha de BPMN indica o blueprint de serviço para desenhar a experiência do cliente de ponta a ponta.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 12
+      },
+      "notaMedia": 1.99,
+      "motivo": "Anki explica o Blueprint, não quando usar",
+      "fichas": [
+        "bpmn",
+        "mapofluxograma"
+      ]
+    },
+    {
+      "id": "q500000022",
+      "n": 22,
+      "area": "gestao-da-producao",
+      "tema": "mapeamento-de-processos",
+      "pergunta": "Em uma empresa de engenharia, dê um exemplo de processo primário, de suporte e gerencial. Como essa classificação orienta a escolha dos processos a mapear?",
+      "resposta": "Exemplos numa empresa de projetos e obras de engenharia:\n• Primário (finalístico): elaborar o projeto de engenharia ou executar a obra contratada, do briefing à entrega ao cliente. Agrega valor diretamente ao cliente e é a atividade-fim.\n• Suporte: comprar materiais e contratar terceirizados para as obras (também RH, TI e financeiro). Entrega valor a outros processos, não diretamente ao cliente.\n• Gerencial: planejar e controlar o portfólio de obras (cronograma físico-financeiro, indicadores de prazo e custo, reuniões de análise). Mede, monitora e direciona os demais.\n\nComo orienta a escolha dos processos a mapear:\n1. Dá o mapa completo: classificar todos os processos (macroprocesso, cadeia de valor) garante que nada fique de fora e mostra as interfaces. Na Produtiva, isso é feito no entendimento de negócio do Map e Mod.\n2. Primários vêm primeiro quando a dor é do cliente final (obra atrasada, projeto refeito), porque afetam diretamente receita e satisfação.\n3. Suporte entra quando provoca rupturas nos primários (ex.: compra atrasada que para a obra). Mapeie o suporte que trava a atividade-fim, não todos.\n4. Gerencial entra quando falta controle, rotina ou indicador; é ele que vai sustentar o processo modelado.\n5. A classificação levanta hipóteses, mas a escolha final usa critério: matriz de seleção de processos críticos (impacto nas diretrizes estratégicas) ou GUT, validada com o cliente.\n\nA classificação também define o foco do mapeamento: requisitos do cliente nos primários, nível de serviço ao cliente interno no suporte, e indicadores e rotina no gerencial.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 1.8,
+      "motivo": "Anki só define os tipos",
+      "fichas": [
+        "sipoc",
+        "mapa-de-contexto",
+        "bpmn",
+        "matriz-de-selecao-de-processos-criticos",
+        "matriz-gut"
+      ]
+    },
+    {
+      "id": "q500000023",
+      "n": 23,
+      "area": "gestao-da-producao",
+      "tema": "mapeamento-de-processos",
+      "pergunta": "O que é a matriz de seleção de processos críticos, que critérios ela usa e em que momento do sincronismo organizacional ela entra?",
+      "resposta": "É a ferramenta do Sincronismo Organizacional que cruza os processos da empresa com as diretrizes estratégicas e pontua o quanto cada processo influencia cada diretriz. Serve para escolher com critério estratégico quais processos serão redesenhados primeiro, e não o mais visível ou o mais reclamado.\n\nCritérios e cálculo:\n• Colunas: diretrizes estratégicas e metas de desempenho definidas antes (ex.: reduzir o lead time de entrega para 45 min, elevar o NPS para 70), com peso de 1 a 3 quando têm importâncias diferentes.\n• Linhas: processos identificados no mapa de contexto.\n• Células: influência do processo na diretriz (0 nenhuma, 1 fraca, 3 média, 9 forte).\n• Pontuação do processo = Σ (nota × peso da diretriz). Ordena-se do maior para o menor e selecionam-se 1 a 3 processos críticos, validados com a direção.\n\nMomento: na Análise do contexto, fase que vem logo depois da formulação da estratégia, de onde saem as diretrizes. Dentro da Análise do contexto, a matriz vem depois do nivelamento e diagnóstico com o mapa de contexto, da definição das metas e da identificação das rupturas, e fecha a fase: com os processos críticos escolhidos, formam-se as equipes de redesenho e começa a Análise do processo atual.\n\nCuidados: sem diretrizes estratégicas não há critério para pontuar; e a matriz prioriza processos, não problemas (para problemas, use GUT ou frequência × gravidade das rupturas).",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.43,
+      "motivo": "73% de notas ruins; não existe no Anki",
+      "fichas": [
+        "matriz-de-selecao-de-processos-criticos",
+        "sincronismo-organizacional",
+        "mapa-de-contexto",
+        "analise-de-rupturas",
+        "matriz-gut"
+      ]
+    },
+    {
+      "id": "q500000024",
+      "n": 24,
+      "area": "gestao-da-producao",
+      "tema": "mapeamento-de-processos",
+      "pergunta": "Na SIPOC, o cliente é necessariamente quem recebe o produto ou serviço no final do processo? Explique.",
+      "resposta": "Não. Na SIPOC, cliente é quem recebe qualquer saída do processo, interno ou externo, e não só o consumidor final da empresa.\n\n• A SIPOC é feita por processo, e a saída de um processo é a entrada do seguinte: o processo seguinte é cliente interno. Ex.: no processo de corte de uma confecção, o cliente é a costura.\n• Um processo pode ter vários clientes, um para cada saída, porque além do produto ele entrega informações, documentos e registros. Ex.: numa lavanderia, o enxoval limpo vai para hotéis e salões, mas o registro no sistema serve ao setor que fatura.\n• O cliente não precisa ser quem paga nem quem está no fim da cadeia: o órgão regulador que recebe um laudo ou o gestor que recebe um relatório também são clientes.\n• O mesmo agente pode ser fornecedor e cliente: o hotel entrega o enxoval sujo e recebe o limpo.\n\nPor que importa: cada cliente tem requisitos que definem o que é uma boa saída e quais indicadores medir. Olhar só o cliente final esconde as passagens entre setores, onde costumam estar as rupturas. Por isso, a boa prática é preencher a SIPOC a partir do processo e das saídas, listando para cada saída quem a recebe, interno ou externo.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.8,
+      "motivo": "Anki só pede os tópicos",
+      "fichas": [
+        "sipoc"
+      ]
+    },
+    {
+      "id": "q500000025",
+      "n": 25,
+      "area": "gestao-da-producao",
+      "tema": "estruturacao-da-rotina",
+      "pergunta": "Qual a diferença entre KPI e OPI? Dê 3 exemplos de cada num projeto de gestão da produção.",
+      "resposta": "KPI (key performance indicator) mede o resultado: o efeito que a empresa quer alcançar e que o cliente sente. É indicador de resultado, mostra o que já aconteceu e não é controlado diretamente pela equipe no dia a dia.\n\nOPI (operational performance indicator) mede a operação: se as atividades e rotinas que geram o resultado estão sendo executadas como planejado. É indicador de esforço e de processo, antecipa o resultado e é controlado pela equipe.\n\nA relação é de causa e efeito: melhore os OPIs para mover os KPIs, sem misturar os dois. É a mesma lógica que o Hangar usa no processo comercial (OPI: ligações por dia, reuniões agendadas; KPI: conversão, faturamento).\n\nExemplos num projeto de gestão da produção:\n\nKPIs\n1. Entregas no prazo e completas (OTIF, %) = pedidos entregues no prazo e completos ÷ total de pedidos;\n2. Índice de refugo e retrabalho (%) = peças defeituosas ÷ peças produzidas;\n3. Produtividade (peças por hora-homem) ou utilização da capacidade (%).\n\nOPIs\n1. Aderência à rotina de PCP (%) = reuniões diárias e programações publicadas no prazo ÷ previstas (move o OTIF);\n2. Inspeções de primeira peça realizadas ÷ previstas (%) (move o refugo);\n3. Manutenções preventivas realizadas ÷ planejadas (%) (move a produtividade e a utilização).",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 5
+      },
+      "notaMedia": 2.5,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "banco-de-indicadores",
+        "processo-comercial-outbound",
+        "pcp"
+      ]
+    },
+    {
+      "id": "q500000026",
+      "n": 26,
+      "area": "gestao-estrategica",
+      "tema": "descritivo-de-cargos-e-organograma",
+      "pergunta": "Uma organização tem funções sobrepostas, dificuldade de cobrança e falta de clareza nas responsabilidades. Que 3 ferramentas você usaria e por quê?",
+      "resposta": "Usaria DCO, Matriz RACI e POP, depois de mapear os processos (BPMN): sem as atividades mapeadas, cargos e responsabilidades são definidos no chute.\n\n1. DCO (Descritivo de Cargos e Organograma)\n    ◦ O organograma mostra quem responde a quem e, portanto, quem cobra quem;\n    ◦ O descritivo de cada cargo (pré-requisitos, perfil, atribuições, competências e capacitações) separa o que cabe a cada função e elimina as sobreposições;\n    ◦ Vira o contrato entre líder e liderado: as atribuições começam com verbo e são verificáveis, então podem ser cobradas.\n2. Matriz RACI\n    ◦ Desce do cargo para a atividade: em cada atividade crítica, define quem executa (R), quem aprova e responde pelo resultado (A), quem é consultado (C) e quem é informado (I);\n    ◦ Cada atividade tem pelo menos um R e um único A, o que expõe na hora as tarefas sem dono ou com dois donos.\n3. POP (Procedimento Operacional Padrão)\n    ◦ Padroniza, passo a passo, como cada atividade deve ser executada;\n    ◦ Cria um padrão objetivo para cobrar a execução e treinar quem entra.\n\nResumo: o DCO responde o que cabe a cada cargo, a RACI quem faz e quem responde em cada atividade, e o POP como fazer. Na Produtiva, o DCO pode vir acompanhado da RACI, e os dois entram juntos na etapa de definição de rotina e atribuições de escopos como Map e Mod e Estruturação Comercial.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 7
+      },
+      "notaMedia": 1.95,
+      "motivo": "Anki define as ferramentas uma a uma",
+      "fichas": [
+        "dco",
+        "raci",
+        "pop",
+        "bpmn"
+      ]
+    },
+    {
+      "id": "q500000027",
+      "n": 27,
+      "area": "gestao-estrategica",
+      "tema": "acompanhamento-estrategico",
+      "pergunta": "Uma empresa tem bons produtos, recursos financeiros e profissionais capacitados, mas baixa satisfação dos clientes por causa de desorganização e falta de padronização. Qual perspectiva do BSC priorizar para atacar a causa? Explique a relação de causa e efeito entre as perspectivas.",
+      "resposta": "Priorizar a perspectiva de Processos internos. A baixa satisfação (perspectiva Clientes) é o efeito; a causa é desorganização e falta de padronização, que são problemas de processo. A empresa já tem bons produtos, recursos financeiros e pessoas capacitadas; por isso, agir direto no cliente (ex.: campanha de relacionamento) trataria o sintoma, e capacitação genérica não resolveria a falta de padrão.\n\nRelação de causa e efeito (de baixo para cima):\n1. Aprendizado e crescimento: pessoas capacitadas, sistemas e cultura sustentam os processos;\n2. Processos internos: processos padronizados e eficientes entregam qualidade e prazo ao cliente;\n3. Clientes: a boa entrega gera satisfação, retenção e indicação;\n4. Financeira: clientes satisfeitos se convertem em receita, margem e lucro.\n\nO BSC é desenhado de cima para baixo (o que se quer no financeiro, como o cliente precisa ver a empresa, em que processos ser excelente e que capacidades isso exige) e funciona de baixo para cima: no mapa estratégico, cada perspectiva é causa da seguinte.\n\nDesdobramento no caso:\n• Processos internos: padronizar os processos críticos (mapeamento e POPs). Indicadores: % de processos padronizados, índice de retrabalho, entregas no prazo;\n• Aprendizado e crescimento: treinar a equipe nos novos padrões. Indicador: % da equipe treinada;\n• Clientes: aumentar a satisfação. Indicadores: CSAT ou NPS e nº de reclamações;\n• Financeira: aumentar a receita com clientes que voltam. Indicador: taxa de recompra.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 1.74,
+      "motivo": "Anki só lista as perspectivas",
+      "fichas": [
+        "bsc",
+        "pop"
+      ]
+    },
+    {
+      "id": "q500000028",
+      "n": 28,
+      "area": "gestao-estrategica",
+      "tema": "acompanhamento-estrategico",
+      "pergunta": "Num planejamento estratégico, o cliente define metas financeiras e de marketing ao mesmo tempo. Que ferramenta mantém a coerência entre as metas e os indicadores das áreas? Em que situação o OKR seria mais adequado?",
+      "resposta": "O BSC, com o mapa estratégico. Ele coloca as metas financeiras (perspectiva Financeira) e as de marketing (perspectiva Clientes: captação, participação de mercado, retenção) no mesmo mapa de causa e efeito, e cada objetivo recebe indicador, meta e iniciativa. Assim é possível checar se as metas de marketing bastam para gerar as financeiras e desdobrar os indicadores de cada área a partir do mesmo mapa, sem números desconectados.\n\nExemplo de checagem: meta de faturamento de R$ 1,2 milhão ÷ ticket médio de R$ 2.000 = 600 vendas; com conversão de 20%, o marketing precisa gerar 3.000 leads qualificados. Se a meta de marketing for 1.000 leads, as metas são incoerentes.\n\nO OKR é mais adequado quando:\n• A empresa é pequena ou nova, ou o mercado muda rápido, e ela precisa de ciclos curtos (trimestrais) e revisão frequente;\n• É preciso foco em poucas prioridades (3 a 5 objetivos) e metas desafiadoras;\n• O problema é falta de alinhamento ou de engajamento das equipes: os OKRs são públicos e desdobrados nos níveis organizacional, coletivo e individual;\n• Já existe um BSC ou uma visão de longo prazo e falta transformá-la em execução trimestral. Nesse caso os dois se complementam: o BSC dá a coerência de longo prazo e o OKR, o ritmo de execução.\n\nNa Produtiva, a metodologia de acompanhamento (OKR, BSC ou MWB) é escolhida com o cliente no Planejamento Estratégico.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 7
+      },
+      "notaMedia": 1.79,
+      "motivo": "Anki define BSC e OKR separados",
+      "fichas": [
+        "bsc",
+        "okr",
+        "funil-de-vendas"
+      ]
+    },
+    {
+      "id": "q500000029",
+      "n": 29,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Como SWOT cruzada, OKR e 5W2H podem ser usados em conjunto para transformar um diagnóstico estratégico em ações acompanháveis?",
+      "resposta": "As três formam uma sequência: a SWOT cruzada mostra onde agir, o OKR define que resultado alcançar e como medi-lo, e o 5W2H detalha quem faz o quê, como e até quando.\n\n1. SWOT cruzada (diagnóstico e prioridade)\n    ◦ Cruza forças e fraquezas (internas) com oportunidades e ameaças (externas), com pesos 0, 1 e 2 para a relação entre cada par;\n    ◦ Aponta os itens prioritários e o cenário predominante: Desenvolvimento (forças x oportunidades), Crescimento (fraquezas x oportunidades), Manutenção (forças x ameaças) ou Sobrevivência (fraquezas x ameaças).\n2. OKR (direção e medida)\n    ◦ Cada prioridade vira um objetivo qualitativo para o ciclo (geralmente trimestral), com 2 a 4 resultados-chave mensuráveis (de X para Y), cada um com um dono.\n3. 5W2H (execução)\n    ◦ Cada KR recebe as iniciativas que vão movê-lo, detalhadas em o quê, por quê, onde, quando, quem, como e quanto.\n\nExemplo: fraqueza \"processo comercial informal\" x oportunidade \"demanda crescente no segmento\" (cenário de Crescimento) → Objetivo: estruturar o comercial para capturar essa demanda; KR: aumentar a conversão de 10% para 20% no trimestre → 5W2H: implantar um CRM (como: configurar as etapas, importar a base e treinar o time), responsável gerente comercial, até 30/04, custo R$ 0 na versão gratuita.\n\nAcompanhamento: check-in semanal ou quinzenal do % de atingimento dos KRs e do status das ações; no fim do ciclo, avaliar o resultado e revisar a SWOT. Cuidado: KR é resultado, não tarefa; a tarefa vai para o 5W2H.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 12
+      },
+      "notaMedia": 2.2,
+      "motivo": "Anki trata cada ferramenta isolada",
+      "fichas": [
+        "swot",
+        "okr",
+        "plano-de-acao-5w2h"
+      ]
+    },
+    {
+      "id": "q500000030",
+      "n": 30,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Diferencie matriz BCG, matriz Ansoff e horizontes de inovação. Que decisão cada uma apoia?",
+      "resposta": "As três apoiam decisões de portfólio e crescimento, mas respondem a perguntas diferentes.\n\n• Matriz BCG\n    ◦ Cruza a taxa de crescimento do mercado com a participação relativa de mercado de cada produto ou unidade de negócio;\n    ◦ Estrela (alto crescimento, alta participação): investir para manter a liderança;\n    ◦ Vaca leiteira (baixo crescimento, alta participação): manter e usar o caixa para financiar os outros;\n    ◦ Interrogação (alto crescimento, baixa participação): investir seletivamente ou abandonar;\n    ◦ Abacaxi (baixo crescimento, baixa participação): descontinuar ou reposicionar;\n    ◦ Decisão: como alocar recursos entre os produtos do portfólio atual.\n• Matriz Ansoff\n    ◦ Cruza produtos (atuais ou novos) com mercados (atuais ou novos);\n    ◦ Estratégias: penetração de mercado (menor risco), desenvolvimento de mercado e desenvolvimento de produto (risco intermediário) e diversificação (maior risco);\n    ◦ Decisão: por qual caminho crescer e quanto risco assumir.\n• Horizontes de inovação (modelo dos três horizontes da McKinsey)\n    ◦ H1: defender e melhorar o negócio principal, com inovação incremental e resultado no curto prazo;\n    ◦ H2: construir negócios emergentes, adjacentes ao atual, no médio prazo;\n    ◦ H3: criar opções para o futuro, com apostas disruptivas e mais incertas, no longo prazo;\n    ◦ Decisão: como distribuir no tempo o investimento em inovação, para não viver só do negócio atual nem apostar tudo no incerto (uma referência comum é 70% no H1, 20% no H2 e 10% no H3).\n\nResumo: a BCG olha o portfólio atual (onde investir ou desinvestir), a Ansoff a direção do crescimento (para onde crescer) e os horizontes o tempo da inovação (quanto investir no presente e no futuro). Na Produtiva, BCG e Ansoff são entregáveis do Planejamento de Marketing e da Idealização e Desenvolvimento de Novos Produtos.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 7
+      },
+      "notaMedia": 1.6,
+      "motivo": "56% de notas ruins; não existe no Anki",
+      "fichas": []
+    },
+    {
+      "id": "q500000031",
+      "n": 31,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "De que forma a análise das 5 forças de Porter pode embasar uma decisão de expandir ou retrair operações?",
+      "resposta": "As 5 forças medem a atratividade estrutural do setor: quanto mais intensas, menor a rentabilidade que sobra para quem atua nele. Para decidir, analise o mercado atual e o mercado-alvo (nova região, segmento ou linha) e compare. Na Produtiva, cada força recebe nota de 0 a 5 (média das questões determinantes, invertendo as que são favoráveis à empresa), e a força de maior média é a principal ameaça.\n\nSinais para expandir:\n• Rivalidade moderada e mercado em crescimento;\n• Clientes pulverizados e fornecedores com alternativas (baixo poder de barganha);\n• Poucos substitutos;\n• Barreiras de entrada que a empresa consegue vencer e que depois a protegem de novos entrantes.\n\nSinais para retrair ou reposicionar:\n• Guerra de preços com produto pouco diferenciado;\n• Poucos clientes grandes impondo preço ou fornecedor dominante comprimindo a margem;\n• Substitutos ganhando espaço e barreiras baixas atraindo entrantes.\n\nNesse cenário, a decisão pode ser sair da linha ou da região menos rentável, concentrar-se num nicho em que as forças são mais fracas ou diferenciar a oferta.\n\nA análise não decide sozinha: mostra a atratividade do setor, não a capacidade da empresa. Cruze com a SWOT (forças e fraquezas internas), o TAM, SAM e SOM (tamanho do mercado) e a capacidade operacional e financeira para sustentar a expansão. Ex.: um restaurante cujos clientes comparam preço em aplicativos e que enfrenta substitutos fortes (marmitas, dark kitchens) não deve abrir outra unidade para competir por preço; só vale expandir com proposta diferenciada e foco em fidelização.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 8
+      },
+      "notaMedia": 2.38,
+      "motivo": "Anki só pede as ferramentas de análise",
+      "fichas": [
+        "porter",
+        "swot",
+        "tam-sam-som"
+      ]
+    },
+    {
+      "id": "q500000032",
+      "n": 32,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Relacione os escopos de gerenciamento financeiro, capacidade produtiva e estruturação comercial aos quadrantes do BMC.",
+      "resposta": "Cada escopo fortalece uma parte do BMC, e a proposta de valor, no centro, depende dos três:\n\n• Estruturação comercial → lado do cliente\n    ◦ Segmentos de clientes: ICP e buyer persona definem para quem vender;\n    ◦ Canais: como o cliente conhece, avalia, compra e recebe (jornada do cliente, prospecção, cadência);\n    ◦ Relacionamento com clientes: como conquistar, reter e atender no pós-venda (CRM, rotina comercial);\n    ◦ Reflete em Fontes de receita: conversão e ticket médio.\n• Capacidade produtiva → lado da operação\n    ◦ Atividades-chave: processos mapeados e modelados e tempo padrão das atividades;\n    ◦ Recursos-chave: pessoas, máquinas e capacidade instalada, com o gargalo identificado;\n    ◦ Reflete na Estrutura de custos (ociosidade, horas extras) e na própria proposta de valor (prazo e volume que a empresa consegue cumprir).\n• Gerenciamento financeiro → base do canvas (viabilidade)\n    ◦ Estrutura de custos: classificação de gastos e DRE mostram para onde vai o dinheiro;\n    ◦ Fontes de receita: receita por produto ou canal, margens e inadimplência;\n    ◦ Também atua em Atividades-chave ao mapear e modelar os processos financeiros.\n\nLeitura integrada: o comercial gera demanda, a capacidade diz quanto dela a empresa consegue atender e o financeiro mostra se esse crescimento dá lucro. Vender mais sem capacidade cria gargalo e atraso; produzir mais sem canal cria estoque ou ociosidade. Na Produtiva, o BMC abre a etapa de entendimento de negócio do Gerenciamento Financeiro e da Estruturação Comercial; na prática, o bloco mais fraco do canvas ajuda a indicar qual escopo propor.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 11
+      },
+      "notaMedia": 1.95,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "bmc",
+        "icp",
+        "buyer-persona",
+        "jornada-do-cliente",
+        "crm",
+        "estudo-de-capacidade-produtiva",
+        "dre"
+      ]
+    },
+    {
+      "id": "q500000033",
+      "n": 33,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Uma empresa tem proposta de valor inovadora, bons parceiros e equipe capacitada, mas baixa conversão e abandono de clientes. O público existe e valoriza o produto, porém não consegue conhecê-lo, comprá-lo nem receber suporte. Qual quadrante do BMC priorizar?",
+      "resposta": "Priorizar Canais. No BMC, os canais cobrem cinco fases da relação com o cliente: conhecimento, avaliação, compra, entrega e pós-venda (suporte). O caso descreve falhas exatamente nessas fases: o cliente não conhece o produto, não consegue comprá-lo e não recebe suporte. Os outros blocos estão bem: o segmento existe, a proposta de valor é valorizada e parcerias e recursos (equipe) são fortes.\n\nO que fazer:\n• Mapear a jornada do cliente AS IS e o funil para achar em qual etapa o cliente se perde (taxa de conversão por etapa);\n• Conhecimento: reforçar a divulgação onde o público está (inbound, prospecção ativa, canais de parceiros);\n• Compra: simplificar o fechamento (WhatsApp, site, checkout, formas de pagamento);\n• Suporte: estruturar o pós-venda e o atendimento (onboarding, SAC, acompanhamento);\n• Medir conversão por etapa, churn e CSAT ou NPS.\n\nEm seguida, trabalhar Relacionamento com clientes para reduzir o abandono depois da compra (atendimento personalizado, pós-venda ativo, fidelização). Na Produtiva, esse problema é atacado pela Estruturação Comercial, com a jornada do cliente AS IS e TO BE.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 11
+      },
+      "notaMedia": 1.95,
+      "motivo": "Anki só lista os quadrantes",
+      "fichas": [
+        "bmc",
+        "jornada-do-cliente",
+        "funil-de-vendas",
+        "churn-ltv"
+      ]
+    },
+    {
+      "id": "q500000034",
+      "n": 34,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Quais quadrantes o Lean Canvas tem que o BMC não tem? Em que situação usar cada um?",
+      "resposta": "O Lean Canvas mantém Segmentos de clientes (destacando os early adopters), Proposta de valor (que vira proposta de valor única), Canais, Fontes de receita e Estrutura de custos, e troca 4 blocos do BMC:\n• Problema (no lugar de Parcerias-chave): as principais dores do cliente (de 1 a 3) e as alternativas que ele usa hoje;\n• Solução (no lugar de Atividades-chave): o mínimo de funcionalidades que resolve cada problema;\n• Métricas-chave (no lugar de Recursos-chave): os números que mostram se o negócio está funcionando, como aquisição, ativação, retenção e receita;\n• Vantagem injusta (no lugar de Relacionamento com clientes): o que os concorrentes não conseguem copiar ou comprar com facilidade.\n\nQuando usar cada um:\n• Lean Canvas: startups, novos produtos ou ideias ainda não validadas, com alta incerteza. O foco é o encaixe problema-solução e testar as hipóteses mais arriscadas antes de investir;\n• BMC: empresas em operação, com modelo de negócio definido, para descrever como criam, entregam e capturam valor e diagnosticar o negócio. Mantém parceiros, atividades, recursos e relacionamento, que importam quando a operação já existe.\n\nNa Produtiva, o BMC abre o entendimento de negócio de vários escopos; para uma ideia ainda não validada e de alto risco, o Hangar recomenda o Lean Canvas.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 11
+      },
+      "notaMedia": 1.95,
+      "motivo": "Anki traz os quadrantes, não a comparação",
+      "fichas": [
+        "bmc"
+      ]
+    },
+    {
+      "id": "q500000035",
+      "n": 35,
+      "area": "gestao-estrategica",
+      "tema": "estrategia-de-negocios",
+      "pergunta": "Cite uma ferramenta para analisar concorrentes e outra para analisar clientes. Que decisão cada uma apoia?",
+      "resposta": "• Concorrentes: Matriz de Concorrentes\n    ◦ Compara a empresa, lado a lado, com seus principais concorrentes (até 5 ou 6 marcas no total) em critérios que importam para o consumidor (preço, qualidade, atendimento, prazo, presença digital), com notas baseadas em evidências (site, avaliações, Reclame Aqui, cliente oculto);\n    ◦ Mostra onde a empresa tem diferencial, paridade ou desvantagem e onde há gaps de mercado;\n    ◦ Decisão que apoia: posicionamento e proposta de valor, preço e prioridades de melhoria e de comunicação (ex.: divulgar o diferencial de prazo e corrigir a desvantagem no atendimento).\n• Clientes: ICP (perfil de cliente ideal)\n    ◦ Analisa a carteira atual (receita, margem, recorrência, esforço de venda) para achar o perfil que gera mais resultado com menos esforço;\n    ◦ Decisão que apoia: em quem concentrar o esforço comercial e de marketing, ou seja, quais segmentos prospectar, que critérios usar para qualificar ou descartar leads e por quais canais chegar a eles.\n\nAs duas se complementam: o ICP diz para quem vender e a matriz de concorrentes diz como se diferenciar diante desse público. Para entender o comportamento do cliente (dores, motivações, objeções), complemente o ICP com a buyer persona; para coletar dados da concorrência, use o cliente oculto.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.0,
+      "motivo": "Todas as notas foram ruins",
+      "fichas": [
+        "matriz-de-concorrentes",
+        "icp",
+        "buyer-persona",
+        "cliente-oculto"
+      ]
+    },
+    {
+      "id": "q500000036",
+      "n": 36,
+      "area": "gestao-estrategica",
+      "tema": "cultura-organizacional",
+      "pergunta": "Diferencie a pesquisa de cultura (OCAI) da pesquisa de clima (PCO): o que cada uma mede, quando usar e como o resultado vira plano de ação, por exemplo numa empresa com falta de engajamento.",
+      "resposta": "• OCAI (pesquisa de cultura)\n    ◦ O que mede: o tipo de cultura predominante, ou seja, valores e pressupostos compartilhados, estáveis e de mudança lenta. Classifica em clã, inovativa (adhocracia), mercado e hierárquica, em 6 dimensões, comparando a cultura de hoje com a desejada;\n    ◦ Quando usar: antes de uma mudança estratégica ou organizacional, para saber se a cultura sustenta a direção que a empresa quer seguir.\n• PCO (pesquisa de clima)\n    ◦ O que mede: a percepção e a satisfação dos colaboradores com o ambiente de trabalho num dado momento (liderança, comunicação, reconhecimento, feedback, carga de trabalho, relacionamentos). Muda rápido e funciona como termômetro;\n    ◦ Quando usar: diante de desmotivação, conflitos ou rotatividade, e de forma periódica (semestral ou anual) para acompanhar a evolução.\n\nEm resumo: cultura é o jeito de ser da empresa (causa, longo prazo); clima é como as pessoas estão se sentindo agora (efeito, curto prazo).\n\nDo resultado ao plano de ação, numa empresa com falta de engajamento:\n1. PCO (ganho rápido): identificar os temas críticos (ex.: feedback raro, pouco reconhecimento, sobrecarga) e atacar cada um com 5W2H: ritual mensal de feedback, programa de reconhecimento, revisão da carga. Indicador: % de respostas favoráveis (notas 4 e 5), com nova PCO em 6 meses;\n2. OCAI (mudança duradoura): ler a distância entre a cultura de hoje e a desejada (ex.: hierárquica forte, equipe querendo mais clã) e transformá-la em ações estruturais via OKRs: desenvolvimento de lideranças, rituais de integração, critérios de reconhecimento coerentes com a cultura desejada;\n3. Devolutiva à equipe: pesquisar e não agir piora o clima.\n\nNa Produtiva, o Diagnóstico Organizacional junta OCAI, frases de clima e IBACO reduzido num formulário único, e os planos de ação saem com OKRs, KPIs e 5W2H.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 10
+      },
+      "notaMedia": 2.19,
+      "motivo": "Anki define cada pesquisa separada",
+      "fichas": [
+        "ocai",
+        "pco",
+        "diagnostico-de-cultura",
+        "okr",
+        "plano-de-acao-5w2h",
+        "feedback"
+      ]
+    },
+    {
+      "id": "q500000037",
+      "n": 37,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-e-implementacao-de-gameficacao",
+      "pergunta": "Quais são os 4 perfis de jogadores na gamificação e que estratégia de engajamento funciona para cada um?",
+      "resposta": "No Hangar, os perfis seguem a tipologia de Bartle (killers, achievers, socializers e explorers):\n\n• Predadores ou assassinos (killers)\n    ◦ Querem competir e vencer os outros;\n    ◦ Estratégia: rankings, desafios diretos entre pessoas ou equipes, placar visível e premiação para os primeiros colocados, com regras claras para a competição não virar conflito.\n• Conquistadores (achievers)\n    ◦ Querem atingir objetivos e acumular conquistas;\n    ◦ Estratégia: metas progressivas, missões de longo prazo, níveis, medalhas e barra de progresso.\n• Socializadores (socializers)\n    ◦ Querem interagir e colaborar;\n    ◦ Estratégia: desafios e metas em grupo, premiação coletiva, reconhecimento entre colegas e momentos de integração.\n• Exploradores (explorers)\n    ◦ Querem descobrir e aprender;\n    ◦ Estratégia: conteúdos e desafios desbloqueáveis, missões surpresa, trilhas de aprendizado e espaço para propor novidades.\n\nComo toda equipe mistura perfis, mapeie os colaboradores antes de desenhar a mecânica e combine elementos para todos. Gamificação só com ranking engaja os predadores e afasta socializadores e exploradores.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.93,
+      "motivo": "Anki não tem os perfis",
+      "fichas": [
+        "gamificacao"
+      ]
+    },
+    {
+      "id": "q500000038",
+      "n": 38,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-comercial",
+      "pergunta": "O que são MAPAN (BATNA) e ZOPA e como usá-los ao negociar uma proposta com o cliente?",
+      "resposta": "• MAPAN (BATNA): Melhor Alternativa Para um Acordo Negociado. É o que cada lado faz se o acordo não sair (outro cliente, outro fornecedor, fazer internamente, não fazer nada). Dela sai o preço de reserva: o mínimo que o vendedor aceita e o máximo que o comprador paga.\n• ZOPA: Zona de Possível Acordo. É o intervalo entre o preço de reserva do vendedor e o do cliente. Se o mínimo do vendedor for maior que o máximo do cliente, não há ZOPA.\n\nComo usar ao negociar uma proposta:\n1. Antes da reunião, defina sua MAPAN e seu preço de reserva (nunca abaixo do custo mais a margem mínima);\n2. Estime a MAPAN do cliente: contratar um concorrente, fazer sozinho ou não fazer nada (e quanto custa o problema continuar), usando o orçamento levantado na qualificação;\n3. Calcule a ZOPA e defina a abertura (perto do topo da zona), a meta e o limite;\n4. Planeje concessões com contrapartida: antes de dar desconto, ajuste escopo, prazo ou forma de pagamento;\n5. Na conversa, reforce o valor (as dores e implicações levantadas no diagnóstico) antes de falar de preço e nunca revele seu limite;\n6. Sem ZOPA, reduza o escopo ou não feche: fechar no prejuízo é pior do que perder a venda.\n\nExemplo: o vendedor aceita a partir de R$ 1.500 e o cliente paga até R$ 2.000; a ZOPA vai de R$ 1.500 a R$ 2.000, e fechar em R$ 1.800 é bom para os dois. Melhorar a própria MAPAN (ter outras oportunidades em andamento) é o que dá poder de negociação.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 4
+      },
+      "notaMedia": 2.33,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "batna-zopa",
+        "bant",
+        "gpctba-ci"
+      ]
+    },
+    {
+      "id": "q500000039",
+      "n": 39,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-comercial",
+      "pergunta": "Diferencie SPIN, BANT e GPCTBA-C&I. Em que momento do processo comercial cada um é usado?",
+      "resposta": "• BANT: Budget (orçamento), Authority (autoridade), Need (necessidade) e Timing (prazo). Checklist rápido de qualificação: o lead tem verba, quem decide, necessidade real e prazo? Bom para ticket menor e ciclo curto; raso para vendas complexas.\n• GPCTBA C&I: Goals (objetivos), Plans (planos), Challenges (desafios), Timeline (prazo), Budget, Authority, Consequences e Implications (o que acontece se a meta não for atingida e o que muda se for). Qualificação consultiva e profunda, para B2B de ticket alto e ciclo longo, como consultoria; consequências e implicações criam urgência.\n• SPIN Selling: perguntas de Situação, Problema, Implicação e Necessidade de solução. Não é checklist de qualificação, é técnica de condução da conversa: faz o cliente enxergar o tamanho da dor e verbalizar o valor da solução.\n\nMomento no processo comercial:\n1. Pré-qualificação pelo ICP (porte, segmento, região);\n2. Qualificação: BANT, quando a venda é simples, ou GPCTBA C&I, quando é consultiva;\n3. Reunião de diagnóstico: SPIN, junto com o aprofundamento do GPCTBA C&I, para entender a dor e suas implicações;\n4. Proposta e negociação: as implicações e necessidades ditas pelo cliente viram o argumento de valor e ajudam a contornar objeções.\n\nNa Produtiva, o SDR qualifica o lead e marca a reunião de diagnóstico, e o closer conduz o diagnóstico; os roteiros de abordagem ensinados se baseiam em SPIN e GPCTBA C&I.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 7
+      },
+      "notaMedia": 2.06,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "bant",
+        "gpctba-ci",
+        "spin-selling",
+        "processo-comercial-outbound",
+        "roteiro-de-abordagem",
+        "diagnostico-assertivo"
+      ]
+    },
+    {
+      "id": "q500000040",
+      "n": 40,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-comercial",
+      "pergunta": "Diferencie inbound e outbound, explique o que é um fluxo de cadência e cite 2 indicadores para acompanhar o outbound.",
+      "resposta": "• Inbound: o cliente vai até a empresa. Ela atrai quem já tem interesse com conteúdo, redes sociais, SEO e tráfego pago e conduz esse lead pelo funil até a compra. Gera leads mais aquecidos e escala, mas o orgânico demora a dar resultado.\n• Outbound: a empresa vai até o cliente. Faz prospecção ativa a partir de listas de leads do ICP, por ligação, e-mail, LinkedIn ou visita. É mais rápido e previsível e indicado para B2B de ticket alto com poucos decisores, mas o custo por lead é maior. Na Produtiva, o SDR faz prospecção ativa: liga para a empresa, qualifica o lead e marca a reunião de diagnóstico.\n\nFluxo de cadência: sequência planejada de contatos com o lead, com dia, canal, objetivo e mensagem de cada toque (ex.: 6 a 8 toques em 15 a 20 dias, alternando ligação, WhatsApp e e-mail em D1, D2, D4, D7, D10 e D15). Tem regras de saída: se o lead respondeu, vai para a qualificação; se não respondeu até o último toque, recebe uma mensagem de encerramento e volta para a nutrição. Evita que o lead esfrie por falta de follow-up sem tornar o contato invasivo, e cada toque é registrado no CRM.\n\nIndicadores do outbound:\n1. Taxa de agendamento = reuniões agendadas ÷ leads abordados × 100: mostra se a lista, a abordagem e a cadência funcionam;\n2. Taxa de conversão = vendas ÷ oportunidades (reuniões realizadas) × 100: mostra a qualidade da qualificação e do fechamento.\n\nVale também acompanhar OPIs como ligações por dia e taxa de resposta por toque.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 7
+      },
+      "notaMedia": 2.21,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "inbound-marketing",
+        "processo-comercial-outbound",
+        "fluxo-de-cadencia",
+        "funil-de-vendas",
+        "crm"
+      ]
+    },
+    {
+      "id": "q500000041",
+      "n": 41,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-comercial",
+      "pergunta": "Quais são os 8 Ps do marketing de serviços e como eles se aplicam a uma consultoria como a Produtiva?",
+      "resposta": "Os 8 Ps do marketing de serviços ampliam os 4 Ps porque serviço é intangível, produzido junto com o cliente e dependente de pessoas. Aplicados à Produtiva:\n\n• Elementos do produto: o que é entregue. Os escopos de produção, finanças, estratégia e tecnologia, cada um com etapas e entregáveis definidos, além de manuais, dashboards e treinamentos;\n• Lugar e tempo: onde e quando o serviço acontece. Reuniões e visitas ao cliente, presenciais ou online, com o projeto executado em sprints conforme o cronograma;\n• Processo: como o serviço é prestado. O SDR prospecta, o closer faz o diagnóstico e o repasse, o gerente monta o cronograma e o closer apresenta a proposta; depois vêm RAC, sprints, RAF e pós-projeto;\n• Produtividade e qualidade: entregar bem com os recursos disponíveis. Equipe de 1 gerente e 2 consultores, escopos e ferramentas padronizados no Hangar, validação do cronograma pelo diretor de projetos e CSAT e NPS para medir a qualidade percebida;\n• Pessoas: os consultores são o serviço. Capacitação, feedbacks e acompanhamento dos membros; do lado do cliente, um gestor disponível para coproduzir o projeto;\n• Promoção e educação: prospecção ativa, eventos e networking, cases e depoimentos de clientes; educar o cliente sobre o que será feito (diagnóstico, proposta, RAC) e deixá-lo autônomo (treinamentos e manuais);\n• Evidência física: tornar tangível o que é intangível. Proposta, cronograma, relatórios, dashboards, manuais, apresentação final, placa de finalização e cases registrados;\n• Preço e outros custos: o preço sai do cronograma (esforço do escopo), e o cliente também paga com tempo e esforço (reuniões, dados, implementação), o que precisa ser alinhado desde a RAC.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 9
+      },
+      "notaMedia": 2.05,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "diagnostico-assertivo",
+        "csat",
+        "nps"
+      ]
+    },
+    {
+      "id": "q500000042",
+      "n": 42,
+      "area": "gestao-estrategica",
+      "tema": "estruturacao-comercial",
+      "pergunta": "O que são LTV e CAC? O que significa a razão LTV/CAC ser igual a 1 e que relação é considerada saudável?",
+      "resposta": "• LTV (Lifetime Value): quanto um cliente gera para a empresa durante todo o relacionamento. LTV = ticket médio × nº médio de compras por período × tempo médio de relacionamento (em períodos). O tempo pode ser estimado por 1 ÷ churn, e o ideal é calcular com margem, não só com receita.\n• CAC (Custo de Aquisição de Cliente): quanto custa conquistar um cliente novo. CAC = investimento total em marketing e vendas no período (mídia, salários e comissões do time comercial, ferramentas, eventos) ÷ nº de clientes novos no mesmo período.\n\nLTV/CAC = 1: cada cliente devolve exatamente o que custou para ser conquistado. A aquisição só empata: não sobra nada para pagar a operação e gerar lucro. Se o LTV foi calculado sobre a receita, e não sobre a margem, a empresa perde dinheiro a cada cliente. Crescer assim consome caixa sem criar valor.\n\nRelação saudável: LTV/CAC de pelo menos 3 (3:1). Abaixo disso, reduza o CAC (ICP e qualificação melhores, canais mais baratos, mais conversão) ou aumente o LTV (retenção, menos churn, ticket maior, upsell e cross-sell). Muito acima de 5 pode indicar que a empresa investe pouco em aquisição e cresce menos do que poderia.\n\nExemplo: churn mensal de 5% → tempo médio de 20 meses; ticket de R$ 150 e 2 compras por mês → LTV = 150 × 2 × 20 = R$ 6.000. Com CAC de R$ 2.000, LTV/CAC = 3.",
+      "recorrencia": {
+        "semestres": 2,
+        "sabatinas": 3
+      },
+      "notaMedia": 3.0,
+      "motivo": "Não existe no Anki",
+      "fichas": [
+        "churn-ltv",
+        "inbound-marketing"
+      ]
+    },
+    {
+      "id": "q500000043",
+      "n": 43,
+      "area": "gestao-financeira",
+      "tema": "custeio-e-precificacao",
+      "pergunta": "Por que, no custeio por absorção, aumentar o volume de produção pode reduzir o custo unitário mesmo sem reduzir os gastos? Que risco isso traz para a análise?",
+      "resposta": "Porque, no custeio por absorção, os custos fixos de produção (aluguel da fábrica, supervisão, depreciação das máquinas) são rateados entre as unidades produzidas. O custo variável por unidade não muda, mas a parcela fixa por unidade cai quando o volume sobe: é a diluição dos custos fixos.\n\nCusto unitário (absorção) = custo variável unitário + custos fixos de produção ÷ quantidade produzida\n\nExemplo: custos fixos de R$ 10.000/mês e custo variável de R$ 5/un.\n• 1.000 un: 5 + 10.000 ÷ 1.000 = R$ 15/un\n• 2.000 un: 5 + 10.000 ÷ 2.000 = R$ 10/un\nO gasto total subiu de R$ 15.000 para R$ 20.000 e, mesmo assim, o custo unitário caiu 33%.\n\nRiscos para a análise:\n• Lucro inflado pelo estoque: o custo fixo das unidades não vendidas fica no estoque, fora do CPV. Vendendo 1.000 un nos dois casos, o CPV cai de R$ 15.000 para R$ 10.000 só porque se produziu mais: R$ 5.000 de custo fixo foram para o estoque. O lucro sobe sem nenhuma venda a mais, porque esse custo só vai para a DRE quando o estoque for vendido, e o caixa já foi gasto em produto parado.\n• Preço apoiado em volume irreal: markup sobre um custo calculado com volume que não se confirma gera preço que não cobre os fixos. Se o volume cai, o custo unitário sobe, e repassar isso ao preço pode derrubar ainda mais as vendas.\n• Comparação enganosa entre produtos: o custo unitário depende do volume e do critério de rateio, então um produto pode parecer deficitário sem ser.\n\nComo se proteger: para decisões gerenciais (preço mínimo, desconto, corte de produto, metas), use o custeio variável e a margem de contribuição, em que o lucro acompanha as vendas, não a produção. No custeio por absorção, rateie os fixos pela capacidade normal de produção (CPC 16), não pelo volume do mês, e leia o lucro junto com a variação do estoque.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 12
+      },
+      "notaMedia": 1.6,
+      "motivo": "Nessa pergunta, todas as notas foram ruins",
+      "fichas": [
+        "metodos-de-custeio",
+        "markup"
+      ]
+    },
+    {
+      "id": "q500000044",
+      "n": 44,
+      "area": "gestao-financeira",
+      "tema": "custeio-e-precificacao",
+      "pergunta": "O que significa um markup negativo? Além do markup, que fatores pesam na definição do preço, e como o ponto de equilíbrio entra nessa decisão?",
+      "resposta": "Markup negativo: pela fórmula usada na Produtiva, Markup = 100% ÷ [100% − (%DF + %DV + %Impostos + %Lucro)], com os percentuais calculados sobre o preço de venda. Ele fica negativo quando essa soma passa de 100%: despesas, impostos e lucro desejado consomem mais que o preço inteiro e não sobra nada para o custo do produto. Nenhum preço atende a essas premissas, então o resultado não serve para formar preço: é um alerta. Causas comuns: despesas fixas grandes demais para o faturamento (o %DF explode com receita baixa), meta de lucro irreal ou erro de cálculo. A correção vem da estrutura de gastos, do volume ou da meta de lucro. Se o markup for lido como percentual sobre o custo, negativo significa vender abaixo do custo unitário.\n\nAlém do markup, pesam no preço:\n• Custos e despesas: definem o piso.\n• Mercado: preço dos concorrentes, valor percebido e disposição a pagar do público-alvo, posicionamento da marca; definem o teto.\n• Demanda e capacidade: quanto o volume reage ao preço e quanto a empresa consegue entregar.\n• Estratégia e canal: penetração ou premium, papel do produto no mix, taxas e comissões do canal.\n\nPonto de equilíbrio:\nPE (unidades) = custos e despesas fixos ÷ margem de contribuição unitária\nCada preço gera uma margem de contribuição e, portanto, um PE. O preço só se sustenta se o volume necessário para empatar couber na demanda realista e na capacidade. Exemplo: fixos de R$ 12.000/mês e gastos variáveis de R$ 18/un. A R$ 30, MC = R$ 12 e PE = 1.000 un; a R$ 25, MC = R$ 7 e PE ≈ 1.715 un. Um desconto de 17% exige 71% mais vendas só para empatar. E preço abaixo dos gastos variáveis (MC negativa) nunca se paga: quanto mais vende, mais perde.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.91,
+      "motivo": "Markup negativo não existe no Anki",
+      "fichas": [
+        "markup",
+        "ponto-de-equilibrio",
+        "matriz-de-concorrentes"
+      ]
+    },
+    {
+      "id": "q500000045",
+      "n": 45,
+      "area": "gestao-financeira",
+      "tema": "custeio-e-precificacao",
+      "pergunta": "Um cliente quer saber o preço dos seus produtos, projetar os gastos e avaliar a saúde financeira da empresa. Quais escopos você proporia e em que ordem? Justifique.",
+      "resposta": "Proporia três escopos, nesta ordem, cada um respondendo a uma parte da dor:\n\n1. Gerenciamento e Controle Financeiro, para avaliar a saúde financeira\n    ◦ Mapeia os processos financeiros, coleta e classifica os gastos, estrutura a DRE, parametriza o sistema ou a planilha, define indicadores e dashboard e entrega o relatório de saúde financeira, com rotina e treinamento.\n2. Custeio e Precificação, para saber o preço\n    ◦ Sobre os gastos classificados, faz rateio e rastreio, chega ao custo unitário e à DRE por produto, calcula o markup com os percentuais de despesas e impostos da DRE e compara o preço com os concorrentes.\n3. Planejamento Financeiro, para projetar os gastos\n    ◦ Parte dos dados e da classificação dos gastos, analisa o mercado e monta cenários pessimista, realista e otimista, com planos de ação.\n\nPor que essa ordem: cada escopo consome o que o anterior produz.\n• Custeio e Planejamento têm como risco a falta de dados financeiros. O Gerenciamento organiza esses dados e deixa uma rotina que gera histórico confiável.\n• O markup usa o %DF, o %DV e o %Impostos tirados da DRE, e o rateio exige os gastos já classificados. Precificar antes disso é aplicar markup sobre custo errado.\n• O Planejamento pede DRE e certa maturidade de dados, e a projeção de receita usa os preços revistos. Projetar antes é projetar o erro.\n\nSe o cliente já tiver DRE e gastos classificados confiáveis, dá para começar direto pelo Custeio; o Planejamento continua por último. O EVE não entra: avalia investimento novo, que não é a dor aqui, e a Produtiva não executa mais esse escopo.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 3
+      },
+      "notaMedia": 1.2,
+      "motivo": "Anki tem a ordem, não o diagnóstico a partir da dor do cliente",
+      "fichas": [
+        "dre",
+        "metodos-de-custeio",
+        "markup",
+        "matriz-de-concorrentes",
+        "banco-de-indicadores",
+        "projecao-financeira-cenarios"
+      ]
+    },
+    {
+      "id": "q500000046",
+      "n": 46,
+      "area": "gestao-financeira",
+      "tema": "gerenciamento-financeiro",
+      "pergunta": "Monte a estrutura da DRE, da receita bruta ao lucro líquido. A DRE segue o regime de caixa ou o de competência? Por quê?",
+      "resposta": "Estrutura da DRE (padrão do CPC 26):\n• Receita bruta de vendas e serviços\n    ◦ (−) Deduções: devoluções, abatimentos, descontos incondicionais e impostos sobre vendas (ICMS, ISS, PIS, COFINS ou o DAS do Simples)\n• (=) Receita líquida\n    ◦ (−) Custo dos produtos, mercadorias ou serviços vendidos (CPV, CMV ou CSP)\n• (=) Lucro bruto\n    ◦ (−) Despesas operacionais: com vendas, administrativas e gerais\n    ◦ (±) Outras receitas e despesas operacionais\n• (=) Resultado operacional, antes do resultado financeiro\n    ◦ (±) Resultado financeiro: receitas financeiras − despesas financeiras (juros, tarifas)\n• (=) Resultado antes do IR e da CSLL\n    ◦ (−) IR e CSLL\n    ◦ (−) Participações estatutárias, quando houver\n• (=) Lucro (ou prejuízo) líquido do exercício\n\nRegime: competência. A DRE mede o desempenho econômico do período, confrontando as receitas ganhas nele com os custos e despesas incorridos para gerá-las, não importa quando o dinheiro entra ou sai. É o que exigem a Lei 6.404 (art. 177 e art. 187, §1º) e o CPC 26, que manda elaborar as demonstrações por competência, exceto a de fluxos de caixa. Exemplo: uma venda de dezembro parcelada em 3x é receita inteira de dezembro; o seguro anual pago em janeiro vira 1/12 de despesa por mês.\n\nO regime de caixa fica para o fluxo de caixa. Os dois se complementam: a DRE diz se a empresa dá lucro; o fluxo de caixa, se há dinheiro para pagar as contas. Dá para ter lucro e faltar caixa (vendas a prazo, estoque alto), e o contrário.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 6
+      },
+      "notaMedia": 1.58,
+      "motivo": "Anki só define a DRE",
+      "fichas": [
+        "dre",
+        "fluxo-de-caixa"
+      ]
+    },
+    {
+      "id": "q500000047",
+      "n": 47,
+      "area": "gestao-financeira",
+      "tema": "gerenciamento-financeiro",
+      "pergunta": "Se uma empresa mistura regime de caixa e de competência nos registros, que distorções isso causa nos indicadores e nas decisões?",
+      "resposta": "Misturar os regimes quebra a confrontação entre a receita e os gastos que a geraram. O caso típico é lançar as vendas quando acontecem (competência) e os gastos quando são pagos (caixa). Exemplo: a empresa compra R$ 20.000 de estoque à vista em março e o vende em abril e maio. Março leva o custo inteiro sem a receita correspondente, e abril e maio mostram margens infladas, sem nenhuma mudança na operação. Se o CMV também for lançado na venda, o mesmo estoque é contado duas vezes.\n\nDistorções nos indicadores:\n• Lucratividade, margem bruta e margem de contribuição oscilam com o calendário de pagamentos (13º, impostos anuais, compras grandes), não com o desempenho.\n• Dupla contagem ou omissão: venda a prazo lançada na venda e de novo no recebimento; gasto que cai entre os dois critérios e some.\n• %DF, %DV e %Impostos sobre a receita saem errados, e com eles o markup e o ponto de equilíbrio.\n• Comparações entre meses, sazonalidade e a base de qualquer projeção viram ruído.\n• O resultado não representa nem lucro nem caixa: não dá para medir com confiança prazo médio de recebimento, inadimplência ou necessidade de capital de giro.\n\nDistorções nas decisões:\n• Preço e desconto definidos sobre margens erradas.\n• Corte de um produto que só parecia ruim por causa de um pagamento concentrado, ou manutenção de um que dá prejuízo.\n• Retirada de lucro, contratação ou investimento apoiados num lucro que não existe, ou empréstimo desnecessário por um prejuízo aparente.\n• Metas de venda calculadas sobre um ponto de equilíbrio errado e planejamento financeiro que projeta o erro.\n\nCorreção: uma base única de lançamentos, classificada pelo plano de contas, com data de competência e data de pagamento em cada lançamento. A DRE lê a competência, o fluxo de caixa lê o caixa, os dois são conciliados com os extratos todo mês e a regra fica no manual de classificação de gastos.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 3
+      },
+      "notaMedia": 1.8,
+      "motivo": "Anki só diferencia os regimes",
+      "fichas": [
+        "dre",
+        "fluxo-de-caixa",
+        "plano-de-contas",
+        "markup",
+        "ponto-de-equilibrio",
+        "projecao-financeira-cenarios"
+      ]
+    },
+    {
+      "id": "q500000048",
+      "n": 48,
+      "area": "gestao-financeira",
+      "tema": "gerenciamento-financeiro",
+      "pergunta": "No gerenciamento financeiro, por que não se deve começar pelo levantamento de gastos antes de entender a empresa? O que vem antes?",
+      "resposta": "Porque o levantamento só gera informação útil quando se sabe o que procurar, onde procurar e como classificar, e isso vem do entendimento da empresa:\n• A classificação depende do negócio. Custo é o gasto ligado à atividade-fim e despesa é o de suporte; fixo ou variável depende de como o gasto reage ao volume. O mesmo gasto (energia, um funcionário, frete) muda de classe de uma empresa para outra. Classificar sem entender o que a empresa vende e como opera contamina DRE, indicadores e markup.\n• Os dados nascem nos processos. Mapear o processo financeiro mostra onde ficam os registros (sistema, planilha, extratos, notas), quem lança, o que fica de fora (contas pessoais misturadas, vendas sem registro) e por que o dado chega ruim. Sem isso, a coleta só registra o sintoma.\n• O objetivo do cliente define o recorte: período, nível de detalhe da classificação e indicadores que importam.\n• Os riscos aparecem cedo: se não há dados financeiros, o projeto precisa primeiro criar a rotina de registro.\n\nO que vem antes, na ordem do escopo e do cronograma base:\n1. Iniciação: RAC e alinhamento do objetivo.\n2. Entendimento do negócio: BMC e macroprocesso da empresa.\n3. Entendimento do setor financeiro: pessoas, sistema ou planilha usados, indicadores que já existem e situação financeira atual (PMMC do setor).\n4. Mapeamento dos processos financeiros AS IS em BPMN (contas a pagar e a receber, faturamento, conciliação), com relatório de melhorias.\n\nSó então vêm a coleta e o tratamento dos dados e a classificação dos gastos, que gera o manual de classificação e alimenta a estruturação da DRE.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 9
+      },
+      "notaMedia": 1.98,
+      "motivo": "Anki só lista as etapas",
+      "fichas": [
+        "bmc",
+        "pmmc",
+        "bpmn",
+        "metodos-de-custeio",
+        "dre"
+      ]
+    },
+    {
+      "id": "q500000049",
+      "n": 49,
+      "area": "gestao-financeira",
+      "tema": "planejamento-financeiro",
+      "pergunta": "Qual a diferença entre os escopos de gerenciamento financeiro e de planejamento financeiro? Como decidir qual indicar a um cliente?",
+      "resposta": "Diferença:\n• Gerenciamento e Controle Financeiro olha para o realizado. Organiza e controla o financeiro de hoje: mapeia e modela os processos financeiros, classifica os gastos, estrutura a DRE, parametriza o sistema ou a planilha, define indicadores e dashboard, emite o relatório de saúde financeira e deixa rotina, atribuições e treinamento. Responde: a empresa dá lucro, para onde vai o dinheiro e como manter isso sob controle?\n• Planejamento Financeiro olha para o futuro. Parte dos dados e da classificação dos gastos, analisa o mercado (TAM SAM SOM, PESTEL, 5 Forças, SWOT) e projeta receitas e gastos em cenários pessimista, realista e otimista, com ferramenta visual, planos de ação por cenário e manual. Responde: o que deve acontecer nos próximos meses e o que fazer em cada cenário?\n\nUm alimenta o outro: o Planejamento usa a DRE e o histórico que o Gerenciamento organiza. Por isso, na Produtiva, o Gerenciamento vem antes.\n\nComo decidir:\n1. Maturidade dos dados: o cliente tem gastos classificados, DRE ou fluxo de caixa confiáveis e alguns meses de histórico? Se não, indique Gerenciamento. O próprio Planejamento tem como risco a falta de dados: sem base, a projeção vira chute.\n2. Dor: \"não sei se dou lucro\", \"o dinheiro some\", \"não tenho controle\" pedem Gerenciamento. \"Vou crescer, contratar ou investir\", \"quero me preparar para a sazonalidade\", \"preciso de metas e orçamento\" pedem Planejamento.\n3. Horizonte e uso: o Planejamento exige definir o período projetado (em geral, 6 a 12 meses) e alguém que compare todo mês o projetado com o realizado.\n\nSe o cliente quer planejar mas não tem dados, venda o Gerenciamento primeiro e o Planejamento como fase seguinte.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 5
+      },
+      "notaMedia": 1.62,
+      "motivo": "Anki lista as etapas de cada um",
+      "fichas": [
+        "dre",
+        "fluxo-de-caixa",
+        "banco-de-indicadores",
+        "projecao-financeira-cenarios",
+        "tam-sam-som",
+        "pestel",
+        "porter",
+        "swot"
+      ]
+    },
+    {
+      "id": "q500000050",
+      "n": 50,
+      "area": "gestao-financeira",
+      "tema": "estudo-de-viabilidade-economica",
+      "pergunta": "Por que é arriscado avaliar um investimento só pelo ROI? Compare ROI e payback e diga o que o ROI não mostra.",
+      "resposta": "Porque o ROI é uma razão estática: mostra quanto o investimento rende sobre o que custou, mas não em quanto tempo nem com que risco. Projetos com o mesmo ROI podem ser muito diferentes, e um ROI positivo pode esconder um retorno abaixo do que o dinheiro renderia em outra aplicação.\n\nROI = [Receita − (Custos + Investimento)] ÷ Investimento\nPayback = Investimento inicial ÷ Ganho médio por período (com ganhos irregulares, acumule período a período)\n\nComparação:\n• ROI mede rentabilidade: quanto volta por real investido, em %. Não tem dimensão de tempo.\n• Payback mede liquidez e exposição ao risco: em quanto tempo o dinheiro volta. Não mede rentabilidade, ignora o que acontece depois da recuperação e, na versão simples, o valor do dinheiro no tempo.\n• Um complementa o outro: ROI alto com payback longo rende bem, mas prende o caixa por muito tempo; payback curto com ROI baixo volta rápido, mas rende pouco.\n\nO que o ROI não mostra:\n• Prazo: 50% em 1 ano não equivale a 50% em 10 anos.\n• Valor do dinheiro no tempo e custo de oportunidade: não compara com a TMA.\n• Risco: costuma vir de uma estimativa pontual, sem cenários.\n• Perfil do caixa: quando o dinheiro entra e quanto capital de giro o projeto consome até lá.\n• Tamanho do ganho em reais.\n\nExemplo: dois projetos de R$ 100.000 com ROI de 50%. A devolve R$ 150.000 em 12 parcelas mensais (payback de 8 meses); B devolve R$ 15.000 por ano durante 10 anos (payback de 6,7 anos). Com TMA de 12% a.a., o VPL de A é de cerca de +R$ 41.100 e o de B, −R$ 15.200: B rende menos que a TMA e destrói valor.\n\nPor isso, decida com o fluxo de caixa projetado em cenários: VPL e TIR contra a TMA, payback descontado e o ROI como complemento. VPL = 0 não é ausência de retorno: é retorno exatamente igual à TMA.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 8
+      },
+      "notaMedia": 2.19,
+      "motivo": "Anki só define ROI e payback",
+      "fichas": [
+        "fluxo-de-caixa",
+        "projecao-financeira-cenarios"
+      ]
+    },
+    {
+      "id": "q500000051",
+      "n": 51,
+      "area": "gestao-de-projetos",
+      "tema": "rotina-do-gerente-e-ferramentas",
+      "pergunta": "Compare as matrizes GUT, BASICO, REI e RICE: o que cada uma prioriza e em que situação usar cada uma?",
+      "resposta": "• GUT (gravidade, urgência, tendência): prioriza problemas. Notas de 1 a 5 e prioridade = G × U × T (até 125). Use depois do diagnóstico, para decidir quais problemas, rupturas ou causas atacar primeiro. Não avalia se a solução é viável.\n• REI (resultado, exequibilidade, investimento): prioriza soluções para um problema já escolhido. Notas de 1 a 5, com investimento em escala invertida (mais barato = nota maior), e pontuação = R × E × I. Use depois da GUT e antes do 5W2H, quando há várias ações possíveis e orçamento limitado.\n• BASICO (benefícios para a empresa, abrangência, satisfação dos colaboradores, investimento, impacto no cliente externo, operacionalidade): prioriza soluções ou projetos de melhoria com visão multicritério. Notas de 1 a 5 por critério (investimento invertido), somadas. Use quando a decisão precisa pesar efeitos em pessoas, clientes e áreas, como escolher quais melhorias do diagnóstico de processos serão modeladas primeiro.\n• RICE (reach, impact, confidence, effort): prioriza iniciativas de um backlog. Pontuação = alcance × impacto × confiança ÷ esforço. Use em produto digital, automação, marketing ou backlog de projeto, quando dá para estimar quantas pessoas a iniciativa atinge e quanto esforço exige; a confiança penaliza ideias sem evidência.\n\nResumo: GUT escolhe o problema; REI escolhe a solução de forma rápida, pelo custo-benefício; BASICO escolhe a solução quando vários públicos são afetados; RICE ordena um backlog de ideias com dados de alcance e esforço. Fluxo típico num projeto: GUT → REI ou BASICO → 5W2H.",
+      "recorrencia": {
+        "semestres": 4,
+        "sabatinas": 10
+      },
+      "notaMedia": 2.04,
+      "motivo": "Anki só pede o significado das letras",
+      "fichas": [
+        "matriz-gut",
+        "matriz-rei",
+        "bpmn",
+        "plano-de-acao-5w2h"
+      ]
+    },
+    {
+      "id": "q500000052",
+      "n": 52,
+      "area": "gestao-de-projetos",
+      "tema": "rotina-do-gerente-e-ferramentas",
+      "pergunta": "Quais são os 4 componentes da comunicação não violenta e como aplicá-los num feedback difícil com um consultor ou com o cliente?",
+      "resposta": "Os 4 componentes da comunicação não violenta (Rosenberg):\n1. Observação: descrever o fato concreto, sem julgamento ou rótulo.\n2. Sentimento: dizer o que você sente diante do fato, sem acusar.\n3. Necessidade: explicar a necessidade ou o valor por trás do sentimento.\n4. Pedido: fazer uma solicitação clara, positiva, concreta e negociável.\n\nCom um consultor:\n• Observação: \"Nas duas últimas sprints, o relatório chegou na sexta à noite, depois do prazo de quarta.\"\n• Sentimento: \"Fico preocupado(a)...\"\n• Necessidade: \"...porque preciso de tempo para revisar e cumprir o que prometemos ao cliente.\"\n• Pedido: \"Você consegue me mandar uma versão prévia até quarta às 18h? Se surgir algum impedimento, pode me avisar até terça?\"\n\nCom o cliente:\n• Observação: \"Dos cinco dados que pedimos há dez dias, recebemos dois.\"\n• Sentimento: \"Ficamos apreensivos...\"\n• Necessidade: \"...porque precisamos deles para entregar o diagnóstico na data que combinamos.\"\n• Pedido: \"Podemos definir hoje um responsável na sua equipe e receber o restante até sexta?\"\n\nComo aplicar bem:\n• Prepare os fatos e escolha um momento reservado e oportuno.\n• Evite \"sempre\", \"nunca\" e falsos sentimentos que acusam (\"sinto que você não se importa\").\n• Depois de falar, escute: pergunte como a pessoa vê a situação e do que ela precisa. CNV é diálogo, não sermão.\n• Faça pedido, não exigência: deixe espaço para a pessoa propor como cumprir; o compromisso nasce do acordo.\n• Feche com plano de ação, responsável e prazo, e acompanhe a evolução.",
+      "recorrencia": {
+        "semestres": 3,
+        "sabatinas": 3
+      },
+      "notaMedia": 1.0,
+      "motivo": "Todas as notas foram ruins; não existe no Anki",
+      "fichas": [
+        "feedback"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ fontes/
   hangar/<slug>.md     texto colado à mão de uma página do Hangar Academy (Google Sites)
   ciep/<slug>.md       documento do CIEP que reformula um escopo, guardado como veio (o hash vai em fontes[])
   ciep/<slug>.txt      texto de um material do CIEP que não está no Drive (ex.: o dashboard de Diagnóstico de Cultura)
+  questoes-sabatinas.json  perguntas das sabatinas do trainee aprovadas para o banco do PSGP, com gabarito (seção 8)
 ```
 
 ## 1. Extrair do Drive
@@ -285,3 +286,18 @@ node tools/revisao.mjs --tudo     # todas as datas
    Drive mudou. Se mudou, regenere o rascunho (`node tools/rascunho.mjs <id>`), revise, aprove e
    promova. Se não mudou, basta renovar: `revisao.data` = hoje e `revisao.proximaRevisao` = +3 meses.
 3. Cases não têm data de revisão: são registro histórico.
+
+## 8. Perguntas das sabatinas (banco de questões do PSGP)
+
+O banco de questões (`src/data/questoes.json`) vem do baralho Anki do PSGP (`tools/anki-questoes.py`) e de
+`fontes/questoes-sabatinas.json`: as 52 perguntas dos temas que mais se repetiram nas sabatinas do trainee de 25.1 a
+26.2, escolhidas no relatório "Análise das sabatinas do trainee (25.1 a 26.2)" e aprovadas em 2026-11-30. O arquivo
+guarda, por pergunta, a área e o tema do banco, o texto, o gabarito, a recorrência (semestres e sabatinas em que o
+tema apareceu), o motivo de entrar e as fichas da Biblioteca que sustentam o gabarito. As planilhas das sabatinas
+não ficam no repositório: têm nome e nota dos trainees.
+
+- **Mudar uma pergunta ou um gabarito:** edite `fontes/questoes-sabatinas.json` e rode
+  `python3 tools/anki-questoes.py --so-extras` (refaz só essas perguntas no banco, sem precisar do Anki).
+- **Reimportar o Anki:** o mesmo script junta as perguntas das sabatinas de novo; os ids delas (q5000000NN) são
+  fixos, então o progresso salvo no navegador continua valendo.
+- O `verify` falha se o banco e o arquivo divergirem, se faltar a revisão aprovada ou se uma ficha citada não existir.

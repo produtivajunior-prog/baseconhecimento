@@ -2297,7 +2297,7 @@
   <main class="hg-main" style="max-width:1000px;margin:0 auto;padding:30px 28px 80px">
     <div style="font-size:13px;color:#8AA0A7">Capacitação <span style="margin:0 6px">›</span> Questões</div>
     <h1 style="font-size:30px;font-weight:700;color:#163B45;letter-spacing:-0.025em;line-height:1.15;margin-top:8px">Questões - Estudo para edital</h1>
-    <p style="font-size:15px;color:#5E747B;margin:8px 0 0;line-height:1.55;max-width:720px">{{ qTotal }} perguntas do baralho Anki que a Produtiva usa para se preparar para o Processo Seletivo de Gerentes de Projetos. Filtre por área e tema, veja a resposta e marque como foi. O progresso fica neste navegador.</p>
+    <p data-q-intro style="font-size:15px;color:#5E747B;margin:8px 0 0;line-height:1.55;max-width:720px">{{ qTotal }} perguntas para se preparar para o Processo Seletivo de Gerentes de Projetos: {{ qNAnki }} do baralho Anki da Produtiva e {{ qNSabatinas }} dos temas que mais se repetem nas sabatinas do trainee. Filtre por área, tema e origem, veja a resposta e marque como foi. O progresso fica neste navegador.</p>
 
     <div style="display:flex;align-items:center;gap:14px;margin:18px 0 0;max-width:520px">
       <div style="flex:1;height:7px;border-radius:100px;background:#E7EEF1;overflow:hidden"><div style="height:100%;width:{{ qPctAcertou }}%;background:#3DAFC7;border-radius:100px"></div></div>
@@ -2333,6 +2333,12 @@
               </sc-for>
             </div>
           </sc-if>
+          <div style="font-size:13px;font-weight:600;color:#3C545B;margin-top:16px">Origem</div>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:8px">
+            <sc-for list="{{ qOrigemOps }}" as="o" hint-placeholder-count="3">
+              <button onclick="{{ o.go }}" data-q-origem aria-pressed="{{ o.pressed }}" style="border:1.5px solid {{ o.borda }};background:{{ o.bg }};color:{{ o.cor }};font-size:13px;font-weight:600;padding:6px 11px;border-radius:100px;cursor:pointer">{{ o.label }} <span style="opacity:.7;font-weight:500">· {{ o.n }}</span></button>
+            </sc-for>
+          </div>
         </div>
         <div style="background:#fff;border:1px solid #E7EEF1;border-radius:16px;padding:20px 22px">
           <div style="font-size:15px;font-weight:700;color:#163B45">Status</div>
@@ -2369,7 +2375,7 @@
           <div style="display:flex;align-items:stretch;background:#F3F7F8;border-bottom:1px solid #E7EEF1;font-size:13px">
             <span style="padding:9px 12px;color:#8AA0A7;border-right:1px solid #E2EBEE;flex-shrink:0">{{ q.num }}</span>
             <span data-q-codigo style="padding:9px 12px;background:#9DB3BA;color:#fff;font-weight:700;flex-shrink:0">{{ q.codigo }}</span>
-            <span style="padding:9px 12px;color:#3C545B;flex:1;min-width:0;line-height:1.4">{{ q.onde }}</span>
+            <span style="padding:9px 12px;color:#3C545B;flex:1;min-width:0;line-height:1.4">{{ q.onde }}<sc-if value="{{ q.daSabatina }}" hint-placeholder-val="{{ false }}"> <span data-q-selo-sabatina title="Pergunta recorrente nas sabatinas do trainee" style="display:inline-block;margin-left:4px;font-size:11.5px;font-weight:700;color:#1E7C92;background:#E3F2F6;padding:1px 7px;border-radius:6px;white-space:nowrap">Sabatinas</span></sc-if></span>
             <span style="display:flex;align-items:center;padding:0 12px 0 4px;flex-shrink:0"><span data-q-status-txt style="font-size:12px;font-weight:600;color:{{ q.statusCor }};background:{{ q.statusBg }};padding:3px 9px;border-radius:7px">{{ q.statusTxt }}</span></span>
           </div>
           <div style="padding:18px 22px 16px">
@@ -2381,6 +2387,9 @@
               <div style="margin-top:14px;background:#F6FAFB;border:1px solid #E2EEF1;border-radius:12px;padding:14px 16px">
                 <div style="font-size:12px;font-weight:700;color:#1E7C92;letter-spacing:.03em;margin-bottom:6px">RESPOSTA</div>
                 <p data-q-resposta style="margin:0;font-size:14.5px;color:#22393F;white-space:pre-line;line-height:1.65">{{ q.resposta }}</p>
+                <sc-if value="{{ q.temAviso }}" hint-placeholder-val="{{ false }}">
+                  <p data-q-aviso style="margin:12px 0 0;padding-top:10px;border-top:1px dashed #D5E4E8;font-size:12.5px;color:#6B8289;line-height:1.5">{{ q.aviso }}</p>
+                </sc-if>
                 <sc-for list="{{ q.imagens }}" as="im" hint-placeholder-count="1">
                   <img src="{{ im.src }}" alt="" style="display:block;max-width:100%;height:auto;margin-top:12px;border-radius:10px;border:1px solid #E7EEF1;background:#fff">
                 </sc-for>
@@ -2420,7 +2429,7 @@
         <div style="font-size:17px;font-weight:700;color:#163B45">Monte um simulado</div>
         <p style="font-size:14px;color:#5E747B;margin:6px 0 0;line-height:1.55">Perguntas aleatórias, uma por vez. No fim aparece o seu percentual de acerto, e as respostas entram no seu progresso.</p>
         <div style="font-size:13px;font-weight:600;color:#3C545B;margin-top:16px">Área</div>
-        <sc-raw-select value="{{ qSimAreaSel }}" onchange="{{ qOnSimArea }}" style="width:100%;margin-top:6px;border:1.5px solid #DCE7EB;border-radius:11px;padding:10px 12px;font-size:14.5px;outline:none;background:#fff;color:#172A30"><sc-for list="{{ qSimAreaOps }}" as="o" hint-placeholder-count="8"><option value="{{ o.value }}">{{ o.label }}</option></sc-for></sc-raw-select>
+        <sc-raw-select value="{{ qSimAreaSel }}" onchange="{{ qOnSimArea }}" data-q-sim-area style="width:100%;margin-top:6px;border:1.5px solid #DCE7EB;border-radius:11px;padding:10px 12px;font-size:14.5px;outline:none;background:#fff;color:#172A30"><sc-for list="{{ qSimAreaOps }}" as="o" hint-placeholder-count="8"><option value="{{ o.value }}">{{ o.label }}</option></sc-for></sc-raw-select>
         <div style="font-size:13px;font-weight:600;color:#3C545B;margin-top:16px">Quantidade</div>
         <div style="display:flex;gap:8px;margin-top:6px">
           <sc-for list="{{ qSimQtds }}" as="o" hint-placeholder-count="3"><button onclick="{{ o.go }}" style="border:1.5px solid {{ o.borda }};background:{{ o.bg }};color:{{ o.cor }};font-size:14px;font-weight:600;padding:8px 16px;border-radius:100px;cursor:pointer">{{ o.n }}</button></sc-for>
@@ -2444,6 +2453,7 @@
           <div style="margin-top:16px;background:#F6FAFB;border:1px solid #E2EEF1;border-radius:12px;padding:14px 16px">
             <div style="font-size:12px;font-weight:700;color:#1E7C92;letter-spacing:.03em;margin-bottom:6px">RESPOSTA</div>
             <p style="margin:0;font-size:14.5px;color:#22393F;white-space:pre-line;line-height:1.65">{{ qResposta }}</p>
+            <sc-if value="{{ qTemAviso }}" hint-placeholder-val="{{ false }}"><p style="margin:12px 0 0;padding-top:10px;border-top:1px dashed #D5E4E8;font-size:12.5px;color:#6B8289;line-height:1.5">{{ qAviso }}</p></sc-if>
             <sc-for list="{{ qImagens }}" as="im" hint-placeholder-count="1"><img src="{{ im.src }}" alt="" style="display:block;max-width:100%;height:auto;margin-top:12px;border-radius:10px;border:1px solid #E7EEF1;background:#fff"></sc-for>
           </div>
           <div class="hg-g3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px">
