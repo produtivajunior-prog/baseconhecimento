@@ -839,11 +839,11 @@
     }
   },
   {
-    "id": "cultura-gamificacao-prosel",
-    "nome": "Cultura, Gamificação e Prosel",
+    "id": "cultura-organizacional",
+    "nome": "Cultura Organizacional",
     "grupo": "ESTRATÉGIA",
     "status": "ativo",
-    "descricao": "Um escopo com duas frentes. Gamificação: mapeia processos e perfis e estrutura a gamificação. Cultura: entende o perfil dos colaboradores, coleta ou revisa o MVV, aplica as pesquisas e estrutura melhorias de cultura e engajamento. Entrega calendário cultural, DCO e ferramenta de onboarding.",
+    "descricao": "Diagnóstico Organizacional de 50 a 60 dias: imersão, pesquisas (PCO, FIB, OCAI, IBACO, MLQ-6S) e entrevistas, MVV, código de conduta, DCO, mapa de contexto e planos de ação com OKRs e KPIs. Ao final, oferece upsells de engajamento e cultura, aprendizado e crescimento e jornada do membro.",
     "responsavel": {
       "nome": "Thiago Melo",
       "email": "thiagomelo@produtivajunior.com.br"
@@ -851,22 +851,23 @@
     "antigosIds": [
       "gamificacao",
       "mapeamento-de-cultura",
-      "dco-prosel"
+      "dco-prosel",
+      "cultura-gamificacao-prosel"
     ],
     "fontes": [
+      {
+        "tipo": "md",
+        "nome": "[CIEP] Escopo de Cultura",
+        "arquivo": "fontes/ciep/escopo-de-cultura.md",
+        "hash": "8f0cbdf0897de709b2ee4778f7992cfec1467fca30099e7a2c0ffeca2eb28ed3",
+        "recebidoEm": "2026-11-30"
+      },
       {
         "tipo": "pdf",
         "nome": "[PPGP 2026] Revisão dos Escopos",
         "arquivo": "fontes/ppgp-2026/revisao-dos-escopos.pdf",
         "pagina": 5,
         "hash": "44b65a59121778e24e2cb30d9790745ad0c47155b9c4a8a32295961f7070a8a8"
-      },
-      {
-        "tipo": "drive-sheet",
-        "id": "1MzokqJJ0_00xWPRIxRAuoSD_OEo3VAgAcx1sb05kqP4",
-        "nome": "Cronograma Base Cultura e Gamificação - Thiago Melo",
-        "hash": "1a79a017800ea80d4919f027f5be088d1b47af59d065faf8550d7efa0afb0a1f",
-        "url": "https://docs.google.com/spreadsheets/d/1MzokqJJ0_00xWPRIxRAuoSD_OEo3VAgAcx1sb05kqP4/edit"
       }
     ],
     "estudar": [
@@ -891,100 +892,614 @@
     ],
     "etapas": [
       {
-        "id": "mapear-os-processos-e-entender-os-perfis",
+        "id": "rac-imersao",
         "ordem": 1,
-        "nome": "Mapear os processos e entender os perfis",
-        "frente": "Gamificação",
-        "ferramentas": [
-          "bpmn",
-          "gamificacao"
-        ]
-      },
-      {
-        "id": "estruturar-planos-de-acao",
-        "ordem": 2,
-        "nome": "Estruturar planos de ação",
-        "frente": "Gamificação",
+        "nome": "RAC + imersão",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
         "ferramentas": []
       },
       {
-        "id": "estruturacao-da-gamificacao",
-        "ordem": 3,
-        "nome": "Estruturação da gamificação",
-        "frente": "Gamificação",
-        "ferramentas": [
-          "gamificacao"
-        ]
-      },
-      {
-        "id": "entendimento-de-negocio-perfil-do-colabo",
-        "ordem": 4,
-        "nome": "Entendimento de negócio + perfil do colaborador + coleta/revisão do MVV",
-        "frente": "Cultura",
-        "ferramentas": [
-          "bmc"
-        ]
-      },
-      {
-        "id": "aplicacao-das-pesquisas",
-        "ordem": 5,
-        "nome": "Aplicação das pesquisas",
-        "frente": "Cultura",
+        "id": "pesquisas-e-entrevistas-individuais",
+        "ordem": 2,
+        "nome": "Pesquisas e entrevistas individuais",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
         "ferramentas": [
           "pco",
           "ibaco",
+          "ocai",
           "mlq",
           "fib"
         ]
       },
       {
-        "id": "ferramenta-visual",
+        "id": "entendimento-e-funcionalidade-organizaci",
+        "ordem": 3,
+        "nome": "Entendimento e funcionalidade organizacional: MVV, código de conduta, DCO e mapa de contexto",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
+        "ferramentas": [
+          "dco",
+          "mapa-de-contexto"
+        ]
+      },
+      {
+        "id": "priorizacao-e-desenho-das-estrategias-de",
+        "ordem": 4,
+        "nome": "Priorização e desenho das estratégias de cultura e engajamento",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-dos-planos-de-acao-com-okrs",
+        "ordem": 5,
+        "nome": "Estruturação dos planos de ação com OKRs, KPIs e 5W2H",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
+        "ferramentas": [
+          "okr",
+          "banco-de-indicadores",
+          "plano-de-acao-5w2h"
+        ]
+      },
+      {
+        "id": "treinamentos-e-implementacao-com-grupos",
         "ordem": 6,
-        "nome": "Ferramenta visual",
-        "frente": "Cultura",
+        "nome": "Treinamentos e implementação com grupos piloto",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
         "ferramentas": []
       },
       {
-        "id": "estruturacao-de-melhorias-de-cultura-e-e",
+        "id": "raf",
         "ordem": 7,
-        "nome": "Estruturação de melhorias de cultura e engajamento",
-        "frente": "Cultura",
+        "nome": "RAF",
+        "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
         "ferramentas": []
       },
       {
-        "id": "manual-do-setor-e-definicao-de-rotina-e",
+        "id": "rac-analise-dos-relatorios-das-pesquisas",
         "ordem": 8,
-        "nome": "Manual do setor e definição de rotina e atribuições",
-        "frente": "Cultura",
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-do-processo-atual-de-feedback",
+        "ordem": 9,
+        "nome": "Mapeamento do processo atual de feedback (AS IS)",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": [
+          "bpmn"
+        ]
+      },
+      {
+        "id": "alinhamento-com-as-liderancas-sobre-os-r",
+        "ordem": 10,
+        "nome": "Alinhamento com as lideranças sobre os resultados das pesquisas",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "treinamento-sobre-feedbacks",
+        "ordem": 11,
+        "nome": "Treinamento sobre feedbacks",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": [
+          "feedback"
+        ]
+      },
+      {
+        "id": "definicao-e-gerenciamento-da-frequencia",
+        "ordem": 12,
+        "nome": "Definição e gerenciamento da frequência dos feedbacks",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": [
+          "feedback"
+        ]
+      },
+      {
+        "id": "raf-2",
+        "ordem": 13,
+        "nome": "RAF",
+        "frente": "Upsell: Estruturação de feedbacks (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-as-is",
+        "ordem": 14,
+        "nome": "Mapeamento AS IS",
+        "frente": "Upsell: Plano de comunicação interna",
+        "ferramentas": []
+      },
+      {
+        "id": "canal-de-avisos-da-empresa",
+        "ordem": 15,
+        "nome": "Canal de avisos da empresa",
+        "frente": "Upsell: Plano de comunicação interna",
+        "ferramentas": []
+      },
+      {
+        "id": "identificar-propor-solucao-e-criar-manua",
+        "ordem": 16,
+        "nome": "Identificar, propor solução e criar manual",
+        "frente": "Upsell: Plano de comunicação interna",
+        "ferramentas": []
+      },
+      {
+        "id": "entender-a-estrategia-da-empresa",
+        "ordem": 17,
+        "nome": "Entender a estratégia da empresa",
+        "frente": "Upsell: Calendário institucional",
+        "ferramentas": []
+      },
+      {
+        "id": "mapear-e-idealizar-os-eventos",
+        "ordem": 18,
+        "nome": "Mapear e idealizar os eventos",
+        "frente": "Upsell: Calendário institucional",
+        "ferramentas": []
+      },
+      {
+        "id": "ferramenta-de-gestao-das-atividades-clau",
+        "ordem": 19,
+        "nome": "Ferramenta de gestão das atividades (Claude Code, Lovable ou sistema da empresa)",
+        "frente": "Upsell: Calendário institucional",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-3",
+        "ordem": 20,
+        "nome": "RAF",
+        "frente": "Upsell: Calendário institucional",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-definicao-dos-comportamentos-a-serem",
+        "ordem": 21,
+        "nome": "RAC + definição dos comportamentos a serem reconhecidos",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "criacao-das-categorias-de-reconhecimento",
+        "ordem": 22,
+        "nome": "Criação das categorias de reconhecimento",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "definicao-da-frequencia",
+        "ordem": 23,
+        "nome": "Definição da frequência",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "criterios-claros-de-escolha",
+        "ordem": 24,
+        "nome": "Critérios claros de escolha",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "processo-de-indicacao-e-escolha",
+        "ordem": 25,
+        "nome": "Processo de indicação e escolha",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "formas-de-reconhecimento",
+        "ordem": 26,
+        "nome": "Formas de reconhecimento",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "comunicacao-do-motivo",
+        "ordem": 27,
+        "nome": "Comunicação do motivo",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "acompanhamento-dos-resultados",
+        "ordem": 28,
+        "nome": "Acompanhamento dos resultados",
+        "frente": "Upsell: Programa de reconhecimento (20 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "entender-a-estrategia-da-empresa-e-os-pe",
+        "ordem": 29,
+        "nome": "Entender a estratégia da empresa e os perfis dos colaboradores",
+        "frente": "Upsell: Gamificação",
+        "ferramentas": [
+          "gamificacao"
+        ]
+      },
+      {
+        "id": "estruturar-e-idealizar-a-mecanica",
+        "ordem": 30,
+        "nome": "Estruturar e idealizar a mecânica",
+        "frente": "Upsell: Gamificação",
+        "ferramentas": [
+          "gamificacao"
+        ]
+      },
+      {
+        "id": "implementar-e-estruturar-a-ferramenta-de",
+        "ordem": 31,
+        "nome": "Implementar e estruturar a ferramenta de acompanhamento",
+        "frente": "Upsell: Gamificação",
+        "ferramentas": []
+      },
+      {
+        "id": "acompanhamento-e-analise-dos-resultados",
+        "ordem": 32,
+        "nome": "Acompanhamento e análise dos resultados (contínuo)",
+        "frente": "Upsell: Gamificação",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-4",
+        "ordem": 33,
+        "nome": "RAF",
+        "frente": "Upsell: Gamificação",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-mapeamento-da-situacao-atual-as-is",
+        "ordem": 34,
+        "nome": "RAC + mapeamento da situação atual (AS IS)",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
         "ferramentas": [
           "dco"
         ]
+      },
+      {
+        "id": "validacao-da-estrutura-de-cargos-quando",
+        "ordem": 35,
+        "nome": "Validação da estrutura de cargos (quando necessário)",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": [
+          "dco",
+          "raci"
+        ]
+      },
+      {
+        "id": "avaliacao-de-cargos-escalonamento-ou-met",
+        "ordem": 36,
+        "nome": "Avaliação de cargos (escalonamento ou método de pontos)",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "pesquisa-salarial",
+        "ordem": 37,
+        "nome": "Pesquisa salarial",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-tabela-salarial-to-be",
+        "ordem": 38,
+        "nome": "Estruturação da tabela salarial (TO BE)",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "enquadramento-dos-colaboradores-e-simula",
+        "ordem": 39,
+        "nome": "Enquadramento dos colaboradores e simulação do impacto financeiro",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "politica-de-carreira-movimentacao-e-inte",
+        "ordem": 40,
+        "nome": "Política de carreira, movimentação e integração com a avaliação de desempenho",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "validacao-externa-e-estruturacao-da-ferr",
+        "ordem": 41,
+        "nome": "Validação externa e estruturação da ferramenta de gestão",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "comunicacao-implantacao-e-raf",
+        "ordem": 42,
+        "nome": "Comunicação, implantação e RAF",
+        "frente": "Upsell: Plano de cargos e salários (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-analise-dos-relatorios-das-pesquisas-2",
+        "ordem": 43,
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-do-processo-atual-de-desenvol",
+        "ordem": 44,
+        "nome": "Mapeamento do processo atual de desenvolvimento (AS IS)",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-metodologia-de-pdi-to-be",
+        "ordem": 45,
+        "nome": "Estruturação da metodologia de PDI (TO BE)",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "definicao-do-ciclo-de-pdi-e-responsabili",
+        "ordem": 46,
+        "nome": "Definição do ciclo de PDI e responsabilidades",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-ferramenta-de-gerenciame",
+        "ordem": 47,
+        "nome": "Estruturação da ferramenta de gerenciamento dos PDIs",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "treinamento-das-liderancas-para-construc",
+        "ordem": 48,
+        "nome": "Treinamento das lideranças para construção e acompanhamento dos PDIs",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "construcao-e-implementacao-dos-pdis-pilo",
+        "ordem": 49,
+        "nome": "Construção e implementação dos PDIs piloto",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "acompanhamento-e-gerenciamento-dos-pdis",
+        "ordem": 50,
+        "nome": "Acompanhamento e gerenciamento dos PDIs",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-5",
+        "ordem": 51,
+        "nome": "RAF",
+        "frente": "Upsell: Estruturação e gerenciamento de PDIs (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-analise-dos-relatorios-das-pesquisas-3",
+        "ordem": 52,
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": [
+          "mlq"
+        ]
+      },
+      {
+        "id": "definicao-do-perfil-de-lideranca-e-mapea",
+        "ordem": 53,
+        "nome": "Definição do perfil de liderança e mapeamento da situação atual (AS IS)",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-jornada-de-desenvolvimen",
+        "ordem": 54,
+        "nome": "Estruturação da jornada de desenvolvimento (TO BE)",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "construcao-dos-conteudos-e-do-kit-do-lid",
+        "ordem": 55,
+        "nome": "Construção dos conteúdos e do Kit do Líder",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": [
+          "feedback"
+        ]
+      },
+      {
+        "id": "alinhamento-com-a-diretoria-e-kick-off",
+        "ordem": 56,
+        "nome": "Alinhamento com a diretoria e kick-off",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "aplicacao-dos-modulos",
+        "ordem": 57,
+        "nome": "Aplicação dos módulos",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "avaliacao-de-aplicacao-e-acompanhamento",
+        "ordem": 58,
+        "nome": "Avaliação de aplicação e acompanhamento dos resultados",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-6",
+        "ordem": 59,
+        "nome": "RAF",
+        "frente": "Upsell: Programa de capacitação de lideranças (45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-analise-dos-relatorios-das-pesquisas-4",
+        "ordem": 60,
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-das-necessidades-de-desenvolv",
+        "ordem": 61,
+        "nome": "Mapeamento das necessidades de desenvolvimento",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "definicao-dos-treinamentos-e-construcao",
+        "ordem": 62,
+        "nome": "Definição dos treinamentos e construção dos conteúdos",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": [
+          "feedback"
+        ]
+      },
+      {
+        "id": "alinhamento-com-liderancas-e-responsavei",
+        "ordem": 63,
+        "nome": "Alinhamento com lideranças e responsáveis",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "aplicacao-dos-treinamentos",
+        "ordem": 64,
+        "nome": "Aplicação dos treinamentos",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "avaliacao-de-aplicacao-e-acompanhamento-2",
+        "ordem": 65,
+        "nome": "Avaliação de aplicação e acompanhamento dos resultados",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-7",
+        "ordem": 66,
+        "nome": "RAF",
+        "frente": "Upsell: Treinamentos diversos (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-analise-dos-relatorios-das-pesquisas-5",
+        "ordem": 67,
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-do-processo-atual-e-definicao",
+        "ordem": 68,
+        "nome": "Mapeamento do processo atual e definição dos critérios de avaliação",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-metodologia-e-ferramenta",
+        "ordem": 69,
+        "nome": "Estruturação da metodologia e ferramenta de avaliação",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "capacitacao-das-liderancas-e-aplicacao-d",
+        "ordem": 70,
+        "nome": "Capacitação das lideranças e aplicação da avaliação piloto",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "analise-dos-resultados-e-estruturacao-do",
+        "ordem": 71,
+        "nome": "Análise dos resultados e estruturação dos planos de desenvolvimento",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-8",
+        "ordem": 72,
+        "nome": "RAF",
+        "frente": "Upsell: Avaliação de desempenho (30 a 45 dias)",
+        "ferramentas": []
+      },
+      {
+        "id": "rac-analise-dos-relatorios-das-pesquisas-6",
+        "ordem": 73,
+        "nome": "RAC + análise dos relatórios das pesquisas",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
+      },
+      {
+        "id": "mapeamento-do-processo-atual-de-desligam",
+        "ordem": 74,
+        "nome": "Mapeamento do processo atual de desligamento (AS IS)",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-metodologia-de-entrevist",
+        "ordem": 75,
+        "nome": "Estruturação da metodologia de entrevista de desligamento (TO BE)",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
+      },
+      {
+        "id": "estruturacao-da-ferramenta-de-registro-e",
+        "ordem": 76,
+        "nome": "Estruturação da ferramenta de registro e análise dos desligamentos",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
+      },
+      {
+        "id": "treinamento-dos-responsaveis-e-aplicacao",
+        "ordem": 77,
+        "nome": "Treinamento dos responsáveis e aplicação piloto",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
+      },
+      {
+        "id": "raf-e-plano-de-acompanhamento-dos-result",
+        "ordem": 78,
+        "nome": "RAF e plano de acompanhamento dos resultados",
+        "frente": "Upsell: Entrevista de desligamento",
+        "ferramentas": []
       }
     ],
     "entregaveis": [
       {
-        "nome": "Calendário cultural",
-        "ferramentas": []
-      },
-      {
-        "nome": "Pesquisas como um todo",
+        "nome": "Formulário de pesquisas do Diagnóstico Organizacional (PCO e IBACO) e dashboard das respostas",
         "ferramentas": [
           "pco",
-          "ibaco",
-          "mlq",
-          "fib"
+          "ibaco"
         ]
       },
       {
-        "nome": "Relatório de estratégias de engajamento",
+        "nome": "Pesquisa individualizada da empresa",
         "ferramentas": []
       },
       {
-        "nome": "MVV",
+        "nome": "Relatórios das pesquisas (PCO, FIB, OCAI, IBACO e MLQ-6S)",
+        "ferramentas": [
+          "pco",
+          "fib",
+          "ocai",
+          "ibaco",
+          "mlq"
+        ]
+      },
+      {
+        "nome": "MVV reestruturado ou criado",
         "ferramentas": []
       },
       {
-        "nome": "Ferramenta visual das respostas",
+        "nome": "Código de conduta",
         "ferramentas": []
       },
       {
@@ -994,7 +1509,25 @@
         ]
       },
       {
-        "nome": "Ferramenta de onboarding",
+        "nome": "Mapa de contexto com relatório explicativo",
+        "ferramentas": [
+          "mapa-de-contexto"
+        ]
+      },
+      {
+        "nome": "Estratégias de cultura e engajamento priorizadas",
+        "ferramentas": []
+      },
+      {
+        "nome": "Planos de ação com OKRs, KPIs e 5W2H",
+        "ferramentas": [
+          "okr",
+          "banco-de-indicadores",
+          "plano-de-acao-5w2h"
+        ]
+      },
+      {
+        "nome": "Treinamentos e pilotos com grupos prioritários",
         "ferramentas": []
       }
     ],
@@ -1037,17 +1570,17 @@
     "revisao": {
       "status": "aprovado",
       "revisor": "produtivajunior@gmail.com",
-      "data": "2026-09-24",
-      "proximaRevisao": "2026-12-24",
-      "nota": "Escopos refeitos a partir do [PPGP 2026] Revisão dos Escopos, a pedido da conta institucional (dona do repositório). tools/rascunho.mjs --escopos conferiu item a item contra o documento; ferramentas vinculadas e descrições são curadoria e o dono de área pode reabrir a revisão. EVE descontinuado em 2026-09-24."
+      "data": "2026-11-30",
+      "nota": "Escopo reformulado pelo CIEP ([CIEP] Escopo de Cultura, recebido em 2026-11-30 e guardado em fontes/ciep/), atualizado a pedido da conta institucional. Etapas e entregáveis vêm desse documento: Diagnóstico Organizacional como projeto principal e os upsells como frentes; em Plano de Cargos e Salários vale a versão detalhada (9 etapas). O que estudar, o que saber, riscos e cases continuam os do PPGP 2026 (p. 5). tools/rascunho.mjs --escopos conferiu cada item contra o documento; ferramentas vinculadas e descrição são curadoria.",
+      "proximaRevisao": "2027-03-02"
     },
     "origem": {
       "nome": "manual:thiagomelo@produtivajunior.com.br",
       "grupo": "manual:thiagomelo@produtivajunior.com.br",
       "descricao": "manual:thiagomelo@produtivajunior.com.br",
       "estudar": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
-      "etapas": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
-      "entregaveis": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
+      "etapas": "ciep:fontes/ciep/escopo-de-cultura.md",
+      "entregaveis": "ciep:fontes/ciep/escopo-de-cultura.md",
       "saber": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
       "riscos": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
       "casesReferencia": "ppgp:fontes/ppgp-2026/revisao-dos-escopos.pdf#p5",
@@ -1056,7 +1589,13 @@
       "estudar.ferramentas": "manual:thiagomelo@produtivajunior.com.br"
     },
     "pendencias": [
-      "O PPGP 2026 junta Prosel neste escopo, mas não lista etapas próprias de Prosel."
+      "Onboarding está na lista de upsells (Jornada do membro), mas o documento do CIEP ainda não tem etapas para ele.",
+      "Plano de Comunicação Interna vem marcado com * no documento e só tem um esboço de etapas.",
+      "Treinamentos Diversos tem etapas no documento, mas não aparece na lista de upsells.",
+      "Em Estruturação de Feedbacks, a descrição da etapa de alinhamento com as lideranças repete a da etapa anterior.",
+      "O material de Avaliação de Desempenho está em andamento no CIEP.",
+      "Falta um Cronograma Base da versão nova: o antigo (Cultura e Gamificação) saiu do escopo.",
+      "O que estudar, o que saber, riscos e cases continuam os do PPGP 2026: o documento do CIEP não traz esses quadros."
     ]
   },
   {

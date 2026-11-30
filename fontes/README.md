@@ -9,6 +9,7 @@ fontes/
   inventario.json      gerado por tools/rascunho.mjs --inventario: um registro por arquivo extraído
   drive/<id>.txt       texto bruto de um arquivo do Google Drive, com cabeçalho
   hangar/<slug>.md     texto colado à mão de uma página do Hangar Academy (Google Sites)
+  ciep/<slug>.md       documento do CIEP que reformula um escopo, guardado como veio (o hash vai em fontes[])
 ```
 
 ## 1. Extrair do Drive
@@ -56,6 +57,8 @@ os escopos que a Produtiva executa. Quem não está no documento saiu do acervo:
 - **Fundidos:** Gamificação, Mapeamento de Cultura e DCO + Prosel viraram *Cultura, Gamificação e
   Prosel*, como no slide 5. Os ids antigos ficam em `antigosIds`, e links antigos continuam abrindo o escopo.
 - **Novo:** Automação (slide 15).
+- **Reformulado:** *Cultura, Gamificação e Prosel* virou *Cultura Organizacional* em 2026-11-30, a partir do
+  `[CIEP] Escopo de Cultura` (`fontes/ciep/escopo-de-cultura.md`). O id antigo foi para `antigosIds`.
 - **Descontinuado:** EVE (slide 6). A Produtiva não executa mais esse escopo, então ele fica em
   `removidos.descontinuados` do mapa e o `rascunho.mjs --escopos` ignora o slide.
 
@@ -71,11 +74,23 @@ O fluxo tem três passos:
 3. `node tools/rascunho.mjs --escopos` compara o mapa com o PDF, coluna por coluna e na ordem do slide,
    e **recusa** qualquer item a mais, a menos ou alterado sem registro.
 
+**Escopo reformulado pelo CIEP.** Quando o CIEP manda um documento novo para um escopo, ele vai para
+`fontes/ciep/` sem edição, e o escopo no mapa ganha o bloco `ciep` (arquivo, data, quem pediu e `colunas`).
+As colunas listadas (hoje `etapas` e `entregaveis`) deixam de ser comparadas com o slide e passam a ser conferidas
+contra o documento: cada item precisa aparecer nele, igual ou pelo trecho original guardado em `ciep`, e a frente
+de cada etapa (`Upsell: <nome> (<duração>)`) precisa ter o nome no documento. As demais colunas continuam
+conferidas contra o PPGP. O `verify` confere o hash do documento em `fontes[]`.
+
+Em *Cultura Organizacional* o Diagnóstico Organizacional é o projeto principal, e cada upsell é uma frente das
+etapas. O documento traz duas versões do Plano de Cargos e Salários: vale a detalhada, com 9 etapas.
+
 Pendências abertas com o CIEP (ficam em `pendencias` de cada escopo):
 
 - O slide de **Custeio e Precificação** repete as colunas Escopo e Entregáveis de Gerenciamento Financeiro.
 - O documento marca alguns itens com `*`/`**` sem legenda. O Hangar mostra esses itens com ✱.
-- **Prosel** aparece no título do slide 5, mas não tem etapas próprias.
+- **Cultura Organizacional** (documento do CIEP): Onboarding sem etapas, Plano de Comunicação Interna só em esboço,
+  Treinamentos Diversos fora da lista de upsells, uma descrição repetida em Estruturação de Feedbacks e o material de
+  Avaliação de Desempenho em andamento. Prosel saiu do escopo na reformulação.
 - "Planejamento Financeiro" aparece na coluna Cases do slide 9. O Hangar trata esse item como cronograma, não como cliente.
 
 Arquivos antigos, mantidos só como registro e para os links de cronograma:

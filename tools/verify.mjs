@@ -188,9 +188,11 @@ for (const e of escopos) {
   }
   if (e.antigosIds !== undefined && !(isStrArr(e.antigosIds) && e.antigosIds.every((x) => KEBAB.test(x)))) p(ctx, 'antigosIds[] precisa ser lista de ids kebab-case');
   for (const f of e.fontes || []) {
-    if (f.tipo !== 'pdf') continue;
-    let bytes = null; try { bytes = readFileSync(join(ROOT, f.arquivo || '')); } catch { p(ctx, `fonte PDF "${f.arquivo}" não existe`); }
-    if (bytes && createHash('sha256').update(bytes).digest('hex') !== f.hash) p(ctx, `hash da fonte "${f.arquivo}" não confere: o PDF mudou, rode tools/ppgp-extrair.py e tools/rascunho.mjs --escopos`);
+    if (f.tipo !== 'pdf' && f.tipo !== 'md') continue;
+    let bytes = null; try { bytes = readFileSync(join(ROOT, f.arquivo || '')); } catch { p(ctx, `fonte "${f.arquivo}" não existe`); }
+    if (bytes && createHash('sha256').update(bytes).digest('hex') !== f.hash) p(ctx, f.tipo === 'pdf'
+      ? `hash da fonte "${f.arquivo}" não confere: o PDF mudou, rode tools/ppgp-extrair.py e tools/rascunho.mjs --escopos`
+      : `hash da fonte "${f.arquivo}" não confere: o documento do CIEP mudou, rode tools/rascunho.mjs --escopos`);
   }
 }
 // ids antigos (escopos fundidos) redirecionam: não podem colidir com um id vigente nem se repetir

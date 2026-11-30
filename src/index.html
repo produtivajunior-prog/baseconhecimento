@@ -1258,7 +1258,7 @@
       <section id="esc-etapas" style="scroll-margin-top:130px;margin-bottom:18px">
         <div style="font-size:12px;font-weight:700;color:#1E7C92;letter-spacing:0.05em;text-transform:uppercase">3 · Execução</div>
         <h2 style="font-size:21px;font-weight:700;color:#163B45;margin:4px 0 4px">Etapas do escopo</h2>
-        <p style="font-size:14px;color:#7C9097;margin:0 0 16px;line-height:1.5">Na ordem do PPGP 2026. As ferramentas embaixo de cada etapa abrem a ficha na Biblioteca.</p>
+        <p style="font-size:14px;color:#7C9097;margin:0 0 16px;line-height:1.5">{{ escopoSel.etapasOrdemTxt }} As ferramentas embaixo de cada etapa abrem a ficha na Biblioteca.</p>
       </section>
       <sc-for list="{{ escopoEtapas }}" as="et" hint-placeholder-count="4">
         <sc-if value="{{ et.novaFrente }}" hint-placeholder-val="{{ false }}">

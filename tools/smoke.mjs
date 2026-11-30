@@ -199,9 +199,12 @@ if (temEscopos) {
     check(/usado em/i.test(await texto()) && /Estruturação Comercial/.test(await texto()), 'ficha da ferramenta abriu a partir da etapa e mostra "Usado em" com o escopo');
   } else check(false, 'Estruturação Comercial sem ferramentas nas etapas');
 
-  // link antigo de escopo fundido redireciona; frentes aparecem na linha do tempo
+  // links antigos de escopo fundido ou renomeado redirecionam; frentes aparecem na linha do tempo
   await page.evaluate(() => { location.hash = '#/escopo/gamificacao'; }); await page.waitForTimeout(500);
-  check(/cultura-gamificacao-prosel/.test(await page.evaluate(() => location.hash)) && /Frente: Gamificação/i.test(await texto()), 'link antigo #/escopo/gamificacao abre Cultura, Gamificação e Prosel com as frentes');
+  check(/cultura-organizacional/.test(await page.evaluate(() => location.hash)) && /Frente: Diagnóstico Organizacional/i.test(await texto()) && /Frente: Upsell: Gamificação/i.test(await texto()),
+    'link antigo #/escopo/gamificacao abre Cultura Organizacional com o diagnóstico e os upsells como frentes');
+  await page.evaluate(() => { location.hash = '#/escopo/cultura-gamificacao-prosel'; }); await page.waitForTimeout(500);
+  check(/cultura-organizacional/.test(await page.evaluate(() => location.hash)) && /Plano de cargos e salários/i.test(await texto()), 'id anterior do escopo de Cultura redireciona para Cultura Organizacional');
 
   // "+ ficha" de um projeto já realizado abre o cadastro com cliente e escopo preenchidos
   await page.getByRole('button', { name: '+ ficha' }).first().click(); await page.waitForTimeout(300);
