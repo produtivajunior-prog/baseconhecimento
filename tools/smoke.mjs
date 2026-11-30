@@ -199,6 +199,17 @@ if (temEscopos) {
     check(/usado em/i.test(await texto()) && /Estruturação Comercial/.test(await texto()), 'ficha da ferramenta abriu a partir da etapa e mostra "Usado em" com o escopo');
   } else check(false, 'Estruturação Comercial sem ferramentas nas etapas');
 
+  // materiais do CIEP: fichas na Biblioteca, ligadas às etapas do escopo de Cultura
+  await page.evaluate(() => { location.hash = '#/ferramenta/diagnostico-de-cultura'; }); await page.waitForTimeout(500);
+  {
+    const dash = page.getByRole('link', { name: 'Abrir site' });
+    const url = (await dash.count()) ? await dash.first().getAttribute('href') : null;
+    check(/Diagnóstico de Cultura \(formulário \+ dashboard\)/.test(await texto()) && url === 'https://diagnostico-de-cultura.vercel.app/' && /\bFORM\b/.test(await texto()),
+      'ficha Diagnóstico de Cultura traz o formulário (FORM) e o dashboard com botão "Abrir site"');
+  }
+  await page.evaluate(() => { location.hash = '#/escopo/cultura-organizacional'; }); await page.waitForTimeout(500);
+  check(/Diagnóstico de Cultura \(formulário \+ dashboard\)/.test(await texto()) && /Plano de Cargos e Salários \(planilha\)/.test(await texto()) && /Pesquisa Demissional/.test(await texto()),
+    'etapas de Cultura Organizacional mostram as fichas do diagnóstico, da planilha de cargos e da pesquisa demissional');
   // links antigos de escopo fundido ou renomeado redirecionam; frentes aparecem na linha do tempo
   await page.evaluate(() => { location.hash = '#/escopo/gamificacao'; }); await page.waitForTimeout(500);
   check(/cultura-organizacional/.test(await page.evaluate(() => location.hash)) && /Frente: Diagnóstico Organizacional/i.test(await texto()) && /Frente: Upsell: Gamificação/i.test(await texto()),

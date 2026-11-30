@@ -904,6 +904,7 @@
         "nome": "Pesquisas e entrevistas individuais",
         "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
         "ferramentas": [
+          "diagnostico-de-cultura",
           "pco",
           "ibaco",
           "ocai",
@@ -926,7 +927,9 @@
         "ordem": 4,
         "nome": "Priorização e desenho das estratégias de cultura e engajamento",
         "frente": "Diagnóstico Organizacional (projeto principal, 50 a 60 dias)",
-        "ferramentas": []
+        "ferramentas": [
+          "diagnostico-de-cultura"
+        ]
       },
       {
         "id": "estruturacao-dos-planos-de-acao-com-okrs",
@@ -1151,6 +1154,7 @@
         "nome": "RAC + mapeamento da situação atual (AS IS)",
         "frente": "Upsell: Plano de cargos e salários (45 dias)",
         "ferramentas": [
+          "plano-de-cargos-e-salarios",
           "dco"
         ]
       },
@@ -1183,14 +1187,18 @@
         "ordem": 38,
         "nome": "Estruturação da tabela salarial (TO BE)",
         "frente": "Upsell: Plano de cargos e salários (45 dias)",
-        "ferramentas": []
+        "ferramentas": [
+          "plano-de-cargos-e-salarios"
+        ]
       },
       {
         "id": "enquadramento-dos-colaboradores-e-simula",
         "ordem": 39,
         "nome": "Enquadramento dos colaboradores e simulação do impacto financeiro",
         "frente": "Upsell: Plano de cargos e salários (45 dias)",
-        "ferramentas": []
+        "ferramentas": [
+          "plano-de-cargos-e-salarios"
+        ]
       },
       {
         "id": "politica-de-carreira-movimentacao-e-inte",
@@ -1204,7 +1212,9 @@
         "ordem": 41,
         "nome": "Validação externa e estruturação da ferramenta de gestão",
         "frente": "Upsell: Plano de cargos e salários (45 dias)",
-        "ferramentas": []
+        "ferramentas": [
+          "plano-de-cargos-e-salarios"
+        ]
       },
       {
         "id": "comunicacao-implantacao-e-raf",
@@ -1448,14 +1458,18 @@
         "ordem": 75,
         "nome": "Estruturação da metodologia de entrevista de desligamento (TO BE)",
         "frente": "Upsell: Entrevista de desligamento",
-        "ferramentas": []
+        "ferramentas": [
+          "pesquisa-demissional"
+        ]
       },
       {
         "id": "estruturacao-da-ferramenta-de-registro-e",
         "ordem": 76,
         "nome": "Estruturação da ferramenta de registro e análise dos desligamentos",
         "frente": "Upsell: Entrevista de desligamento",
-        "ferramentas": []
+        "ferramentas": [
+          "pesquisa-demissional"
+        ]
       },
       {
         "id": "treinamento-dos-responsaveis-e-aplicacao",
@@ -1476,6 +1490,7 @@
       {
         "nome": "Formulário de pesquisas do Diagnóstico Organizacional (PCO e IBACO) e dashboard das respostas",
         "ferramentas": [
+          "diagnostico-de-cultura",
           "pco",
           "ibaco"
         ]
@@ -1571,7 +1586,7 @@
       "status": "aprovado",
       "revisor": "produtivajunior@gmail.com",
       "data": "2026-11-30",
-      "nota": "Escopo reformulado pelo CIEP ([CIEP] Escopo de Cultura, recebido em 2026-11-30 e guardado em fontes/ciep/), atualizado a pedido da conta institucional. Etapas e entregáveis vêm desse documento: Diagnóstico Organizacional como projeto principal e os upsells como frentes; em Plano de Cargos e Salários vale a versão detalhada (9 etapas). O que estudar, o que saber, riscos e cases continuam os do PPGP 2026 (p. 5). tools/rascunho.mjs --escopos conferiu cada item contra o documento; ferramentas vinculadas e descrição são curadoria.",
+      "nota": "Escopo reformulado pelo CIEP ([CIEP] Escopo de Cultura, recebido em 2026-11-30 e guardado em fontes/ciep/), atualizado a pedido da conta institucional. Etapas e entregáveis vêm desse documento: Diagnóstico Organizacional como projeto principal e os upsells como frentes; em Plano de Cargos e Salários vale a versão detalhada (9 etapas). O que estudar, o que saber, riscos e cases continuam os do PPGP 2026 (p. 5). tools/rascunho.mjs --escopos conferiu cada item contra o documento; ferramentas vinculadas e descrição são curadoria. Em 2026-11-30 as etapas e entregáveis ganharam as fichas novas do CIEP: Diagnóstico de Cultura (formulário + dashboard), Plano de Cargos e Salários (planilha) e Pesquisa Demissional.",
       "proximaRevisao": "2027-03-02"
     },
     "origem": {

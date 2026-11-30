@@ -2017,8 +2017,11 @@ class Component extends DCLogic {
     const decAnexo = (a) => {
       const st = this.ANEXO_STYLE[a.tipo] || this.ANEXO_STYLE['Material complementar'] || { bg:'#EFF4F5', color:'#5E747B' };
       const url = typeof a.url === 'string' && /^https:\/\//.test(a.url) ? a.url : '';
-      return { ...a, bg:st.bg, color:st.color, ext:this.extOf(a), dataFmt:this.fmtData(a.data), hasUrl:!!url, semUrl:!url, href:url,
-        btnLabel: url ? 'Abrir no Drive' : 'Arquivo não localizado' };
+      // Formulário do Google e site (ex.: dashboard feito pela Produtiva) não são arquivo do Drive: selo e botão próprios.
+      const google = /^https:\/\/(drive|docs)\.google\.com\//.test(url), form = /^https:\/\/docs\.google\.com\/forms\//.test(url);
+      const site = !!url && !google && !/\.pdf($|[?#])/i.test(url);
+      return { ...a, bg:st.bg, color:st.color, ext: form ? 'FORM' : site ? 'WEB' : this.extOf(a), dataFmt:this.fmtData(a.data), hasUrl:!!url, semUrl:!url, href:url,
+        btnLabel: !url ? 'Arquivo não localizado' : form ? 'Abrir formulário' : google ? 'Abrir no Drive' : site ? 'Abrir site' : 'Abrir link' };
     };
     const revisaoTexto = (it) => {
       const r = it && it.revisao;

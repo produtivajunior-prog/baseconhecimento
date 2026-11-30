@@ -120,7 +120,7 @@ for (const it of ferramentas) {
     p(ctx, 'responsavel precisa ser {nome, email @produtivajunior.com.br}');
   if (!Array.isArray(it.fontes) || !it.fontes.length) p(ctx, 'fontes[] vazio: todo item real precisa de origem');
   for (const [i, f] of (it.fontes || []).entries()) {
-    if (!['drive-pdf', 'drive-sheet', 'drive-doc', 'hangar', 'manual'].includes(f.tipo)) p(`${ctx}.fontes[${i}]`, `tipo "${f.tipo}" desconhecido`);
+    if (!['drive-pdf', 'drive-sheet', 'drive-doc', 'drive-form', 'site', 'md', 'hangar', 'manual'].includes(f.tipo)) p(`${ctx}.fontes[${i}]`, `tipo "${f.tipo}" desconhecido`);
     if (typeof f.id !== 'string' || !f.id) p(`${ctx}.fontes[${i}]`, 'sem id');
   }
   if (!it.origem || typeof it.origem !== 'object') p(ctx, 'origem{} (campo → fonte) ausente');

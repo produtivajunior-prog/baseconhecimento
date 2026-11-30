@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-09-07",
+  "geradoEm": "2026-11-30",
   "arquivos": [
     {
       "id": "1jeY1obf5wl2w_LRxfKQhU3mnuj6V6_MJZ8XfV4hXTGE",
@@ -167,6 +167,17 @@
       "bytes": 4309
     },
     {
+      "id": "1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw",
+      "nome": "Formulário de Cultura · [Nome da empresa]",
+      "mimeType": "application/vnd.google-apps.form",
+      "dono": "CIEP (link do formulário publicado)",
+      "uso": "ferramenta:diagnostico-de-cultura",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw/viewform",
+      "extraidoEm": "2026-11-30",
+      "sha256": "a09bf8bfca871804e9e0b96c44d165ea4e7ea4878a7fd34df73269e3ad2c8236",
+      "bytes": 14006
+    },
+    {
       "id": "1KcKyCTQceifhm4btNwmzvW43BEFbQ-Kh",
       "nome": "[CIEP] Checklist do Estudo de Segmento.pdf",
       "mimeType": "application/pdf",
@@ -242,6 +253,28 @@
       "extraidoEm": "2026-09-07",
       "sha256": "b4948cac7c3235d32854791e670dc5138544abfcdfe1c3b36cc81ea8211d8b8b",
       "bytes": 5201
+    },
+    {
+      "id": "1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+      "nome": "Pesquisa Demissional - Empresa XXX",
+      "mimeType": "application/vnd.google-apps.form",
+      "dono": "CIEP (link do formulário publicado)",
+      "uso": "ferramenta:pesquisa-demissional",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ/viewform",
+      "extraidoEm": "2026-11-30",
+      "sha256": "377f43f5ba97a23ec84e37aa68123e42f60d34092df92f10ec5c25ac887e4113",
+      "bytes": 4843
+    },
+    {
+      "id": "1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+      "nome": "[CIEP] Modelo de Planilha de Cargos e Salários",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "dono": "maiaramendes@produtivajunior.com.br",
+      "uso": "ferramenta:plano-de-cargos-e-salarios",
+      "url": "https://docs.google.com/spreadsheets/d/1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc/edit",
+      "extraidoEm": "2026-11-30",
+      "sha256": "e6447c805e38e821cc9c54190253a22b7f81be007ba13bcd978bb2f5410ca175",
+      "bytes": 49918
     },
     {
       "id": "16uPvXjSdmn7cvs0udVo13O4xq8cVgpQr",

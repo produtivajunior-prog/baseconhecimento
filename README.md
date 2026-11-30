@@ -29,7 +29,8 @@ src/
   tail.html        fechamento do documento
   data/            o acervo, como dado editável
     taxonomia.json          fonte única de tipos, categorias, grupos de escopo, status, cores
-    ferramentas.json        ferramentas promovidas (27: 26 do acervo real + n8n; 20 ainda "Em construção")
+    ferramentas.json        ferramentas promovidas (114, com os materiais do CIEP para Cultura: Diagnóstico de Cultura,
+                            Plano de Cargos e Salários e Pesquisa Demissional)
     escopos.json            os 15 escopos em execução (PPGP 2026; Cultura reformulado pelo CIEP): estudar, etapas (com ferramentas), entregáveis, saber, riscos, cases
     problemas.json          problemas → ferramentas (tela "Recomendar")
     modelos.json            modelos-padrão (blocos que a IA preenche)
