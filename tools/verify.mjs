@@ -422,13 +422,33 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
     if (typeof c.pergunta !== 'string' || !c.pergunta.trim() || typeof c.resposta !== 'string' || !c.resposta.trim()) p(ctx, `${c.id}: pergunta e resposta obrigatórias`);
     if (/<[a-z]/i.test(c.pergunta + c.resposta)) p(ctx, `${c.id}: sobrou HTML no texto`);
     for (const n of c.imagens || []) { usadas.add(n); if (!(questoes.imagens || {})[n]) p(ctx, `${c.id}: imagem "${n}" não está em imagens`); }
+    if (c.origem !== undefined && c.origem !== 'sabatinas') p(ctx, `${c.id}: origem "${c.origem}" desconhecida (sem origem = baralho Anki; "sabatinas" = fontes/questoes-sabatinas.json)`);
   }
   for (const [n, u] of Object.entries(questoes.imagens || {})) {
     if (!/^data:image\/(webp|png|jpeg);base64,/.test(u)) p(ctx, `imagem "${n}" precisa ser data:image/…`);
     if (!usadas.has(n)) aviso(`questoes.json: imagem "${n}" não é usada por nenhuma pergunta`);
   }
+  // Perguntas de fora do Anki: a fonte é fontes/questoes-sabatinas.json (tools/anki-questoes.py as junta ao banco).
+  // O banco tem de ter exatamente as do arquivo, com o mesmo texto; e elas só entram com revisão aprovada.
+  let ext = null; try { ext = JSON.parse(readFileSync(join(ROOT, 'fontes/questoes-sabatinas.json'), 'utf8')); } catch { /* sem perguntas de fora do Anki */ }
+  const noBanco = (questoes.cards || []).filter((c) => c.origem === 'sabatinas');
+  if (ext) {
+    const rev = ext.revisao || {};
+    if (ext.origem !== 'sabatinas') p(ctx, 'fontes/questoes-sabatinas.json: origem deve ser "sabatinas"');
+    if (rev.status !== 'aprovado' || !rev.por || !/^\d{4}-\d{2}-\d{2}$/.test(rev.em || '')) p(ctx, 'fontes/questoes-sabatinas.json: precisa de revisao { status: "aprovado", por, em }');
+    const idsFerr = new Set(ferramentas.map((f) => f.id));
+    const porId = new Map(noBanco.map((c) => [c.id, c]));
+    for (const c of ext.cards || []) {
+      const b = porId.get(c.id);
+      if (!b) { p(ctx, `${c.id}: está em fontes/questoes-sabatinas.json mas não no banco (rode python3 tools/anki-questoes.py --so-extras)`); continue; }
+      if (b.area !== c.area || b.tema !== c.tema || b.pergunta !== c.pergunta || b.resposta !== c.resposta) p(ctx, `${c.id}: o banco difere de fontes/questoes-sabatinas.json (edite a fonte e rode --so-extras)`);
+      for (const f of c.fichas || []) if (!idsFerr.has(f)) p(ctx, `${c.id}: ficha "${f}" não existe em ferramentas.json`);
+    }
+    const naFonte = new Set((ext.cards || []).map((c) => c.id));
+    for (const c of noBanco) if (!naFonte.has(c.id)) p(ctx, `${c.id}: tem origem "sabatinas" mas não está em fontes/questoes-sabatinas.json`);
+  } else if (noBanco.length) p(ctx, `${noBanco.length} perguntas com origem "sabatinas" sem o arquivo fontes/questoes-sabatinas.json`);
   const kb = Math.round(JSON.stringify(questoes.imagens || {}).length / 1024);
-  check(!problemas_.some((x) => x.startsWith('questoes')), `questoes.json  ${(questoes.cards || []).length} perguntas, ${(questoes.areas || []).length} áreas, ${Object.keys(questoes.imagens || {}).length} imagens (${kb} KB)`, 'questoes.json com erros');
+  check(!problemas_.some((x) => x.startsWith('questoes')), `questoes.json  ${(questoes.cards || []).length} perguntas (${noBanco.length} das sabatinas), ${(questoes.areas || []).length} áreas, ${Object.keys(questoes.imagens || {}).length} imagens (${kb} KB)`, 'questoes.json com erros');
 }
 
 // ---------------------------------------------------------------- ritual trimestral de revisão

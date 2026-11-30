@@ -37,7 +37,7 @@ src/
     documento-padrao.json   documento PMMC (10 seções, do PDF oficial)
     produtiva.json          páginas "Como funciona" (áreas, subnúcleos, fluxo comercial) e "Auxílios e reembolsos"
     treinamentos.json       Capacitação › Treinamentos: módulos (blocos de conteúdo, ferramentas, case, exercício) e teste rápido
-    questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki, áreas/temas e as 38 figuras (WebP embutido)
+    questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki + 52 das sabatinas, áreas/temas e as 38 figuras (WebP embutido)
     rascunhos/              rascunhos gerados de fontes/, aguardando revisão — NUNCA entram no pack
 assets/            logo e fontes; index.json mapeia uuid ↔ arquivo
 vendor/            dc-runtime.js, React embutido e o invólucro do bundle
@@ -130,15 +130,19 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   resolução (cortes 80/90) e o de parâmetros tem a calculadora de estoque de segurança e ponto de pedido. As respostas
   ficam neste navegador (`hangar.treinos`); "Refazer teste" limpa um módulo. Para criar outro treinamento, acrescente
   um item em `src/data/treinamentos.json` (o `verify` confere ids, ferramentas, escopo, case e gabarito das perguntas).
-- **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): as 427 perguntas do baralho Anki
-  que a Produtiva usa para se preparar para o Processo Seletivo de Gerentes de Projetos, em 7 áreas (Revisão Geral,
-  Gestão Estratégica, de Projetos, Financeira, da Produção, Escopos e Quiz de Leal) e 31 temas. Três abas:
+- **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): 479 perguntas para se preparar
+  para o Processo Seletivo de Gerentes de Projetos, em 7 áreas (Revisão Geral, Gestão Estratégica, de Projetos,
+  Financeira, da Produção, Escopos e Quiz de Leal) e 32 temas. São 427 do baralho Anki que a Produtiva usa e 52 dos
+  temas que mais se repetiram nas sabatinas do trainee de 25.1 a 26.2 (`origem: "sabatinas"`, aprovadas em
+  2026-11-30; a fonte é `fontes/questoes-sabatinas.json`). Três abas:
   - **Banco de questões**: lista no estilo dos bancos de questões de cursinho, 10 por página. Cada questão tem
-    número, código (Q + 6 dígitos), área › tema e o selo do status; "Ver resposta" abre o gabarito (com as figuras do
-    card) e a pessoa marca Errei, Quase ou Acertei. Filtros: área (com os temas da área em chips, dá para marcar
-    vários) e status (todas, não respondidas, acertei, quase, errei), com a contagem de cada um e "Limpar filtros".
+    número, código (Q + 6 dígitos), área › tema, o selo "Sabatinas" quando vem delas e o selo do status; "Ver
+    resposta" abre o gabarito (com as figuras do card) e a pessoa marca Errei, Quase ou Acertei. Filtros: área (com os
+    temas da área em chips, dá para marcar vários), origem (todas, baralho Anki, sabatinas) e status (todas, não
+    respondidas, acertei, quase, errei), com a contagem de cada um e "Limpar filtros".
     Quem acabou de ser marcada continua na tela até mudar um filtro ou a página.
-  - **Simulado**: escolhe a área e 10, 20 ou 30 perguntas aleatórias, uma por vez, com o percentual de acerto no fim.
+  - **Simulado**: escolhe a área (ou "Só as das sabatinas") e 10, 20 ou 30 perguntas aleatórias, uma por vez, com o
+    percentual de acerto no fim.
   - **Meu caderno**: as questões salvas ("Salvar no caderno", em `hangar.questoes.salvas`) e as que estão para revisar
     (errei ou quase).
 
@@ -147,8 +151,10 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   Para atualizar o banco, exporte de novo o baralho do Anki (Arquivo › Exportar › `.colpkg`, com mídia) e rode
   `python3 tools/anki-questoes.py "ANKI PSGP.colpkg"` (precisa de `pip install zstandard` e do `ffmpeg`): o texto sai
   sem HTML (listas viram "•" e "1.", sublistas recuadas, tabelas de etapas uma por linha), as figuras viram WebP de até
-  1000 px e o id de cada pergunta se mantém, então o progresso salvo continua valendo. O `verify` confere áreas,
-  temas, ids, figuras e se sobrou HTML.
+  1000 px e o id de cada pergunta se mantém, então o progresso salvo continua valendo. O mesmo script junta as
+  perguntas das sabatinas de `fontes/questoes-sabatinas.json` (reimportar o Anki não as perde); para mudar só uma
+  delas, edite esse arquivo e rode `python3 tools/anki-questoes.py --so-extras`. O `verify` confere áreas, temas, ids,
+  figuras, se sobrou HTML e se as perguntas das sabatinas no banco são as do arquivo (com revisão aprovada).
 - **Como funciona a Produtiva** (`#/produtiva`, A Produtiva): página de boas-vindas com o que é a Produtiva e as áreas
   de atuação (cada uma abre os escopos do grupo), as 5 áreas da empresa com "o que faz" e "procure quando",
   os subnúcleos de Projetos (CIEP, CIT, CS), o caminho do primeiro contato ao projeto (SDR → closer → gerente

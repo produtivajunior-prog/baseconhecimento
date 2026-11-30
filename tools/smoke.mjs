@@ -717,14 +717,22 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await page.evaluate(() => { localStorage.removeItem('hangar.questoes'); localStorage.removeItem('hangar.questoes.salvas'); location.hash = '#/biblioteca'; }); await page.waitForTimeout(300);
   await menu(page, 'Capacitação', 'Questões do PSGP');
   const achadas = async () => (await page.locator('[data-q-achadas]').innerText()).replace(/\s+/g, ' ');
-  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /Questões - Estudo para edital/.test(await texto()) && /Foram encontradas 427 questões/.test(await achadas()),
-    'Capacitação › Questões abre o banco "Questões - Estudo para edital" com as 427 questões');
-  check((await page.locator('[data-q-item]').count()) === 10 && /Página 1 de 43/.test(await page.locator('[data-q-pag]').innerText()), 'lista mostra 10 questões por página (43 páginas)');
+  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /Questões - Estudo para edital/.test(await texto()) && /Foram encontradas 479 questões/.test(await achadas())
+    && /427 do baralho Anki da Produtiva e 52 dos temas que mais se repetem nas sabatinas/.test(await page.locator('[data-q-intro]').innerText()),
+    'Capacitação › Questões abre o banco "Questões - Estudo para edital" com as 479 questões (427 do Anki + 52 das sabatinas)');
+  check((await page.locator('[data-q-item]').count()) === 10 && /Página 1 de 48/.test(await page.locator('[data-q-pag]').innerText()), 'lista mostra 10 questões por página (48 páginas)');
   await page.getByRole('button', { name: 'Próxima ›' }).click(); await page.waitForTimeout(250);
   check((await page.locator('[data-q-item]').first().innerText()).startsWith('11'), 'Próxima leva para a página 2 (questão 11)');
+  await page.locator('button[data-q-origem]', { hasText: 'Sabatinas' }).click(); await page.waitForTimeout(200);
+  check(/Foram encontradas 52 questões/.test(await achadas()) && (await page.locator('[data-q-selo-sabatina]').count()) === 10
+    && /^1\b/.test(await page.locator('[data-q-item]').first().innerText()), 'origem "Sabatinas" mostra as 52 perguntas das sabatinas, com o selo, a partir da página 1');
+  await page.locator('button[data-q-origem]', { hasText: 'Baralho Anki' }).click(); await page.waitForTimeout(200);
+  check(/Foram encontradas 427 questões/.test(await achadas()) && (await page.locator('[data-q-selo-sabatina]').count()) === 0, 'origem "Baralho Anki" mostra as 427 do Anki, sem o selo');
+  await page.getByRole('button', { name: '↺ Limpar filtros' }).click(); await page.waitForTimeout(200);
+  check(/Foram encontradas 479 questões/.test(await achadas()) && await page.locator('button[data-q-origem][aria-pressed="true"]').innerText().then((t) => /^Todas/.test(t)), 'Limpar filtros volta para todas as origens');
   await page.locator('select[data-q-area]').selectOption('gestao-da-producao'); await page.waitForTimeout(200);
   await page.locator('button[data-q-tema]', { hasText: 'Gestão de Estoque' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 17 questões/.test(await achadas()) && /Gestão da Produção › Gestão de Estoque/.test(await page.locator('[data-q-item]').first().innerText()), 'filtro de área + tema mostra só Gestão de Estoque (17)');
+  check(/Foram encontradas 27 questões/.test(await achadas()) && /Gestão da Produção › Gestão de Estoque/.test(await page.locator('[data-q-item]').first().innerText()), 'filtro de área + tema mostra só Gestão de Estoque (17 do Anki + 10 das sabatinas)');
   const q1 = page.locator('[data-q-item]').nth(0), q2 = page.locator('[data-q-item]').nth(1);
   check((await q1.locator('[data-q-resposta]').count()) === 0, 'a resposta começa escondida');
   await q1.getByRole('button', { name: 'Ver resposta' }).click(); await page.waitForTimeout(150);
@@ -736,7 +744,7 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await page.locator('button[data-q-status]', { hasText: 'Errei' }).click(); await page.waitForTimeout(200);
   check(/Foram encontradas 1 questão/.test(await achadas()), 'filtro de status "Errei" mostra só a questão errada');
   await page.locator('button[data-q-status]', { hasText: 'Não respondidas' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 15 questões/.test(await achadas()), 'filtro "Não respondidas" desconta as já marcadas (15)');
+  check(/Foram encontradas 25 questões/.test(await achadas()), 'filtro "Não respondidas" desconta as já marcadas (25)');
   await page.locator('[data-q-item]').first().locator('button[data-q-salvar]').click(); await page.waitForTimeout(200);
   check((await page.locator('[data-q-item]').count()) === 10, 'questão marcada/salva não some da lista no meio do estudo');
   await page.getByRole('button', { name: 'Meu caderno', exact: true }).click(); await page.waitForTimeout(250);
@@ -750,6 +758,12 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   for (let i = 0; i < 10; i++) { await page.getByRole('button', { name: 'Ver resposta' }).click(); await page.getByRole('button', { name: i < 8 ? 'Acertei' : 'Errei', exact: true }).click(); await page.waitForTimeout(40); }
   check(/Simulado concluído/.test(await texto()) && /80% de acerto/.test(await texto()), 'simulado termina com o placar (8 de 10 = 80%)');
   await page.getByRole('button', { name: 'Fazer outro simulado' }).click(); await page.waitForTimeout(150);
+  check(await page.locator('select[data-q-sim-area] option[value="sabatinas"]').innerText() === 'Só as das sabatinas (52)', 'simulado oferece "Só as das sabatinas (52)"');
+  await page.locator('select[data-q-sim-area]').selectOption('sabatinas'); await page.waitForTimeout(100);
+  await page.getByRole('button', { name: 'Começar simulado' }).click(); await page.waitForTimeout(200);
+  check(/Questão 1 de 10/.test(await page.locator('[data-q-pos]').innerText()) && /^Q0000\d\d · Gestão .+ · Sabatinas$/m.test(await texto()), 'simulado só das sabatinas sorteia perguntas das sabatinas');
+  await page.getByRole('button', { name: '← Sair do simulado' }).click(); await page.waitForTimeout(150);
+  await page.locator('select[data-q-sim-area]').selectOption('todas'); await page.waitForTimeout(100);
   // busca geral abre a questão com a figura
   await page.getByRole('button', { name: 'Buscar em todo o Hangar' }).click(); await page.waitForTimeout(200);
   await page.locator('#hg-busca').fill('método 5 porquês'); await page.waitForTimeout(400);
@@ -759,7 +773,7 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await page.locator('[data-q-item]').first().getByRole('button', { name: 'Ver resposta' }).click(); await page.waitForTimeout(250);
   check(await page.evaluate(() => { const i = document.querySelector('[data-q-item] img[src^="data:image/webp"]'); return !!i && i.naturalWidth > 100; }), 'a figura do card aparece com a resposta');
   await page.getByRole('button', { name: 'Ver todas as questões →' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 427 questões/.test(await achadas()), '"Ver todas as questões" volta ao banco completo');
+  check(/Foram encontradas 479 questões/.test(await achadas()), '"Ver todas as questões" volta ao banco completo');
 }
 // ---- Treinamentos: lista, módulo, teste rápido com progresso salvo, calculadora ES/PP, exercício Curva ABC e busca ----
 {
