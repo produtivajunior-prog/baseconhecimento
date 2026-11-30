@@ -1887,6 +1887,132 @@
     "pendencias": []
   },
   {
+    "id": "plano-de-cargos-e-salarios",
+    "nome": "Plano de Cargos e Salários (planilha)",
+    "tipo": "Template",
+    "categoria": "Metodologias",
+    "complexidade": "Alto",
+    "tempo": "45 dias (upsell de 9 sprints)",
+    "status": "Ativo",
+    "freq": "Baixa",
+    "responsavel": {
+      "nome": "Laura Rodrigues",
+      "email": "laurarodrigues@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "descricao": "Planilha modelo do upsell de Plano de Cargos e Salários: cargos por área, classe e nível, com salário, encargos, benefícios e PLR calculados até o custo mensal e anual, mais resumo por área, critérios de nível e premissas editáveis.",
+    "objetivo": "Estruturar o plano de cargos e salários da empresa, organizando cargos, níveis, responsabilidades e faixas salariais, e mostrar as possibilidades de crescimento para apoiar promoções, reajustes e desenvolvimento.",
+    "problema": "Cargos sem nome definido, pessoas na mesma função com salários diferentes e aumentos sem critério, sem visão do custo real da folha.",
+    "quandoUsar": [
+      "No upsell de Plano de Cargos e Salários, depois do Diagnóstico Organizacional",
+      "Quando o diagnóstico mostra pouca clareza nos critérios de promoção e aumento ou remuneração vista como injusta",
+      "Para simular o custo de reajustes, promoções ou novos cargos antes de decidir"
+    ],
+    "quandoNao": [
+      "Sem descritivos de cargos e organograma: faça o DCO antes ou na primeira etapa",
+      "Como validação legal: o Manual da Política de Cargos e Salários passa pelo contador ou advogado do cliente",
+      "Sem ajustar as premissas: o modelo considera uma empresa do Lucro Presumido"
+    ],
+    "entradas": [
+      "Cargos com área, classe (Estágio, Apoio, Analista/Especialista, Gestão), nível (I a III) e vínculo (CLT ou estágio)",
+      "Quantidade de pessoas e salário base ou bolsa por cargo, sem identificação nominal",
+      "Premissas da empresa: regime tributário, RAT/FAP, terceiros, vale-alimentação, tarifa de transporte, dias úteis e meta da PLR",
+      "Critérios de nível: escolaridade, experiência, autonomia e responsabilidade, proatividade e comunicação",
+      "Pesquisa salarial de mercado (pelo menos duas fontes por cargo) e pisos da convenção coletiva"
+    ],
+    "saidas": [
+      "Custo mensal e anual por pessoa e por cargo, com encargos, provisões (13º, férias, multa do FGTS), benefícios e PLR",
+      "Resumo por área: pessoas, folha, encargos, benefícios, PLR, custo total mensal e anual e % do custo da empresa",
+      "Matriz de critérios de nível que orienta progressão e promoção",
+      "Base para a tabela salarial (faixas, steps e ponto médio) e para o enquadramento dos colaboradores"
+    ],
+    "passos": [
+      "Levantar os cargos, os salários atuais por cargo (sem nomes), as categorias e como acontecem aumentos e promoções hoje.",
+      "Preencher a aba Premissas com os dados da empresa: regime tributário, alíquotas, benefícios e meta da PLR.",
+      "Cadastrar os cargos na aba Cargos e Salários com área, nível, classe, vínculo, quantidade e salário base.",
+      "Ajustar a aba Critérios de Nível aos comportamentos da cultura da empresa (comunicação, proatividade, experiência, autonomia e responsabilidade).",
+      "Avaliar os cargos (escalonamento ou método de pontos), fazer a pesquisa salarial e montar as faixas da tabela salarial.",
+      "Enquadrar os colaboradores, simular os cenários de implantação e levar a escolha à diretoria.",
+      "Validar o manual da política com o contador ou advogado do cliente e treinar as lideranças para comunicar o plano."
+    ],
+    "perguntas": [
+      "Quais cargos existem e quais funções parecidas têm nomes ou salários diferentes?",
+      "Como acontecem hoje aumentos e promoções, e quem aprova cada movimentação?",
+      "Qual o regime tributário e o RAT/FAP da empresa?",
+      "A empresa quer pagar perto da mediana do mercado, abaixo ou acima dela?",
+      "Existe uma avaliação de desempenho aplicada de forma recorrente?"
+    ],
+    "cuidados": [
+      "Nenhuma faixa pode começar abaixo do piso da convenção coletiva ou da legislação.",
+      "Avalie o cargo e suas responsabilidades, não a pessoa que ocupa a posição.",
+      "Alinhe com a diretoria desde o início que o plano pode aumentar a folha.",
+      "Controle o acesso: a planilha reúne salários e não pode expor dados individuais.",
+      "Revise a tabela salarial a cada um ou dois anos, ou antes se mudarem o mercado, a convenção ou a estrutura.",
+      "Troque os dados fictícios do modelo pelos do cliente antes de apresentar."
+    ],
+    "exemplos": [
+      "Modelo preenchido com uma empresa fictícia: 64 cargos em 7 áreas (Jurídico, Projetos, Operações, Compras, Financeiro, Recursos Humanos e Comercial), de estágio a gestão."
+    ],
+    "anexos": [
+      {
+        "nome": "[CIEP] Modelo de Planilha de Cargos e Salários",
+        "tipo": "Planilha",
+        "descricao": "Planilha modelo com as abas Cargos e Salários, Resumo por Área, Critérios de Nível e Premissas.",
+        "versao": "v1.0",
+        "data": "2026-11-30",
+        "driveId": "1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+        "url": "https://docs.google.com/spreadsheets/d/1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc/edit"
+      },
+      {
+        "nome": "Exemplo de tabela salarial com faixas e steps (OAB/SC)",
+        "tipo": "Material complementar",
+        "descricao": "Referência pública citada no escopo do CIEP para a estrutura da tabela salarial.",
+        "versao": "v1.0",
+        "data": "2026-11-30",
+        "url": "https://transparenciaoabsc.s3-sa-east-1.amazonaws.com/arquivos/af80962fbabff8dbd5694058cb1723b5.pdf"
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "drive-sheet",
+        "id": "1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+        "nome": "[CIEP] Modelo de Planilha de Cargos e Salários",
+        "hash": "e6447c805e38e821cc9c54190253a22b7f81be007ba13bcd978bb2f5410ca175"
+      },
+      {
+        "tipo": "md",
+        "id": "fontes/ciep/escopo-de-cultura.md",
+        "nome": "[CIEP] Escopo de Cultura",
+        "hash": "8f0cbdf0897de709b2ee4778f7992cfec1467fca30099e7a2c0ffeca2eb28ed3"
+      }
+    ],
+    "revisao": {
+      "status": "aprovado",
+      "revisor": "produtivajunior@gmail.com",
+      "data": "2026-11-30",
+      "nota": "Material desenvolvido pelo CIEP para o escopo Cultura Organizacional, incluído a pedido da conta institucional. O texto da ficha vem do próprio material (guardado em fontes/) e do [CIEP] Escopo de Cultura; campos com origem manual:produtivajunior@gmail.com complementam com a prática de uso. O dono de área pode reabrir a revisão.",
+      "proximaRevisao": "2027-03-02"
+    },
+    "origem": {
+      "descricao": "drive:1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+      "objetivo": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "problema": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "quandoUsar": "manual:produtivajunior@gmail.com",
+      "quandoNao": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "entradas": "drive:1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+      "saidas": "drive:1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+      "passos": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "perguntas": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "cuidados": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios",
+      "exemplos": "drive:1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc",
+      "anexos": "ciep:fontes/ciep/escopo-de-cultura.md#plano-de-cargos-e-salarios"
+    },
+    "pendencias": [
+      "Ainda sem aplicação em cliente registrada: o modelo vem preenchido com uma empresa fictícia.",
+      "O exemplo de planilha de gestão citado no escopo do CIEP não está acessível; falta pedir o link ao CIEP."
+    ]
+  },
+  {
     "id": "dre",
     "nome": "DRE (Demonstrativo de Resultado)",
     "tipo": "Template",
@@ -3084,6 +3210,247 @@
       "anexos": "drive:10jyQHJNAtVmCgl0SvPvctITadtaTgDrB#pco"
     },
     "pendencias": []
+  },
+  {
+    "id": "diagnostico-de-cultura",
+    "nome": "Diagnóstico de Cultura (formulário + dashboard)",
+    "tipo": "Ferramenta",
+    "categoria": "Pesquisas de cultura",
+    "complexidade": "Médio",
+    "tempo": "Cerca de 20 min por resposta; coleta nas sprints de pesquisa do diagnóstico",
+    "status": "Ativo",
+    "freq": "Média",
+    "responsavel": {
+      "nome": "Laura Rodrigues",
+      "email": "laurarodrigues@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "descricao": "Formulário único do Diagnóstico Organizacional, que junta o IBACO reduzido, o OCAI, 12 frases de clima da Produtiva e a nota de recomendação, e o dashboard (MVP) que lê a planilha de respostas e monta o diagnóstico por perfil, área e tempo de casa.",
+    "objetivo": "Medir cultura e clima numa só pesquisa anônima, sem o colaborador responder IBACO, OCAI e PCO separados, e transformar as respostas num diagnóstico que aponta por quais módulos (upsells) começar.",
+    "problema": "Aplicar várias pesquisas separadas toma tempo dos colaboradores, derruba a adesão e espalha a análise em planilhas diferentes.",
+    "quandoUsar": [
+      "Na etapa de pesquisas e entrevistas do Diagnóstico Organizacional (escopo Cultura Organizacional)",
+      "Quando o cliente quer saber o tipo de cultura de hoje, o desejado e como está o clima do dia a dia",
+      "Para escolher com dados quais upsells oferecer ao fim do diagnóstico"
+    ],
+    "quandoNao": [
+      "Em grupos com menos de 5 respostas: o dashboard não mostra o resultado, para preservar o anonimato",
+      "Para medir estilos de liderança (MLQ-6S) ou felicidade (FIB): o formulário não traz essas pesquisas; aplique em separado",
+      "Como resposta final: o questionário mostra percepções, não causas, e precisa das entrevistas"
+    ],
+    "entradas": [
+      "Nome da empresa e contato da Produtiva no texto de abertura",
+      "Áreas da empresa para a pergunta de área (no lugar de [Área 1], [Área 2]…)",
+      "Planilha de respostas baixada do Google Forms (.xlsx ou .csv) para carregar no dashboard"
+    ],
+    "saidas": [
+      "Resumo executivo: tipo de cultura, clima, valores e práticas e engajamento, com status saudável, atenção ou crítico",
+      "Tipo de cultura (OCAI) hoje e desejado, com a distância entre os dois (0 a 100)",
+      "Notas dos 6 fatores de valores e práticas (IBACO reduzido)",
+      "% favorável das 12 frases de rotina e a comparação liderança x equipe",
+      "Nota de recomendação (0 a 100) e falas das perguntas abertas agrupadas por tema",
+      "Módulos priorizados por necessidade em \"Por onde começar\", com as evidências de cada um",
+      "Versão para imprimir ou salvar em PDF"
+    ],
+    "passos": [
+      "Fazer uma cópia do formulário (peça acesso de edição ao CIEP) e trocar [Nome da empresa], as áreas e o contato da Produtiva.",
+      "Divulgar com as garantias do texto de abertura: anônima, resultados só em grupos de 5 ou mais, cerca de 20 minutos, participação voluntária e LGPD.",
+      "Deixar a coleta aberta durante as sprints de pesquisa do diagnóstico, junto com as entrevistas individuais.",
+      "Baixar as respostas no Google Forms (Arquivo › Fazer download › .xlsx ou .csv).",
+      "No dashboard, clicar em \"Carregar planilha…\" e conferir em Método quantas respostas são válidas e se todas as colunas foram reconhecidas.",
+      "Ler o resumo e filtrar por perfil (liderança ou equipe), área e tempo de casa.",
+      "Confirmar os achados nas entrevistas antes de recomendar algo ao cliente.",
+      "Usar \"Por onde começar\" para priorizar os upsells e imprimir ou salvar o relatório em PDF."
+    ],
+    "perguntas": [
+      "Quanto cada frase se aplica à empresa? Ex.: \"Investe-se no crescimento profissional dos empregados.\" (1 a 5)",
+      "Distribua 100 pontos entre as 4 descrições, para a empresa de hoje e a que deveria ser (6 aspectos do OCAI).",
+      "Os critérios para promoções e aumentos são claros para mim. (1 a 5)",
+      "Quando entrei, recebi o que precisava para entender como a empresa funciona e o que esperavam de mim. (1 a 5)",
+      "De 0 a 10, o quanto você recomendaria esta empresa a um amigo como lugar para trabalhar?",
+      "Se você pudesse mudar uma coisa na forma como as pessoas trabalham aqui, o que mudaria?"
+    ],
+    "cuidados": [
+      "Garanta o anonimato: sem nome nem e-mail, e nenhum grupo com menos de 5 respostas aparece no dashboard.",
+      "Reforce que os pontos de \"hoje\" e de \"deveria ser\" somam 100 em cada aspecto; respostas fora disso são reescaladas e o Método avisa.",
+      "Em \"Profissionalismo competitivo e individualista\", nota alta é ruim: indica mais competição interna.",
+      "Os dados ficam só no navegador, o dashboard não envia nada para servidores; guarde a planilha de respostas com o mesmo cuidado.",
+      "Confirme os achados nas entrevistas e grupos focais: o questionário mostra percepções, não causas."
+    ],
+    "exemplos": [
+      "Demonstração do dashboard com uma empresa fictícia (38 respostas): hoje predomina Hierarquia e as pessoas querem mais Clã; as prioridades indicadas são Programa de Reconhecimento, Estruturação de PDIs e Avaliação de Desempenho."
+    ],
+    "anexos": [
+      {
+        "nome": "Formulário de Cultura · [Nome da empresa]",
+        "tipo": "Modelo padrão",
+        "descricao": "Formulário do Diagnóstico Organizacional no Google Forms: IBACO reduzido (30 itens), OCAI (6 aspectos), 12 frases de clima, nota de recomendação e 3 perguntas abertas.",
+        "versao": "v1.0",
+        "data": "2026-11-30",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw/viewform"
+      },
+      {
+        "nome": "Dashboard de Diagnóstico de Cultura (MVP)",
+        "tipo": "Material complementar",
+        "descricao": "Lê no navegador a planilha de respostas do formulário e monta o diagnóstico. Tem modo de demonstração com dados fictícios.",
+        "versao": "MVP",
+        "data": "2026-11-30",
+        "url": "https://diagnostico-de-cultura.vercel.app/"
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "drive-form",
+        "id": "1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw",
+        "nome": "Formulário de Cultura · [Nome da empresa]",
+        "hash": "a09bf8bfca871804e9e0b96c44d165ea4e7ea4878a7fd34df73269e3ad2c8236"
+      },
+      {
+        "tipo": "site",
+        "id": "https://diagnostico-de-cultura.vercel.app/",
+        "nome": "Dashboard de Diagnóstico de Cultura (MVP)",
+        "hash": "e62b0f5b54a6bf19a06adb7483c4a7dbfe10c588fd37284a98d8cbed511842b3"
+      },
+      {
+        "tipo": "md",
+        "id": "fontes/ciep/escopo-de-cultura.md",
+        "nome": "[CIEP] Escopo de Cultura",
+        "hash": "8f0cbdf0897de709b2ee4778f7992cfec1467fca30099e7a2c0ffeca2eb28ed3"
+      }
+    ],
+    "revisao": {
+      "status": "aprovado",
+      "revisor": "produtivajunior@gmail.com",
+      "data": "2026-11-30",
+      "nota": "Material desenvolvido pelo CIEP para o escopo Cultura Organizacional, incluído a pedido da conta institucional. O texto da ficha vem do próprio material (guardado em fontes/) e do [CIEP] Escopo de Cultura; campos com origem manual:produtivajunior@gmail.com complementam com a prática de uso. O dono de área pode reabrir a revisão.",
+      "proximaRevisao": "2027-03-02"
+    },
+    "origem": {
+      "descricao": "drive:1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw",
+      "objetivo": "ciep:fontes/ciep/escopo-de-cultura.md#formulario-de-pesquisas-do-diagnostico-organizacional",
+      "problema": "ciep:fontes/ciep/escopo-de-cultura.md#formulario-de-pesquisas-do-diagnostico-organizacional",
+      "quandoUsar": "ciep:fontes/ciep/escopo-de-cultura.md#diagnostico-organizacional",
+      "quandoNao": "site:https://diagnostico-de-cultura.vercel.app/#metodo",
+      "entradas": "drive:1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw",
+      "saidas": "site:https://diagnostico-de-cultura.vercel.app/",
+      "passos": "site:https://diagnostico-de-cultura.vercel.app/#metodo",
+      "perguntas": "drive:1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw",
+      "cuidados": "site:https://diagnostico-de-cultura.vercel.app/#metodo",
+      "exemplos": "site:https://diagnostico-de-cultura.vercel.app/#resumo",
+      "anexos": "ciep:fontes/ciep/escopo-de-cultura.md#formulario-de-pesquisas-do-diagnostico-organizacional"
+    },
+    "pendencias": [
+      "Ainda sem aplicação em cliente registrada: o exemplo é a demonstração do dashboard, com dados fictícios."
+    ]
+  },
+  {
+    "id": "pesquisa-demissional",
+    "nome": "Pesquisa Demissional (entrevista de desligamento)",
+    "tipo": "Template",
+    "categoria": "Pesquisas de cultura",
+    "complexidade": "Baixo",
+    "tempo": "Uma resposta a cada desligamento",
+    "status": "Ativo",
+    "freq": "Baixa",
+    "responsavel": {
+      "nome": "Laura Rodrigues",
+      "email": "laurarodrigues@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "descricao": "Formulário modelo para ouvir quem sai da empresa: motivo principal e outros fatores, notas de 1 a 5 sobre liderança, trabalho e desenvolvimento, remuneração e reconhecimento e cultura e ambiente, além da recomendação de 0 a 10.",
+    "objetivo": "Coletar as percepções sobre cada desligamento para que a empresa decida melhorias na cultura organizacional a partir de dados.",
+    "problema": "A empresa perde pessoas sem saber por quê, e os motivos de saída não viram informação para melhorar a gestão de pessoas.",
+    "quandoUsar": [
+      "No upsell de Entrevista de Desligamento, como base do roteiro padronizado",
+      "Quando o diagnóstico mostra baixa intenção de permanência (\"Pretendo continuar trabalhando aqui pelo próximo ano\")",
+      "De forma contínua, a cada saída, para acompanhar motivos e rotatividade"
+    ],
+    "quandoNao": [
+      "Para decidir sobre uma pessoa específica: os resultados são lidos de forma agregada",
+      "Como única fonte sobre o clima: combine com o Diagnóstico de Cultura"
+    ],
+    "entradas": [
+      "Nome da empresa no título e na mensagem de abertura (no lugar de XXX)",
+      "Áreas ou setores da empresa",
+      "Responsável pela aplicação e momento de envio definidos no processo de desligamento"
+    ],
+    "saidas": [
+      "Motivo principal e fatores secundários de cada saída",
+      "Notas por seção: liderança e relacionamento, trabalho e desenvolvimento, remuneração e reconhecimento, cultura e ambiente",
+      "Nota de recomendação (0 a 10) e intenção de voltar a trabalhar na empresa",
+      "Base para os indicadores de rotatividade e os relatórios periódicos"
+    ],
+    "passos": [
+      "Fazer uma cópia do formulário (peça acesso de edição ao CIEP) e trocar o nome da empresa e a assinatura.",
+      "Definir quem conduz, em que momento do desligamento a pesquisa é enviada e como fica a confidencialidade.",
+      "Enviar a cada saída, explicando que as respostas são confidenciais e usadas só para melhorias internas.",
+      "Registrar as respostas numa planilha ou ferramenta e categorizar os motivos de saída.",
+      "Apresentar os resultados de forma agregada, por período, junto com os indicadores de rotatividade."
+    ],
+    "perguntas": [
+      "Qual foi o principal motivo da sua saída?",
+      "Meu gestor dava retorno (feedback) regular e útil sobre o meu trabalho. (1 a 5)",
+      "A empresa oferecia oportunidades reais de aprendizado e crescimento. (1 a 5)",
+      "Meu salário era justo para a função que eu exercia. (1 a 5)",
+      "Eu vivi ou presenciei alguma situação de desrespeito, assédio ou discriminação?",
+      "Você voltaria a trabalhar aqui no futuro?"
+    ],
+    "cuidados": [
+      "Defina os procedimentos de confidencialidade e treine quem conduz em escuta ativa, neutralidade e perguntas sensíveis.",
+      "Apresente os resultados sempre de forma agregada, sem expor quem respondeu.",
+      "Uma resposta \"Sim\" sobre assédio ou discriminação pede encaminhamento, não só registro.",
+      "A escala vai de 1 (discordo totalmente) a 5 (concordo totalmente); a recomendação, de 0 a 10."
+    ],
+    "exemplos": [],
+    "anexos": [
+      {
+        "nome": "Pesquisa Demissional - Empresa XXX",
+        "tipo": "Modelo padrão",
+        "descricao": "Formulário no Google Forms com 27 perguntas em 6 seções: dados da saída, motivo principal, liderança, trabalho e desenvolvimento, remuneração e reconhecimento, cultura e ambiente, e visão geral.",
+        "versao": "v1.0",
+        "data": "2026-11-30",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ/viewform"
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "drive-form",
+        "id": "1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+        "nome": "Pesquisa Demissional - Empresa XXX",
+        "hash": "377f43f5ba97a23ec84e37aa68123e42f60d34092df92f10ec5c25ac887e4113"
+      },
+      {
+        "tipo": "md",
+        "id": "fontes/ciep/escopo-de-cultura.md",
+        "nome": "[CIEP] Escopo de Cultura",
+        "hash": "8f0cbdf0897de709b2ee4778f7992cfec1467fca30099e7a2c0ffeca2eb28ed3"
+      }
+    ],
+    "revisao": {
+      "status": "aprovado",
+      "revisor": "produtivajunior@gmail.com",
+      "data": "2026-11-30",
+      "nota": "Material desenvolvido pelo CIEP para o escopo Cultura Organizacional, incluído a pedido da conta institucional. O texto da ficha vem do próprio material (guardado em fontes/) e do [CIEP] Escopo de Cultura; campos com origem manual:produtivajunior@gmail.com complementam com a prática de uso. O dono de área pode reabrir a revisão.",
+      "proximaRevisao": "2027-03-02"
+    },
+    "origem": {
+      "descricao": "drive:1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+      "objetivo": "ciep:fontes/ciep/escopo-de-cultura.md#formulario-de-pesquisa-demissional",
+      "problema": "ciep:fontes/ciep/escopo-de-cultura.md#entrevista-de-desligamento",
+      "quandoUsar": "ciep:fontes/ciep/escopo-de-cultura.md#entrevista-de-desligamento",
+      "quandoNao": "ciep:fontes/ciep/escopo-de-cultura.md#entrevista-de-desligamento",
+      "entradas": "drive:1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+      "saidas": "drive:1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+      "passos": "ciep:fontes/ciep/escopo-de-cultura.md#entrevista-de-desligamento",
+      "perguntas": "drive:1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ",
+      "cuidados": "ciep:fontes/ciep/escopo-de-cultura.md#entrevista-de-desligamento",
+      "exemplos": "manual:produtivajunior@gmail.com",
+      "anexos": "ciep:fontes/ciep/escopo-de-cultura.md#formulario-de-pesquisa-demissional"
+    },
+    "pendencias": [
+      "A pergunta 26 do formulário está incompleta: o texto é só \"26. Considerando cada\".",
+      "Ainda sem aplicação em cliente registrada."
+    ]
   },
   {
     "id": "bpmn",

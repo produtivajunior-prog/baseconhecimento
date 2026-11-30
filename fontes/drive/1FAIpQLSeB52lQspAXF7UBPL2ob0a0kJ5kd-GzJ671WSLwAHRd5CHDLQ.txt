@@ -1,0 +1,57 @@
+# id: 1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ
+# nome: Pesquisa Demissional - Empresa XXX
+# mimeType: application/vnd.google-apps.form
+# dono: CIEP (link do formulário publicado)
+# url: https://docs.google.com/forms/d/e/1FAIpQLSeB52lQspAXF7UBPL2ob0a0kJ5kd-GzJ671WSLwAHRd5CHDLQ/viewform
+# extraidoEm: 2026-11-30
+# uso: ferramenta:pesquisa-demissional
+---
+# TÍTULO: Pesquisa Demissional - Empresa XXX
+# DESCRIÇÃO: Olá!
+
+Somos gratos por todo o tempo em que você fez parte do nosso time. Gostaríamos de ouvir de você o que motivou a sua saída da empresa, conhecer a sua percepção é muito importante para que possamos melhorar sempre!
+
+As respostas são confidenciais e serão usadas apenas para melhorias internas. Escala das perguntas de nota: 1 = Discordo totalmente, 2 = Discordo, 3 = Neutro, 4 = Concordo, 5 = Concordo totalmente.
+
+Um grande abraço, XXX
+- (resposta curta) 1. Qual era a sua área/setor?
+- (múltipla escolha) 2. Há quanto tempo você trabalhava na empresa? | opções: Menos de 3 meses; 3 a 6 meses; 6 meses a 1 ano; 1 a 2 anos; Mais de 2 anos
+- (múltipla escolha) 3. Qual era o seu nível? | opções: Estágio; Operacional; Analista; Liderança
+- (múltipla escolha) 4. A saída foi por iniciativa sua ou da empresa? | opções: Pedi para sair; Fui desligado(a); Fim de contrato
+
+## SEÇÃO: Motivo principal da saída
+- (múltipla escolha) 5. Qual foi o principal motivo da sua saída? (escolha uma opção) | opções: Salário ou benefícios; Falta de oportunidade de crescimento; Relação com a liderança; Ambiente de trabalho / clima; Sobrecarga de trabalho; Falta de reconhecimento; Proposta melhor em outra empresa; Mudança de área ou de carreira; Motivos pessoais (mudança de cidade, saúde, família); 
+- (caixas de seleção) 6. Quais outros fatores pesaram na sua decisão? (pode marcar vários) | opções: Salário ou benefícios; Falta de oportunidade de crescimento; Relação com a liderança; Ambiente de trabalho / clima; Sobrecarga de trabalho; Falta de reconhecimento; Proposta melhor em outra empresa; Mudança de área ou de carreira; Motivos pessoais (mudança de cidade, saúde, família); 
+- (parágrafo) 7. Fale um pouco do motivo da sua saída e o que a empresa poderia ter feito de diferente.
+
+## SEÇÃO: Liderança e relacionamento
+- (escala linear) 8. Meu gestor deixava claro o que esperava de mim. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 9. Meu gestor dava retorno (feedback) regular e útil sobre o meu trabalho. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 10. Eu me sentia à vontade para falar de problemas com minha liderança. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 11. Eu era tratado(a) com respeito pelos colegas e pela liderança. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+
+## SEÇÃO: Trabalho e desenvolvimento
+- (escala linear) 12. As minhas tarefas faziam sentido e eram desafiadoras na medida certa. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 13. A carga de trabalho era adequada ao meu horário. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 14. Eu tinha as ferramentas e informações necessárias para fazer bem o meu trabalho. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 15. A empresa oferecia oportunidades reais de aprendizado e crescimento. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 16. Eu entendia quais seriam os próximos passos da minha carreira ali. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+
+## SEÇÃO: Remuneração e reconhecimento
+- (escala linear) 17. Meu salário era justo para a função que eu exercia. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 18. Os benefícios atendiam às minhas necessidades. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 19. Eu me sentia reconhecido(a) pelo que entregava. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+
+## SEÇÃO: Cultura e ambiente
+- (escala linear) 20. Eu me identificava com os valores da empresa. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 21. O ambiente era saudável e colaborativo. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (escala linear) 22. A empresa tratava as pessoas de forma justa e sem favoritismo. | escala 1–5 (Discordo totalmente … Concordo totalmente)
+- (múltipla escolha) 23. Eu vivi ou presenciei alguma situação de desrespeito, assédio ou discriminação? | opções: Sim; Não; Prefiro não responder
+- (parágrafo) Se sim, quer contar mais? (opcional)
+
+## SEÇÃO: Visão geral e futuro
+- (escala linear) 24. De 0 a 10, qual a chance de você recomendar a empresa como um bom lugar para trabalhar? | escala 0–10 (Nada provável … Muito provável)
+- (parágrafo) Por quê? (opcional)
+- (múltipla escolha) 25. Você voltaria a trabalhar aqui no futuro? | opções: Sim; Talvez; Não
+- (parágrafo) 26. Considerando cada
+- (parágrafo) 27. Algo mais que você gostaria de contar?

@@ -1,0 +1,141 @@
+# id: 1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw
+# nome: Formulário de Cultura · [Nome da empresa]
+# mimeType: application/vnd.google-apps.form
+# dono: CIEP (link do formulário publicado)
+# url: https://docs.google.com/forms/d/e/1FAIpQLSef07nhqXZrQ2l-atDFc-9HbT7KBb9r_k2l6Di6YW7ewVRBmw/viewform
+# extraidoEm: 2026-11-30
+# uso: ferramenta:diagnostico-de-cultura
+---
+# TÍTULO: Formulário de Cultura · [Nome da empresa]
+# DESCRIÇÃO: Esta pesquisa faz parte do diagnóstico de cultura da [Nome da empresa], conduzido pela Produtiva Júnior. Queremos entender como é trabalhar aqui, do seu ponto de vista.
+
+• É anônima: não pedimos nome nem e-mail, e ninguém da [Nome da empresa] vê respostas individuais.
+• Os resultados só aparecem em grupos de 5 pessoas ou mais.
+• Leva cerca de 20 minutos. Não há respostas certas ou erradas: vale a sua percepção.
+• Participar é voluntário, e você pode parar a qualquer momento.
+
+Os dados são tratados conforme a LGPD (Lei nº 13.709/2018) e usados apenas neste diagnóstico. Dúvidas: [contato da Produtiva].
+- (múltipla escolha) Você concorda em participar desta pesquisa nas condições descritas acima? | opções: Sim, concordo em participar; Não quero participar
+
+## SEÇÃO: Sobre você — Três perguntas rápidas, só para analisarmos os resultados por grupo. Nenhuma delas identifica você.
+- (lista suspensa) Em qual área você trabalha? | opções: [Área 1]; [Área 2]; [Área 3]; Outra área
+- (múltipla escolha) Você coordena ou lidera outras pessoas? | opções: Sim; Não
+- (múltipla escolha) Há quanto tempo você trabalha aqui? | opções: Menos de 6 meses; De 6 meses a 1 ano; De 1 a 3 anos; Mais de 3 anos
+
+## SEÇÃO: Como é a empresa — Abaixo há frases sobre o que acontece em muitas empresas. Indique o quanto cada uma se aplica à [Nome da empresa]. Responda de acordo com o que você observa na empresa como um todo, e não com a sua opinião pessoal.
+
+1 = Não se aplica de modo algum  ·  2 = Pouco se aplica  ·  3 = Aplica-se razoavelmente  ·  4 = Aplica-se bastante  ·  5 = Aplica-se totalmente
+- (grade) Quanto cada frase se aplica à empresa? (1 de 5) | linhas: Os empregados têm ampla liberdade de acesso aos diretores.; O atendimento às necessidades do cliente é uma das metas mais importantes.; As necessidades pessoais e o bem-estar dos empregados constituem uma preocupação constante da empresa.; Persegue-se a excelência de produtos e serviços como forma de satisfazer os clientes.; Os empregados que apresentam ideias inovadoras costumam ser premiados.; O acompanhamento e o atendimento das necessidades dos clientes são feitos constantemente. | colunas: 1; 2; 3; 4; 5
+- (grade) Quanto cada frase se aplica à empresa? (2 de 5) | linhas: Investe-se no crescimento profissional dos empregados.; Mantêm-se relações amigáveis com os clientes.; Os chefes imediatos são como pais para os empregados.; Os empregados recebem treinamento para poderem desenvolver sua criatividade.; Os empregados são premiados quando apresentam um desempenho que se destaca dos demais.; Programas para aumentar a satisfação dos empregados são regularmente desenvolvidos. | colunas: 1; 2; 3; 4; 5
+- (grade) Quanto cada frase se aplica à empresa? (3 de 5) | linhas: É prática comum a comemoração dos aniversários pelos empregados.; A preocupação do empregado com a qualidade de seu serviço é bem vista.; As inovações são em geral introduzidas para atender às necessidades do mercado.; Eventos sociais com distribuição de brindes são comumente realizados para os empregados.; O esforço e a dedicação ao trabalho são qualidades bastante apreciadas.; Programas destinados a melhorar o bem-estar dos empregados são implementados e testados. | colunas: 1; 2; 3; 4; 5
+- (grade) Quanto cada frase se aplica à empresa? (4 de 5) | linhas: O profissionalismo dos empregados é visto como uma grande virtude.; As relações entre empregados e membros do alto escalão são cordiais e amigáveis.; A preocupação em superar as dificuldades do dia a dia é vista como de grande valor.; Os empregados que demonstram dedicação e espírito de colaboração são os melhores modelos a serem seguidos.; Somente os bons empregados recebem benefícios que lhes garantem um melhor bem-estar.; A criatividade é um dos requisitos básicos para a ocupação de cargos gerenciais. | colunas: 1; 2; 3; 4; 5
+- (grade) Quanto cada frase se aplica à empresa? (5 de 5) | linhas: O crescimento profissional é considerado indispensável à permanência do empregado na empresa.; As inovações costumam ser introduzidas através de programas de qualidade.; Os empregados se relacionam como se fossem uma grande família.; Os empregados costumam ser premiados quando alcançam metas preestabelecidas.; A competição é valorizada, mesmo que de forma não sadia, porque o objetivo maior da empresa é a produtividade e o lucro.; A competição é vista como indispensável à obtenção de bons resultados. | colunas: 1; 2; 3; 4; 5
+
+## SEÇÃO: Perfil cultural · Aspecto 1 de 6: Características dominantes — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. A empresa é um lugar muito pessoal. É como uma grande família. As pessoas parecem compartilhar muito de si mesmas.
+B. A empresa é um lugar muito dinâmico e empreendedor. As pessoas estão dispostas a se expor e a correr riscos.
+C. A empresa é muito orientada a resultados. A maior preocupação é concluir o trabalho. As pessoas são muito competitivas e focadas em conquistas.
+D. A empresa é um lugar muito controlado e estruturado. Em geral, procedimentos formais determinam o que as pessoas fazem.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Perfil cultural · Aspecto 2 de 6: Liderança da organização — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. A liderança da empresa costuma ser vista como exemplo de orientação, apoio e cuidado com as pessoas.
+B. A liderança da empresa costuma ser vista como exemplo de empreendedorismo, inovação e disposição para correr riscos.
+C. A liderança da empresa costuma ser vista como exemplo de foco direto, firme e orientado a resultados.
+D. A liderança da empresa costuma ser vista como exemplo de coordenação, organização e eficiência para que tudo funcione bem.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Perfil cultural · Aspecto 3 de 6: Gestão das pessoas — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. O estilo de gestão da empresa é marcado por trabalho em equipe, consenso e participação.
+B. O estilo de gestão da empresa é marcado por iniciativa individual, disposição para riscos, inovação, liberdade e originalidade.
+C. O estilo de gestão da empresa é marcado por competitividade intensa, alto nível de exigência e foco em conquistas.
+D. O estilo de gestão da empresa é marcado por segurança no emprego, conformidade, previsibilidade e estabilidade nas relações.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Perfil cultural · Aspecto 4 de 6: O que mantém a empresa unida — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. O que mantém a empresa unida é a lealdade e a confiança mútua. O comprometimento com a empresa é alto.
+B. O que mantém a empresa unida é o compromisso com inovação e desenvolvimento. Há ênfase em estar na vanguarda.
+C. O que mantém a empresa unida é a ênfase em conquistas e no cumprimento de metas. Garra e vitória são temas comuns.
+D. O que mantém a empresa unida são as regras e políticas formais. Manter a empresa funcionando sem problemas é importante.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Perfil cultural · Aspecto 5 de 6: Ênfase estratégica — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. A empresa enfatiza o desenvolvimento humano. Prevalecem alta confiança, abertura e participação.
+B. A empresa enfatiza a busca de novos recursos e a criação de novos desafios. Experimentar coisas novas e buscar oportunidades são valorizados.
+C. A empresa enfatiza ações competitivas e conquistas. Bater metas desafiadoras e vencer no mercado são prioridades.
+D. A empresa enfatiza permanência e estabilidade. Eficiência, controle e operações sem problemas são importantes.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Perfil cultural · Aspecto 6 de 6: Critérios de sucesso — Leia as 4 descrições abaixo e distribua 100 pontos entre elas: quanto mais a descrição se parece com a empresa, mais pontos ela recebe. Faça isso duas vezes: como a empresa é HOJE e como ela DEVERIA SER para ter sucesso nos próximos anos.
+Exemplo: A = 40, B = 30, C = 20, D = 10. Use múltiplos de 5 para facilitar a conta. Os quatro números de "hoje" devem somar 100, e os de "deveria ser" também.
+
+A. A empresa define sucesso com base no desenvolvimento das pessoas, no trabalho em equipe, no comprometimento dos colaboradores e no cuidado com as pessoas.
+B. A empresa define sucesso com base em ter produtos ou serviços únicos e inovadores. Ela é líder e pioneira no que oferece.
+C. A empresa define sucesso com base em vencer no mercado e superar a concorrência. Liderança competitiva no mercado é essencial.
+D. A empresa define sucesso com base na eficiência. Entregas confiáveis, prazos cumpridos e baixo custo são fundamentais.
+- (resposta curta) A · hoje
+- (resposta curta) B · hoje
+- (resposta curta) C · hoje
+- (resposta curta) D · hoje
+- (resposta curta) A · deveria ser
+- (resposta curta) B · deveria ser
+- (resposta curta) C · deveria ser
+- (resposta curta) D · deveria ser
+
+## SEÇÃO: Seu dia a dia — Agora, frases sobre a sua rotina aqui. Indique o quanto você concorda com cada uma.
+
+1 = Discordo totalmente  ·  2 = Discordo  ·  3 = Nem concordo nem discordo  ·  4 = Concordo  ·  5 = Concordo totalmente
+Se não souber responder, marque "Não sei avaliar".
+- (grade) O quanto você concorda com cada frase? (1 de 2) | linhas: Recebo feedback sobre meu trabalho pelo menos uma vez por mês.; Fico sabendo das decisões importantes pelos canais oficiais da empresa, e não por conversas paralelas.; Quando faço um bom trabalho, alguém percebe e reconhece.; Os critérios para promoções e aumentos são claros para mim.; Considero justa a remuneração aqui, comparando pessoas em funções parecidas.; Sei o que preciso desenvolver para crescer na empresa. | colunas: 1; 2; 3; 4; 5; Não sei avaliar
+- (grade) O quanto você concorda com cada frase? (2 de 2) | linhas: Meu desempenho é avaliado com critérios claros.; Consigo dar conta das minhas demandas sem sobrecarga frequente.; Tenho autonomia para decidir como realizar meu trabalho.; Quando entrei, recebi o que precisava para entender como a empresa funciona e o que esperavam de mim.; Vejo as lideranças agindo de acordo com os valores que a empresa diz ter.; Pretendo continuar trabalhando aqui pelo próximo ano. | colunas: 1; 2; 3; 4; 5; Não sei avaliar
+- (escala linear) De 0 a 10, o quanto você recomendaria esta empresa a um amigo como lugar para trabalhar? | escala 0–10 (De jeito nenhum … Com certeza)
+
+## SEÇÃO: Para fechar — Três perguntas abertas e opcionais. Por favor, não cite nomes de pessoas.
+- (parágrafo) Se você pudesse mudar uma coisa na forma como as pessoas trabalham aqui, o que mudaria?
+- (parágrafo) O que esta empresa faz bem e não deveria perder?
+- (parágrafo) Há algo importante que você queira dizer e que não foi perguntado?

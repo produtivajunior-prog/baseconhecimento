@@ -1,0 +1,480 @@
+# id: https://diagnostico-de-cultura.vercel.app/
+# nome: Dashboard de Diagnóstico de Cultura (MVP)
+# tipo: site
+# url: https://diagnostico-de-cultura.vercel.app/
+# extraidoEm: 2026-11-30
+# modo: Demonstração (dados fictícios, 38 respostas)
+# uso: ferramenta:diagnostico-de-cultura
+---
+Demonstração com dados fictícios (38 respostas). Para analisar um cliente, clique em "Carregar planilha…" e escolha a planilha de respostas baixada do Google (Arquivo › Fazer download › .xlsx ou .csv).
+Perfil
+Todos
+Liderança
+Equipe
+Área
+Todas
+Administrativo
+Atendimento
+Comercial
+Operações
+Tempo de casa
+Todos
+Menos de 6 meses
+De 6 meses a 1 ano
+De 1 a 3 anos
+Mais de 3 anos
+38 respostas válidas
+RESUMO EXECUTIVO
+
+Hoje predomina a cultura de Hierarquia. As pessoas querem mais Clã.
+
+Hierarquia: controlada e estruturada, guiada por regras e procedimentos. Clã: colaborativa, "como uma família", com foco nas pessoas.
+
+Base: 38 respostas (7 da liderança, 31 da equipe). Critérios de status na seção Método.
+Mudança de cultura
+i
+Grande
+25 pts
+de distância entre a cultura atual e a desejada (0 a 100)
+Hoje Hierarquia → desejado Clã
+Rotina (clima)
+✕
+Crítico
+39%
+concordam, em média, com as 12 frases de rotina
+8 de 12 frases críticas
+Valores e práticas
+!
+Atenção
+3,3 / 5
+nota média (1 a 5)
+Engajamento
+!
+Atenção
+68 / 100
+nota média de recomendação
+21% dariam 9 ou 10 · 53% dariam 6 ou menos
+O QUE MAIS PREOCUPA
+Só 26% concordam com "Os critérios para promoções e aumentos são claros para mim"
+É a frase de rotina com pior resultado; 47% discordam. Ver rotina →
+Liderança e equipe divergem em "Feedback mensal"
+71% da liderança avaliam bem, contra 23% da equipe. Ver Liderança × Equipe →
+Recompensa e treinamento é o ponto mais fraco da cultura
+Nota 2,2 de 5 (premiação, reconhecimento e desenvolvimento). Ver valores e práticas →
+O QUE FUNCIONA
+Integração externa é o ponto mais forte
+Nota 4,0 de 5 (foco no cliente e no mercado). Ver valores e práticas →
+POR ONDE COMEÇAR
+Programa de Reconhecimento
+Necessidade 80/100 · Bom trabalho é reconhecido: 29% avaliam bem
+Estruturação de PDIs
+Necessidade 74/100 · Sei o que desenvolver para crescer: 34% avaliam bem
+Avaliação de Desempenho
+Necessidade 72/100 · Desempenho avaliado com critérios: 28% avaliam bem
+Indicação preliminar: confirme nas entrevistas. Ver todos os módulos →
+TIPO DE CULTURA · OCAI
+Tipo de cultura: como é hoje e como as pessoas querem que seja
+
+Hoje predomina Hierarquia (regras, processos, estabilidade). As pessoas querem mais Clã (pessoas, confiança, equipe).
+Cada pessoa distribuiu 100 pontos entre os 4 tipos. Os números são médias.
+
+Clã
+Colaborar · pessoas, confiança, equipe
+Hoje
+23
+Desejado
+35
+↑ +12 pts · querem mais
+Adhocracia
+Criar · inovação, iniciativa, risco
+Hoje
+12
+Desejado
+25
+↑ +13 pts · querem mais
+Mercado
+Competir · metas, resultados, concorrência
+Hoje
+28
+Desejado
+22
+↓ −6 pts · pouca mudança
+Hierarquia
+dominante hoje
+Controlar · regras, processos, estabilidade
+Hoje
+37
+Desejado
+19
+↓ −19 pts · querem menos
+Perfil da cultura
+Hoje × Desejado
+Liderança × Equipe (hoje)
+Hoje
+Desejado
+10
+20
+30
+40
+Clã
+colaborar
+Adhocracia
+criar
+Mercado
+competir
+Hierarquia
+controlar
+flexibilidade
+estabilidade e controle
+foco interno
+foco externo
+Quanto mais longe do centro, mais forte o tipo de cultura.
+Mudança desejada em cada aspecto
+Desejado menos hoje, em pontos. Azul: querem mais. Vermelho: querem menos.
+Aspecto	Clã	Adhocracia	Mercado	Hierarquia
+Características dominantes	+12	+13	−6	−19
+Liderança da organização	+9	+14	−3	−19
+Gestão das pessoas	+13	+14	−7	−21
+O que mantém a empresa unida	+12	+12	−7	−16
+Ênfase estratégica	+14	+14	−8	−20
+Critérios de sucesso	+12	+12	−7	−16
+Ver dados em tabela
+VALORES E PRÁTICAS · IBACO REDUZIDO
+Valores e práticas no dia a dia
+
+Mais forte: Integração externa (4,0 de 5). Mais fraco: Recompensa e treinamento (2,2).
+Escala de 1 (não se aplica) a 5 (aplica-se totalmente). A linha tracejada marca o meio (3).
+
+1
+2
+3
+4
+5
+VALORES
+Profissionalismo cooperativo
+3,9
+Saudável
+Profissionalismo competitivo e individualista
+nota alta é ruim (mais competição)
+3,4
+50% percebem competição
+Satisfação e bem-estar
+2,5
+Crítico
+PRÁTICAS
+Integração externa
+4,0
+Saudável
+Recompensa e treinamento
+2,2
+Crítico
+Relacionamento interpessoal
+3,5
+Saudável
+Ver os 30 itens (do pior para o melhor)
+CLIMA
+Rotina de trabalho: o que as pessoas confirmam
+
+8 de 12 frases estão críticas (menos de 50% concordam). Pior resultado: critérios de promoção claros (26%).
+Abaixo de cada frase, o módulo do catálogo que trata o tema.
+
+Crítico: menos de 50% concordam
+Atenção: 50% a 69%
+Saudável: 70% ou mais
+Simples
+Detalhado
+0%
+25%
+50%
+75%
+100%
+← crítico
+saudável →
+Critérios de promoção claros
+→ Plano de Cargos e Salários
+26%
+Crítico
+Desempenho avaliado com critérios
+→ Avaliação de Desempenho
+28%
+Crítico
+Bom trabalho é reconhecido
+→ Programa de Reconhecimento
+29%
+Crítico
+Boa integração ao entrar
+→ Onboarding e Jornada do Membro
+29%
+Crítico
+Feedback mensal
+→ Estruturação de Feedbacks
+32%
+Crítico
+Sei o que desenvolver para crescer
+→ Estruturação de PDIs
+34%
+Crítico
+Decisões chegam pelos canais oficiais
+→ Plano de Comunicação Interna
+39%
+Crítico
+Líderes vivem os valores
+→ Capacitação de Lideranças
+42%
+Crítico
+Remuneração justa
+→ Plano de Cargos e Salários
+50%
+Atenção
+Autonomia no trabalho
+→ Capacitação de Lideranças
+50%
+Atenção
+Pretendo continuar no próximo ano
+→ Entrevista de Desligamento
+50%
+Atenção
+Sem sobrecarga frequente
+→ Sem módulo (bem-estar)
+53%
+Atenção
+% que concordam, por área
+Frase	Geral
+n=38	Administrativo
+n=8	Atendimento
+n=9	Comercial
+n=9	Operações
+n=12
+Critérios de promoção claros	26%	13%	22%	33%	33%
+Desempenho avaliado com critérios	28%	13%	44%	43%	13%
+Bom trabalho é reconhecido	29%	38%	22%	33%	25%
+Boa integração ao entrar	29%	38%	22%	33%	25%
+Feedback mensal	32%	38%	33%	33%	25%
+Sei o que desenvolver para crescer	34%	50%	44%	22%	25%
+Decisões chegam pelos canais oficiais	39%	38%	44%	22%	50%
+Líderes vivem os valores	42%	75%	44%	22%	33%
+Remuneração justa	50%	50%	57%	44%	50%
+Autonomia no trabalho	50%	50%	78%	22%	50%
+Pretendo continuar no próximo ano	50%	50%	44%	44%	58%
+Sem sobrecarga frequente	53%	50%	67%	67%	33%
+Vermelho: menos de 50% concordam. Azul: mais de 50%. Áreas com menos de 5 respostas não aparecem.
+Ver dados em tabela
+PERCEPÇÕES EM CONFLITO
+Liderança × Equipe: onde as visões mais diferem
+
+Para cada tema, quantas pessoas da liderança e da equipe avaliam bem. Quando a liderança avalia muito melhor que a equipe, ela costuma não perceber um problema que a equipe vive.
+
+A maior diferença está em Feedback mensal: 71% da liderança avalia bem, contra 23% da equipe.
+
+Feedback mensal
+49 pontos de diferença
+Liderança
+71%
+Equipe
+23%
+Pretendo continuar no próximo ano
+44 pontos de diferença
+Liderança
+86%
+Equipe
+42%
+Satisfação e bem-estar
+40 pontos de diferença
+Liderança
+49%
+Equipe
+8%
+Critérios de promoção claros
+38 pontos de diferença
+Liderança
+57%
+Equipe
+19%
+Líderes vivem os valores
+36 pontos de diferença
+Liderança
+71%
+Equipe
+35%
+Recompensa e treinamento
+29 pontos de diferença
+Liderança
+34%
+Equipe
+5%
+% = parte do grupo que avalia bem (notas 4 ou 5). Mostra os 6 temas com maior diferença entre liderança e equipe.
+ENGAJAMENTO
+Recomendariam a empresa? Pretendem ficar?
+Não recomendam (0–6)
+Neutros (7–8)
+Recomendam (9–10)
+0
+3
+6
+9
+12
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Nota de recomendação
+68 de 100
+Média das notas de 0 a 10, vezes 10 · 21% dariam 9 ou 10 · 53% dariam 6 ou menos · n=38
+Pretendem continuar no próximo ano
+50%
+47% não pretendem · módulo ligado: Entrevista de Desligamento
+
+Nota de recomendação da liderança: 80 · da equipe: 65. A liderança está bem mais engajada que a equipe.
+
+POR ONDE COMEÇAR
+Módulos prioritários
+
+Prioridade 1: Programa de Reconhecimento. Depois: Estruturação de PDIs e Avaliação de Desempenho.
+Indicação preliminar: confirme nas entrevistas e na planilha de matriz.
+
+1ª PRIORIDADE
+Programa de Reconhecimento
+80 /100 de necessidade
+Evidências:
+Bom trabalho é reconhecido: 29% avaliam bem
+Recompensa e treinamento: 11% avaliam bem
+2ª PRIORIDADE
+Estruturação de PDIs
+74 /100 de necessidade
+Evidências:
+Sei o que desenvolver para crescer: 34% avaliam bem
+Recompensa e treinamento: 11% avaliam bem
+3ª PRIORIDADE
+Avaliação de Desempenho
+72 /100 de necessidade
+Evidências:
+Desempenho avaliado com critérios: 28% avaliam bem
+Critérios de promoção claros: 26% avaliam bem
+4
+Onboarding e Jornada do Membro
+necessidade 71/100
+Boa integração ao entrar · 29%
+5
+Estruturação de Feedbacks
+necessidade 70/100
+Feedback mensal · 32%
+Desempenho avaliado com critérios · 28%
+6
+Calendário Institucional
+necessidade 63/100
+Relacionamento interpessoal · 48%
+Satisfação e bem-estar · 16%
+7
+Plano de Cargos e Salários
+necessidade 62/100
+Critérios de promoção claros · 26%
+Remuneração justa · 50%
+Necessidade (0 a 100) = % médio de quem não avalia bem os indicadores ligados ao módulo. 100 = ninguém avalia bem; 0 = todos avaliam bem. Módulos sem indicador direto recebem 75% da nota. Antes da proposta, cruze com as entrevistas, a estratégia do cliente e a viabilidade (planilha de matriz).
+VOZES
+O que as pessoas escreveram
+
+Temas encontrados por palavras-chave nas respostas abertas. A classificação é automática: leia as falas antes de concluir.
+
+O que mudariam
+12 respostas
+Carreira e remuneração
+2
+Liderança e autonomia
+2
+Integração e treinamento
+2
+Processos e carga
+2
+Feedback
+1
+Reconhecimento
+1
+O que não deveria se perder
+7 respostas
+Cliente e qualidade
+3
+Relacionamento
+2
+Processos e carga
+1
+O que mudariam 12
+“Que os líderes tivessem mais tempo para a equipe.”
+Liderança e autonomia
+“Ter critérios claros para aumento de salário.”
+Carreira e remuneração
+“Uma integração melhor dos novos. Eu aprendi tudo sozinho.”
+Integração e treinamento
+“Mais espaço para dar ideias e testar coisas novas.”
+Inovação
+“Ter conversas de feedback de verdade, não só quando dá problema.”
+Feedback
+“Menos burocracia nos processos internos.”
+Processos e carga
+“Reconhecer quem se esforça, não só quem aparece mais.”
+Reconhecimento
+“Deixar claro o que preciso fazer para ser promovido.”
+Carreira e remuneração
+“Que as decisões fossem comunicadas para todo mundo ao mesmo tempo.”
+Comunicação
+“Menos aprovação para tudo. A gente perde dias esperando o ok do gestor.”
+Liderança e autonomia
+“Distribuir melhor a carga de trabalho entre as áreas.”
+Processos e carga
+“Mais treinamento para quem está entrando.”
+Integração e treinamento
+O que deveria ser preservado 7
+“O ambiente entre colegas, a gente se apoia muito.”
+Relacionamento
+“O cuidado com o cliente.”
+Cliente e qualidade
+“A organização dos processos, tudo tem um jeito certo de fazer.”
+Processos e carga
+“As pessoas são comprometidas e dedicadas.”
+“O clima entre os colegas é muito bom, um ajuda o outro.”
+Relacionamento
+“A preocupação com a qualidade do atendimento ao cliente.”
+Cliente e qualidade
+“A empresa é séria e cumpre o que promete aos clientes.”
+Cliente e qualidade
+Outros comentários 3
+“Gosto daqui, mas não vejo como crescer.”
+Carreira e remuneração
+“Às vezes parece que só a diretoria sabe para onde a empresa está indo.”
+Comunicação
+Liderança e autonomia
+“Fiquei sabendo de mudanças importantes por colegas, não pelo meu líder.”
+Comunicação
+Liderança e autonomia
+Relacionamento
+QUALIDADE DOS DADOS E MÉTODO
+Como os números foram calculados
+Linhas na planilha	40
+Excluídas por não consentirem	2
+Respostas válidas	38
+Liderança · Equipe	7 · 31
+Aspectos do OCAI reescalados (soma ≠ 100)	3
+Colunas reconhecidas	IBACO 30/30 · OCAI 48/48 · Clima 12/12
+
+OCAI. Cada pessoa distribui 100 pontos entre quatro descrições, em seis aspectos, para "hoje" e "deveria ser" (aqui chamado de "desejado"). Respostas que não somam 100 são ajustadas proporcionalmente. A nota de cada tipo é a média dos seis aspectos. A = Clã, B = Adhocracia, C = Mercado, D = Hierarquia (Cameron & Quinn). Diferenças de 10 pontos ou mais indicam mudança relevante.
+
+IBACO reduzido. 30 itens em 6 fatores (Ferreira & Assmar, 2008), escala de 1 a 5. Nota do fator = média dos 5 itens; % favorável = respostas 4 ou 5. Em "Profissionalismo competitivo e individualista", nota alta é ruim: indica mais competição interna.
+
+Clima. 12 frases da Produtiva, de 1 a 5. % favorável = 4 ou 5. "Não sei avaliar" fica fora da conta. Cada frase aponta para um módulo do catálogo.
+
+Nota de recomendação. Média das notas da pergunta "de 0 a 10, o quanto você recomendaria a empresa", multiplicada por 10. Vai de 0 a 100.
+
+Anonimato. Grupos com menos de 5 respostas não aparecem, nem nos gráficos nem nas falas abertas.
+
+Régua de status (convenção da Produtiva, ajustável). Concordância: 70% ou mais = saudável; 50–69% = atenção; abaixo de 50% = crítico. IBACO: 3,5 ou mais = saudável; 3–3,4 = atenção; abaixo de 3 = crítico. Nota de recomendação: 80 ou mais = saudável; 65–79 = atenção; abaixo de 65 = crítico. Mudança de cultura desejada: abaixo de 10 pts = pequena; 10–19 = moderada; 20 ou mais = grande. Esse último mede o tamanho da mudança, não se ela é boa ou ruim.
+
+Limites. O questionário mostra percepções, não causas. Confirme os achados nas entrevistas e grupos focais antes de recomendar algo ao cliente.
+
+Produtiva Júnior · A mudança que o seu negócio precisa, está aqui!
+Gerado pelo dashboard de Diagnóstico de Cultura da Produtiva Júnior. Os dados ficam só neste navegador: nada é enviado para servidores.

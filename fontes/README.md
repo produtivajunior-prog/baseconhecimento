@@ -10,6 +10,7 @@ fontes/
   drive/<id>.txt       texto bruto de um arquivo do Google Drive, com cabeçalho
   hangar/<slug>.md     texto colado à mão de uma página do Hangar Academy (Google Sites)
   ciep/<slug>.md       documento do CIEP que reformula um escopo, guardado como veio (o hash vai em fontes[])
+  ciep/<slug>.txt      texto de um material do CIEP que não está no Drive (ex.: o dashboard de Diagnóstico de Cultura)
 ```
 
 ## 1. Extrair do Drive
@@ -80,6 +81,17 @@ As colunas listadas (hoje `etapas` e `entregaveis`) deixam de ser comparadas com
 contra o documento: cada item precisa aparecer nele, igual ou pelo trecho original guardado em `ciep`, e a frente
 de cada etapa (`Upsell: <nome> (<duração>)`) precisa ter o nome no documento. As demais colunas continuam
 conferidas contra o PPGP. O `verify` confere o hash do documento em `fontes[]`.
+
+Os materiais que o CIEP desenvolveu para esse escopo viraram fichas da Biblioteca (2026-11-30). Formulários e
+planilha seguem o padrão de `drive/<id>.txt` (formulário publicado: o id é o do link `forms/d/e/<id>`; nas fichas,
+`fontes[].tipo` = `drive-form`), e o dashboard, que é um site, fica em `ciep/dashboard-diagnostico-de-cultura.txt`
+(tipo `site`), extraído no modo Demonstração, com dados fictícios:
+
+| Ficha | Material | Fonte |
+|---|---|---|
+| Diagnóstico de Cultura (formulário + dashboard) | Formulário de Cultura e Dashboard (MVP) | `drive/1FAIpQLSef07…txt`, `ciep/dashboard-diagnostico-de-cultura.txt` |
+| Plano de Cargos e Salários (planilha) | [CIEP] Modelo de Planilha de Cargos e Salários | `drive/1KHILz4RAXRwjz3cKaaAalVLghPLNJZTOhnfZFcNyzTc.txt` |
+| Pesquisa Demissional | Pesquisa Demissional - Empresa XXX | `drive/1FAIpQLSeB52…txt` |
 
 Em *Cultura Organizacional* o Diagnóstico Organizacional é o projeto principal, e cada upsell é uma frente das
 etapas. O documento traz duas versões do Plano de Cargos e Salários: vale a detalhada, com 9 etapas.
