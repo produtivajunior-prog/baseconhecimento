@@ -781,5 +781,3641 @@
         }
       ]
     }
+  },
+  {
+    "id": "oficina-estrategia",
+    "titulo": "Oficina de Escopos: Estratégia",
+    "subtitulo": "Como transformar a análise de concorrentes e clientes em ajustes de escopo com impacto que o cliente vê: o que comparar, como filtrar as propostas e como registrar a ficha de mercado.",
+    "publico": "Gerentes de projetos e quem estuda para o PSGP",
+    "duracao": "cerca de 30 min",
+    "escopoId": "pesquisa-de-mercado",
+    "grupo": "Oficina de Escopos",
+    "responsavel": {
+      "nome": "Thiago Melo",
+      "email": "thiagomelo@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "fontes": [
+      {
+        "nome": "Oficina de Escopos: Estratégia (resumo e transcrição da gravação, nov/2026)",
+        "url": ""
+      }
+    ],
+    "modulos": [
+      {
+        "id": "analise-de-concorrentes-e-clientes",
+        "titulo": "Análise de concorrentes e clientes",
+        "resumo": "O que comparar nos concorrentes e no público para que a análise de mercado mude o escopo, e não vire uma pilha de dados.",
+        "minutos": 7,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "Por que esta oficina existe",
+            "texto": "Muita análise de mercado termina em dados em cima de dados: tabelas de concorrentes e números do setor que não mudam nada no projeto. A proposta da oficina é o caminho contrário: usar os dados de mercado para deixar o escopo mais específico e com um impacto que o cliente consegue enxergar.\n\nA base da comparação é sempre a mesma: preço, oferta, atendimento e perfil do público, do cliente e dos concorrentes."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "O que observar em cada concorrente",
+            "colunas": [
+              "O que observar",
+              "Pergunta que responde"
+            ],
+            "linhas": [
+              [
+                "Preço",
+                "Quanto ele cobra pelo produto ou serviço equivalente?"
+              ],
+              [
+                "Condição de pagamento",
+                "Parcela? Em quantas vezes e com que condição?"
+              ],
+              [
+                "Promoções",
+                "Que promoções oferece e quando?"
+              ],
+              [
+                "Argumento de venda",
+                "Como apresenta o produto para convencer o cliente?"
+              ],
+              [
+                "Contorno de objeções",
+                "O que responde quando o cliente hesita ou reclama do preço?"
+              ],
+              [
+                "Diferencial",
+                "O que ele diz que só ele tem?"
+              ],
+              [
+                "Prazo do processo",
+                "Quanto tempo leva do primeiro contato (muitas vezes pelo WhatsApp) até a resposta e até a entrega?"
+              ],
+              [
+                "Segmento e público",
+                "Quem ele atende? É o mesmo público do seu cliente?"
+              ]
+            ],
+            "nota": "Num estudo de concorrentes o segmento costuma ser o mesmo; o que muda é como cada um vende e atende."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "O cliente oculto vai além do preço",
+            "itens": [
+              "Contate ou visite o concorrente como um cliente comum: anote preço, condições, argumentos e o tempo de cada etapa do atendimento.",
+              "Observe quem entra na loja: faixa de idade, estilo e gosto do público. Às vezes o concorrente atende outro perfil, e isso muda a comparação.",
+              "Registre o que viu como fato (o que foi dito, quanto tempo levou), não como impressão."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Exemplo: a clínica em que o paciente não faz o exame",
+            "texto": "Pergunta do cliente: por que poucos pacientes da consulta fazem o exame no próprio local? Muitas clínicas vivem isso: a consulta é feita num lugar e o exame em outro. Para responder, compare o preço dos exames com o mercado (o mesmo exame pode custar R$ 150 num lugar e R$ 70 em outro) e meça o processo: quanto tempo o paciente espera para marcar e para ser atendido. Esperar é comum em clínica; por isso, uma clínica em que não se espera vira motivo de indicação."
+          }
+        ],
+        "ferramentas": [
+          "matriz-de-concorrentes",
+          "cliente-oculto",
+          "pesquisa-de-mercado",
+          "buyer-persona"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual destes itens NÃO está entre os pontos a observar na análise de concorrentes ensinada na oficina?",
+            "opcoes": [
+              "Condição de parcelamento e promoções",
+              "Como o concorrente contorna objeções",
+              "Número de funcionários do concorrente",
+              "Tempo do primeiro contato até a entrega"
+            ],
+            "correta": 2,
+            "explicacao": "A comparação olha preço, parcelamento, promoções, argumento de venda, contorno de objeções, diferencial, prazo do processo e público. O número de funcionários não está na lista."
+          },
+          {
+            "pergunta": "Uma clínica percebe que poucos pacientes da consulta fazem o exame no próprio local. O que investigar primeiro, pela lógica da oficina?",
+            "opcoes": [
+              "A decoração da recepção",
+              "O preço dos exames em relação ao mercado e o tempo de espera para marcar e ser atendido",
+              "Apenas a satisfação geral com a consulta",
+              "O número de seguidores da clínica nas redes sociais"
+            ],
+            "correta": 1,
+            "explicacao": "A oficina responde a essa pergunta com dois dados: preço do exame comparado ao dos concorrentes e tempo de espera do paciente, que é um dado de processo."
+          },
+          {
+            "pergunta": "O que o cliente oculto acrescenta à análise, além de preço e atendimento?",
+            "opcoes": [
+              "Os custos internos do concorrente",
+              "O faturamento mensal do concorrente",
+              "A margem de cada produto do concorrente",
+              "O perfil do público que entra no concorrente, para checar se é o mesmo do cliente"
+            ],
+            "correta": 3,
+            "explicacao": "Na visita dá para ver quem entra na loja (idade, estilo), o que mostra se o concorrente disputa o mesmo público. Custos, faturamento e margem do concorrente não aparecem numa visita."
+          }
+        ]
+      },
+      {
+        "id": "do-dado-ao-ajuste-no-escopo",
+        "titulo": "Do dado ao ajuste no escopo",
+        "resumo": "Como transformar o que a análise mostrou numa frase ou num número, e como isso muda cada escopo.",
+        "minutos": 7,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "Uma frase, um número, um resultado",
+            "texto": "Depois da análise, resuma o achado numa frase ou num indicador e mostre o que ele mudaria para o cliente: que resultado traria. Uma forma simples de abrir a conversa é comparar: no mercado o número é este; vamos ver o seu para entender o que o mercado faz diferente, caso você esteja abaixo.\n\nSem esse passo, a análise fica no relatório e o projeto segue igual."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "O dado de mercado em cada escopo",
+            "colunas": [
+              "Escopo",
+              "Como os dados ajustam a entrega"
+            ],
+            "linhas": [
+              [
+                "Controle e gerenciamento financeiro",
+                "Mostrar o custo por linha e por produto, e não só o total da empresa."
+              ],
+              [
+                "Custeio e precificação",
+                "Rever os preços com base nos custos e na concorrência. O escopo já prevê análise de mercado: se o seu projeto não tiver, cobre a inclusão com o gerente."
+              ],
+              [
+                "Estruturação comercial",
+                "Fazer o processo comercial girar em torno do produto de maior margem, por exemplo com uma matriz de objeção só para ele. O processo continua atendendo todos os produtos, mas prioriza o principal."
+              ]
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Exemplo: a loja de móveis",
+            "texto": "Na análise de uma loja de móveis, as cozinhas eram 65% das vendas. É o produto em que uma revisão de preço mais mexe no resultado; por isso foi nele que a oficina apontou a principal oportunidade de reprecificação e de estratégia de venda. A conclusão parece óbvia depois de olhar o número, e é esse o ponto: o dado diz onde concentrar o escopo."
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Seja estratégico, não genérico",
+            "texto": "Entregar o mesmo pacote para qualquer cliente (o CRM padrão, o plano padrão) é o oposto do que a oficina propõe. O escopo continua cobrindo o básico, mas é direcionado para o que mais pesa no resultado daquele cliente."
+          }
+        ],
+        "ferramentas": [
+          "metodos-de-custeio",
+          "markup",
+          "matriz-de-objecao",
+          "processo-comercial-outbound",
+          "matriz-de-concorrentes"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual é o risco de uma análise de mercado que não termina num ajuste do escopo?",
+            "opcoes": [
+              "Virar dados em cima de dados, sem resultado para o cliente",
+              "Deixar o projeto mais curto",
+              "Reduzir o custo do projeto",
+              "Melhorar sozinha a precificação"
+            ],
+            "correta": 0,
+            "explicacao": "A oficina parte desse problema: sem transformar o achado numa frase ou num número com impacto, a análise não muda nada no projeto."
+          },
+          {
+            "pergunta": "Num projeto de custeio e precificação sem análise de mercado, o que a oficina orienta?",
+            "opcoes": [
+              "Seguir só com o markup sobre o custo",
+              "Esperar o fim do projeto para sugerir",
+              "Cobrar do gerente a inclusão da análise de mercado",
+              "Pedir que o cliente faça a análise sozinho"
+            ],
+            "correta": 2,
+            "explicacao": "O escopo de custeio e precificação prevê a análise de mercado para rever preços com base nos custos e na concorrência. Se o projeto não tiver, cobra-se a inclusão com o gerente."
+          },
+          {
+            "pergunta": "Na estruturação comercial orientada pelos dados, como tratar o produto de maior margem?",
+            "opcoes": [
+              "Tirá-lo do catálogo para simplificar a venda",
+              "Fazer o processo comercial girar em torno dele, com uma matriz de objeção própria, sem deixar de atender os demais",
+              "Tratar todos os produtos exatamente da mesma forma",
+              "Vender só esse produto"
+            ],
+            "correta": 1,
+            "explicacao": "O processo comercial atende todos os produtos, mas é desenhado para que o produto principal, o de maior margem, seja o mais bem atendido."
+          }
+        ]
+      },
+      {
+        "id": "quatro-perguntas-antes-do-ajuste",
+        "titulo": "Quatro perguntas antes de propor um ajuste",
+        "resumo": "Nem todo achado vira projeto: o filtro de impacto, viabilidade, evidência e medição.",
+        "minutos": 9,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Nem toda informação que você encontra precisa virar uma ação ou uma ideia de melhoria. Antes de colocar um ajuste no escopo, passe por quatro perguntas. Se alguma resposta for não, reveja a proposta."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "O filtro",
+            "colunas": [
+              "Pergunta",
+              "O que checar"
+            ],
+            "linhas": [
+              [
+                "1. Tem impacto relevante?",
+                "O ajuste pesa no resultado: aumenta o lucro ou o faturamento, ou reduz custos?"
+              ],
+              [
+                "2. É viável para o cliente?",
+                "Ele consegue fazer sem esforço desproporcional? Um grande esforço para subir pouco a margem de um produto pode valer menos que um esforço menor em outro."
+              ],
+              [
+                "3. Tem evidência ou projeção?",
+                "Dá para provar com dados ou projetar o ganho, ou é só suposição?"
+              ],
+              [
+                "4. Dá para medir depois?",
+                "Existe um número que mostre, no futuro, se deu certo?"
+              ]
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Margem alta não basta",
+            "texto": "Num ajuste voltado a um produto específico, confirme duas coisas: o produto tem margem de verdade e o mercado ainda compra (ele vende em outros lugares?). Um item de moda passageira pode ter 200% de margem e, mesmo assim, investir nele é perder tempo, porque ninguém mais procura."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: filtre as propostas",
+            "enunciado": "Depois da análise de mercado de uma loja de móveis, a equipe chegou a três propostas de ajuste no escopo. Use as quatro perguntas para decidir o que entra no projeto.",
+            "tabela": {
+              "colunas": [
+                "Proposta",
+                "O que a equipe levantou"
+              ],
+              "linhas": [
+                [
+                  "Revisar o preço das cozinhas",
+                  "As cozinhas são 65% das vendas. Os preços dos concorrentes foram levantados no cliente oculto."
+                ],
+                [
+                  "Relançar uma linha antiga de alta margem",
+                  "A margem é alta, mas a linha quase não vende mais, nem na loja nem nos concorrentes."
+                ],
+                [
+                  "Mapear todos os processos de RH para automatizar",
+                  "O RH da loja só contrata, desliga e marca exames de rotina."
+                ]
+              ]
+            },
+            "tarefas": [
+              "Responda às quatro perguntas para cada proposta.",
+              "Diga qual entra no projeto e o que fazer com as outras."
+            ],
+            "gabarito": "Entra a revisão do preço das cozinhas: mexe no produto que é 65% das vendas, é viável, tem evidência (custos e preços do mercado) e dá para medir depois (margem e vendas das cozinhas).\n\nO relançamento da linha antiga sai: margem alta não compensa um produto que o mercado não compra mais.\n\nO mapeamento de todo o RH não entra como está: antes de mapear para automatizar, escolha o processo mais importante. Um processo simples como esse tem pouca oportunidade de melhoria, e mapeá-lo inteiro gastaria uma reunião sem ganho.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Proposta",
+                "Impacto",
+                "Viável",
+                "Evidência",
+                "Mensurável",
+                "Decisão"
+              ],
+              "linhas": [
+                [
+                  "Preço das cozinhas",
+                  "Alto (65% das vendas)",
+                  "Sim",
+                  "Sim",
+                  "Sim",
+                  "Entra"
+                ],
+                [
+                  "Linha antiga",
+                  "Baixo (sem demanda)",
+                  "—",
+                  "Só a margem",
+                  "—",
+                  "Sai"
+                ],
+                [
+                  "Todo o RH",
+                  "Baixo (pouca oportunidade)",
+                  "Sim",
+                  "Não",
+                  "—",
+                  "Escolher antes o processo mais importante"
+                ]
+              ]
+            }
+          }
+        ],
+        "ferramentas": [
+          "pesquisa-de-mercado",
+          "banco-de-indicadores",
+          "plano-de-acao-5w2h"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual destas NÃO é uma das quatro perguntas antes de propor um ajuste no escopo?",
+            "opcoes": [
+              "O ajuste pesa no lucro, no faturamento ou nos custos?",
+              "O cliente consegue fazer sem esforço desproporcional?",
+              "O ajuste usa a ferramenta mais moderna disponível?",
+              "Há evidência ou projeção, e não só suposição?"
+            ],
+            "correta": 2,
+            "explicacao": "As quatro perguntas são impacto, viabilidade, evidência ou projeção e medição posterior. A ferramenta usada não é critério."
+          },
+          {
+            "pergunta": "Um produto tem 200% de margem, mas saiu de moda e quase não vende em lugar nenhum. O que fazer, segundo a oficina?",
+            "opcoes": [
+              "Priorizá-lo, porque a margem é a maior",
+              "Aumentar o preço para compensar",
+              "Criar uma campanha só para ele",
+              "Não investir nele: margem alta sem mercado é perda de tempo"
+            ],
+            "correta": 3,
+            "explicacao": "Num ajuste para um produto específico é preciso confirmar que ele tem margem e que o mercado ainda compra. Sem demanda, a margem não vira resultado."
+          },
+          {
+            "pergunta": "Por que a quarta pergunta (dá para medir depois?) importa?",
+            "opcoes": [
+              "Sem medir, não há como mostrar ao cliente se o ajuste deu certo",
+              "Porque medir dispensa a evidência inicial",
+              "Porque substitui a análise de concorrentes",
+              "Porque toda proposta precisa de um painel novo"
+            ],
+            "correta": 0,
+            "explicacao": "Medir depois fecha o ciclo: mostra ao cliente o resultado do ajuste e permite corrigir o rumo se não funcionou."
+          }
+        ]
+      },
+      {
+        "id": "ficha-de-analise-de-mercado",
+        "titulo": "Ficha de análise de mercado e o olhar do gerente",
+        "resumo": "Como resumir a análise de mercado de um cliente numa ficha curta, honesta e com números, e o que o gerente leva disso para o projeto.",
+        "minutos": 7,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "A ficha",
+            "texto": "A ficha de análise de mercado resume, em poucos tópicos curtos, o que se sabe do mercado do cliente. Funciona como um relatório de uma página e se parece com o começo de um plano de negócio."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "O que a ficha registra",
+            "itens": [
+              "Indicadores do mercado.",
+              "Indicadores do cliente, para comparar com o mercado.",
+              "O produto mais importante daquele mercado.",
+              "O segmento em uma frase, a partir das perguntas do segmento: quem compra, quanto paga, qual é o principal diferencial."
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Como saber se a ficha está boa",
+            "itens": [
+              "É específica: fala daquele cliente e daquele mercado, não de qualquer empresa.",
+              "É honesta: não afirma o que não foi comprovado e deixa claro o que não se sabe.",
+              "Muda o escopo: leva a uma entrega diferente do pacote padrão (o CRM padrão, o plano padrão).",
+              "Tem número: traz indicadores que permitem medir o projeto. Projetos de gestão tendem a ficar no discurso; o engenheiro traz o número."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Automação: escolha o processo antes de mapear",
+            "texto": "Num projeto de automação ou de processos, identifique primeiro qual processo é o mais importante, onde há oportunidade de melhoria. Começar mapeando tudo pode custar uma reunião inteira num fluxo sem nada a melhorar, como um processo de RH que só contrata, desliga e marca exames de rotina."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Para o gerente e para quem estuda para o PSGP",
+            "itens": [
+              "Ao montar um cronograma, inclua os elementos específicos do projeto que a análise de mercado revelou, em vez de um cronograma genérico.",
+              "Se um projeto de custeio e precificação não trouxer análise de mercado, garanta a inclusão.",
+              "Na avaliação de propostas, projetos virtuais ou com poucas viagens tendem a ser financeiramente mais interessantes do que projetos com muitos deslocamentos."
+            ]
+          }
+        ],
+        "ferramentas": [
+          "pesquisa-de-mercado",
+          "estudo-de-segmento",
+          "tam-sam-som",
+          "icp",
+          "bpmn",
+          "cronograma-de-projeto"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual destes NÃO é um critério de uma boa ficha de análise de mercado?",
+            "opcoes": [
+              "Ser específica para aquele cliente",
+              "Ser longa, com o máximo de páginas possível",
+              "Ser honesta sobre o que não se sabe",
+              "Mudar o escopo e trazer números"
+            ],
+            "correta": 1,
+            "explicacao": "A ficha boa é específica, honesta, muda o escopo e tem número. Ela é curta: resume a análise em poucos tópicos."
+          },
+          {
+            "pergunta": "Num projeto de automação, o que fazer antes de mapear os processos?",
+            "opcoes": [
+              "Mapear todos os processos com o mesmo nível de detalhe",
+              "Começar pelo processo mais simples",
+              "Identificar qual processo é o mais importante, onde há oportunidade de melhoria",
+              "Automatizar primeiro e mapear depois"
+            ],
+            "correta": 2,
+            "explicacao": "Escolher o processo mais importante evita gastar uma reunião inteira mapeando um fluxo sem nada a melhorar."
+          },
+          {
+            "pergunta": "Como a análise de mercado entra no cronograma de quem estuda para gerente?",
+            "opcoes": [
+              "Os elementos específicos do projeto levantados na análise entram no cronograma",
+              "O cronograma não deve mudar por causa da análise",
+              "A análise só entra depois da venda",
+              "Basta reaproveitar o cronograma de outro projeto"
+            ],
+            "correta": 0,
+            "explicacao": "A oficina orienta quem estuda para gerente a montar o cronograma com os elementos específicos do projeto, e não um cronograma genérico."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oficina-processos",
+    "titulo": "Oficina de Escopos: Processos",
+    "subtitulo": "Da visita ao número: coletar dados desde a imersão, enxergar desperdícios, construir o TO-BE e projetar o ganho que convence o gestor a implementar.",
+    "publico": "Gerentes de projetos e quem estuda para o PSGP",
+    "duracao": "cerca de 1h30",
+    "escopoId": "map-e-model",
+    "grupo": "Oficina de Escopos",
+    "responsavel": {
+      "nome": "Thiago Melo",
+      "email": "thiagomelo@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "fontes": [
+      {
+        "nome": "Oficina de Escopos: Processos (resumo e transcrição da gravação, nov/2026)",
+        "url": ""
+      }
+    ],
+    "modulos": [
+      {
+        "id": "dado-desde-a-imersao",
+        "titulo": "Consultor A × consultor B: o dado começa na imersão",
+        "resumo": "Por que a melhoria precisa de evidência coletada na visita e por que a linha de base se mede no começo do projeto, não no fim.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "O objetivo da oficina",
+            "texto": "Em muitos projetos de processos, a melhoria chega ao cliente como opinião: \"achamos que isso vai ajudar\". A oficina propõe outro caminho: observar o processo real, medir já nas primeiras visitas, construir o TO-BE com argumentos e projetar o ganho em número antes de implementar. É isso que faz o gestor enxergar a necessidade da mudança e assumir a implementação."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Dois consultores, a mesma reunião",
+            "colunas": [
+              "",
+              "Consultor A",
+              "Consultor B"
+            ],
+            "linhas": [
+              [
+                "Na visita",
+                "Percebe o problema e anota",
+                "Confirma se é problema: mede o deslocamento e pede ao operador para simular a busca com o item mais perto"
+              ],
+              [
+                "O que leva ao gestor",
+                "Uma suposição: \"acho que vai melhorar\"",
+                "Um número: o ciclo de abastecimento cai de 2 min 50 s para 45 s"
+              ],
+              [
+                "Efeito",
+                "Ideia fácil de adiar ou recusar",
+                "Diagnóstico fundamentado, com mais chance de ser implementado"
+              ]
+            ],
+            "nota": "Situação: a separação de pedidos é lenta porque os operadores andam até os itens de maior saída, guardados longe da expedição."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "O número do consultor B",
+            "formula": "170 s − 45 s = 125 s por ciclo (−73%)",
+            "legenda": [
+              "2 min 50 s = 170 s",
+              "Com 30 ciclos por turno: 30 × 125 s = 3.750 s, cerca de 62 min recuperados num turno de 8 h"
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Primeiro, confirme que é problema",
+            "texto": "Medir antes de propor evita esforço em melhoria pequena. Se o deslocamento leva 20 s, cair para 10 s é −50%, mas quase nenhum tempo no dia. Se leva 5 minutos por processo e a simulação mostra 1 minuto, o ganho é de cinco vezes e merece prioridade."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "A linha de base se coleta na imersão",
+            "itens": [
+              "Na primeira visita tudo parece normal; ao voltar, o que se repete (a mesma falha, a mesma espera) vira sinal de oportunidade.",
+              "Registre o número inicial assim que perceber o problema. Muitos projetos só medem no fim e perdem o \"antes\": sem ele, o resultado final perde valor.",
+              "Não é preciso um estudo de capacidade completo: observar o processo algumas vezes (três, por exemplo) já dá uma estimativa útil.",
+              "Use o dado para defender a própria imersão: um relatório com números mostra ao gestor ansioso por resultado por que as primeiras semanas de entendimento eram necessárias."
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Nem tudo precisa de cronômetro",
+            "itens": [
+              "Pergunte a quem executa: \"quanto tempo você leva para fechar o mês?\". A resposta já é a linha de base.",
+              "Se o processo é difícil de cronometrar, peça o número a quem já o acompanha.",
+              "Depois da melhoria, faça a mesma pergunta e compare.",
+              "Aproveite registros que já existem, como os horários de início e fim de atendimento no sistema."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Para o gerente",
+            "texto": "Estimule a equipe a pensar assim desde a primeira reunião. O melhor consultor é o que traz a análise pronta: o gerente valida e sugere ajustes, sem precisar mandar fazer."
+          }
+        ],
+        "ferramentas": [
+          "mapa-de-contexto",
+          "bpmn",
+          "cronoanalise-tempo-padrao"
+        ],
+        "quiz": [
+          {
+            "pergunta": "O que diferencia o consultor B do consultor A na oficina?",
+            "opcoes": [
+              "Ele leva ao gestor evidência numérica coletada na visita",
+              "Ele propõe mais melhorias por reunião",
+              "Ele espera o fim do projeto para medir o resultado",
+              "Ele evita conversar com quem executa o processo"
+            ],
+            "correta": 0,
+            "explicacao": "O consultor B confirma o problema com dados (mede e pede uma simulação) e chega com um número, como o ciclo de 2 min 50 s para 45 s. O consultor A leva só uma suposição."
+          },
+          {
+            "pergunta": "Quando a linha de base do indicador deve ser coletada?",
+            "opcoes": [
+              "Só no fim do projeto, para medir o resultado",
+              "Depois da implementação, junto com o cliente",
+              "Na imersão, assim que o problema é percebido",
+              "Apenas se o cliente pedir"
+            ],
+            "correta": 2,
+            "explicacao": "Sem o número inicial não há comparação. Muitos projetos só medem no fim e perdem o \"antes\"; por isso a linha de base se registra já nas primeiras visitas."
+          },
+          {
+            "pergunta": "Um deslocamento que leva 20 s pode cair para 10 s com uma mudança. O que a oficina recomenda concluir?",
+            "opcoes": [
+              "É uma redução de 50%, então deve ser a prioridade do projeto",
+              "Não vale a pena medir deslocamentos",
+              "É preciso um estudo de capacidade completo antes de qualquer conclusão",
+              "O percentual é alto, mas o ganho absoluto é pequeno: compare com outras oportunidades antes de priorizar"
+            ],
+            "correta": 3,
+            "explicacao": "Medir serve para confirmar a relevância: 10 segundos a menos quase não mudam o dia. Um ganho de 5 minutos para 1 minuto por processo é outra conversa."
+          }
+        ]
+      },
+      {
+        "id": "lean-e-desperdicios",
+        "titulo": "Lean e os desperdícios nos clientes da Produtiva",
+        "resumo": "O Lean como forma de pensar, os 8 desperdícios e como eles aparecem em clínicas, distribuidoras, comércios e farmácias.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "Lean é filosofia, não receita",
+            "texto": "O Lean não é uma metodologia com passo a passo: é uma forma de enxergar a operação a partir do valor para o cliente. Tudo o que consome tempo, dinheiro ou pessoas sem criar valor é desperdício, e desperdício é custo. Um teste prático: o cliente pagaria por essa atividade se soubesse que ela existe? A primeira regra é ir ao local onde o trabalho acontece e observar o processo real. Evidência da visita vem antes de qualquer proposta."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Os 8 desperdícios",
+            "itens": [
+              "Produção excessiva: produzir mais, ou antes, do que a demanda pede.",
+              "Espera: pessoas, pedidos ou documentos parados aguardando a próxima etapa, como um pedido à espera de aprovação.",
+              "Transporte: mover materiais, documentos ou informações sem necessidade.",
+              "Processamento impróprio: fazer mais do que o cliente precisa, como um relatório de 20 páginas quando 5 bastariam.",
+              "Estoque: material ou trabalho acumulado além do necessário.",
+              "Movimentação desnecessária: deslocamentos e gestos de quem executa que não agregam.",
+              "Defeito e retrabalho: erro que obriga a refazer, como um formulário preenchido errado.",
+              "Conhecimento mal aproveitado: ideias e competências da equipe que não são usadas."
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Como aparecem nos projetos da Produtiva",
+            "colunas": [
+              "Onde",
+              "Desperdício",
+              "O que acontece",
+              "Caminho de melhoria"
+            ],
+            "linhas": [
+              [
+                "Clínica",
+                "Espera",
+                "O laudo fica 2 dias na fila de revisão; o médico está disponível, mas não vê a fila",
+                "Fila visível dos laudos pendentes, por data de envio"
+              ],
+              [
+                "Distribuidora",
+                "Retrabalho",
+                "O pedido chega incompleto ao estoque, volta, refaz documentos e repete o ciclo",
+                "Padrão e conferência do pedido na origem"
+              ],
+              [
+                "Comércio",
+                "Processamento impróprio",
+                "A mesma venda é registrada no WhatsApp, na planilha e no sistema",
+                "Registro único, integrado ou automatizado"
+              ],
+              [
+                "Farmácia",
+                "Defeito",
+                "O medicamento vai para o endereço errado por erro de digitação",
+                "Cadastro do cliente e confirmação do endereço antes do envio"
+              ]
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Quanto vale acabar com o registro triplo",
+            "formula": "(120 s − 20 s) ÷ 120 s ≈ 83% menos tempo por venda",
+            "legenda": [
+              "120 s: registrar a mesma venda em três lugares",
+              "20 s: registro único num sistema (estimativa)"
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Relatório também pode ser desperdício",
+            "texto": "Um relatório de entrega longo, só de texto, que o gestor não lê, é processamento impróprio. Prefira uma apresentação curta, com o número em destaque, imagens e frases objetivas."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Postura na visita",
+            "itens": [
+              "Observe procurando o que está errado, não esperando que esteja tudo bem.",
+              "Compare o que se repete entre uma visita e outra.",
+              "Se o problema é simples e se resolve em uma ou duas sprints, resolva logo: é ganho rápido para o cliente."
+            ]
+          }
+        ],
+        "ferramentas": [
+          "analise-de-agregacao-de-valor",
+          "diagrama-de-espaguete",
+          "automacao-apps-script"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Segundo a oficina, o que é o Lean?",
+            "opcoes": [
+              "Uma metodologia com etapas fixas de implantação",
+              "Uma forma de pensar focada no valor para o cliente e na eliminação de desperdícios",
+              "Um software de gestão de processos",
+              "Uma técnica de cronometragem"
+            ],
+            "correta": 1,
+            "explicacao": "O Lean é uma filosofia, não um passo a passo: tudo que não cria valor para o cliente é desperdício e deve ser eliminado ou reduzido."
+          },
+          {
+            "pergunta": "Uma venda é registrada no WhatsApp, depois numa planilha e depois no sistema. Que desperdício é esse?",
+            "opcoes": [
+              "Espera",
+              "Estoque",
+              "Transporte",
+              "Processamento impróprio"
+            ],
+            "correta": 3,
+            "explicacao": "É a mesma informação processada três vezes, mais do que o necessário. O caminho é um registro único, integrado ou automatizado."
+          },
+          {
+            "pergunta": "Qual teste prático ajuda a identificar um desperdício?",
+            "opcoes": [
+              "Perguntar se o cliente pagaria por essa atividade se soubesse que ela existe",
+              "Perguntar se a atividade é feita há muito tempo",
+              "Verificar se a atividade aparece no organograma",
+              "Contar quantas pessoas participam da atividade"
+            ],
+            "correta": 0,
+            "explicacao": "Desperdício é o que não cria valor para o cliente, ou seja, aquilo pelo qual ele não pagaria se soubesse que existe."
+          }
+        ]
+      },
+      {
+        "id": "o-que-medir-na-visita",
+        "titulo": "O que medir em cada visita",
+        "resumo": "Os cinco dados que dá para coletar em qualquer processo e como um único indicador vira vários.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Cinco dados que todo processo oferece",
+            "colunas": [
+              "Dado",
+              "O que é",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Tempo de ciclo",
+                "Quanto dura uma execução completa",
+                "10 min por pedido separado"
+              ],
+              [
+                "Frequência de interrupção",
+                "Quantas vezes o processo para, e por quanto tempo",
+                "Em 2 minutos de operação, 1 minuto parado"
+              ],
+              [
+                "Volume processado",
+                "Quantas vezes o processo acontece no turno ou no dia",
+                "100 pedidos por dia"
+              ],
+              [
+                "Taxa de retrabalho ou erro",
+                "Quantas execuções saem com erro ou são refeitas",
+                "12% das fichas com erro de identificação"
+              ],
+              [
+                "Pessoas e tempo envolvidos",
+                "Quem participa e quanto tempo cada um dedica",
+                "2 pessoas, 3 h por dia cada"
+              ]
+            ],
+            "nota": "Os quatro primeiros quase sempre se coletam na hora, cronometrando algumas execuções, contando e perguntando. A taxa de erro é a mais difícil: muitas empresas não registram defeitos, então vale contar durante a visita."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Do tempo de ciclo ao ganho do dia",
+            "formula": "Ganho por dia = (tempo atual − tempo projetado) × execuções por dia",
+            "legenda": [
+              "Ex.: (10 min − 2 min) × 100 execuções = 800 min por dia",
+              "É uma projeção: só vira resultado depois de implementada e medida"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Interrupção também é dinheiro",
+            "texto": "Se a linha fica parada 1 minuto a cada 2 de operação, metade do tempo não produz. Calcule quanto seria produzido no tempo parado e multiplique pelo valor de cada unidade: é o quanto a interrupção custa por dia."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Um indicador destrava outros",
+            "itens": [
+              "Numa fábrica de bebidas, a equipe parou 10 minutos para contar quantas unidades caíam do elevador da linha: 10 em 10 minutos, ou seja, 1 por minuto.",
+              "Esse número vira outros: unidades perdidas por minuto × minutos de operação por dia × dias no mês = unidades perdidas por mês.",
+              "Multiplicando pelo volume de cada unidade e pelo preço de venda, chega-se a quanto a empresa perde por mês e por ano.",
+              "A correção foi simples e feita pela manutenção do próprio cliente. Nem toda melhoria é executada pela Produtiva: o papel da equipe foi medir, mostrar o impacto e levar ao gestor.",
+              "Tempo economizado também vira outros números: mais execuções no mesmo turno, mais clientes atendidos, menor custo por atendimento."
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: a loja que perde vendas",
+            "enunciado": "Numa loja de artigos esportivos, o cliente pede um produto e o vendedor vai ao estoque sem saber se há a cor ou o tamanho; muitas vezes volta sem o item. Parte desses clientes vai embora sem comprar. Que dados você coletaria na visita e como projetaria o impacto?",
+            "tarefas": [
+              "Liste dados fáceis de coletar nessa visita.",
+              "Projete a perda mensal sabendo que, em média, 5 clientes por dia saem sem comprar por esse motivo e que o ticket médio é de R$100."
+            ],
+            "gabarito": "Dados fáceis: tempo de espera do cliente (observação ou cliente oculto); horários de início e fim de atendimento, se o sistema registra; quantas idas ao estoque terminam sem o item; quantos clientes saem sem comprar por falta de informação.\nProjeção: 5 clientes × R$100 = R$500 por dia. Com a loja aberta 30 dias por mês, cerca de R$15.000 por mês em vendas perdidas.\nUse médias (nem o melhor nem o pior dia), declare as premissas (dias de loja aberta e ticket médio) e apresente como projeção."
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Indicador nasce da criatividade",
+            "texto": "Dá para encontrar indicador em qualquer processo. Descreva o processo e o problema e peça sugestões de indicadores a uma ferramenta de IA; depois fique com os que o cliente consegue medir e que mudam uma decisão."
+          }
+        ],
+        "ferramentas": [
+          "cronoanalise-tempo-padrao",
+          "folha-de-verificacao",
+          "banco-de-indicadores",
+          "cliente-oculto"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual dos cinco dados de visita a oficina aponta como o mais difícil de obter?",
+            "opcoes": [
+              "Tempo de ciclo",
+              "Volume processado",
+              "Taxa de retrabalho ou erro",
+              "Pessoas e tempo envolvidos"
+            ],
+            "correta": 2,
+            "explicacao": "Muitas empresas não registram quantas peças ou documentos saem com defeito. Os outros quatro dados se coletam em qualquer processo, cronometrando, contando e perguntando."
+          },
+          {
+            "pergunta": "Um processo leva 10 minutos e poderia levar 2. Ele acontece 100 vezes por dia. Qual é o ganho projetado?",
+            "opcoes": [
+              "80 minutos por dia",
+              "800 minutos por dia",
+              "200 minutos por dia",
+              "1.000 minutos por dia"
+            ],
+            "correta": 1,
+            "explicacao": "(10 − 2) × 100 = 800 minutos por dia. É uma projeção, a ser confirmada depois da implementação."
+          },
+          {
+            "pergunta": "Ao projetar quanto uma loja perde com clientes que saem sem comprar, que valor usar?",
+            "opcoes": [
+              "A média, deixando claras as premissas",
+              "O pior dia observado, para chamar a atenção do gestor",
+              "O melhor dia, para não exagerar",
+              "Qualquer valor, já que é só uma projeção"
+            ],
+            "correta": 0,
+            "explicacao": "Projeções usam valores médios, nem o maior nem o menor, e mostram as premissas (dias de loja aberta, ticket médio)."
+          }
+        ]
+      },
+      {
+        "id": "construindo-o-to-be",
+        "titulo": "Construindo o TO-BE",
+        "resumo": "A pergunta que vem antes de qualquer modelagem e as formas de mudar um processo: eliminar, padronizar, simplificar, ressequenciar, automatizar ou delegar.",
+        "minutos": 14,
+        "blocos": [
+          {
+            "tipo": "destaque",
+            "titulo": "Primeira pergunta: essa atividade precisa existir?",
+            "texto": "Antes de redesenhar uma etapa, veja se ela pode simplesmente sair do processo, ser automatizada ou passar para quem faz melhor. Etapa que não deixa o produto melhor, o processo mais rápido nem o cliente mais satisfeito é custo."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Seis formas de mudar um processo",
+            "colunas": [
+              "Abordagem",
+              "Quando usar",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Eliminar",
+                "A etapa não muda o resultado",
+                "A validação de cronograma por vídeo deu lugar a um áudio curto e a comentários direto na planilha"
+              ],
+              [
+                "Padronizar",
+                "Cada pessoa faz de um jeito, e isso gera erro ou variação",
+                "Formulário único de coleta, com campos obrigatórios"
+              ],
+              [
+                "Simplificar",
+                "O processo tem passos, controles paralelos ou aprovações demais para o que entrega",
+                "Trocar planilhas soltas por um sistema único"
+              ],
+              [
+                "Ressequenciar",
+                "A ordem das etapas ou dos itens cria espera ou deslocamento",
+                "Guardar perto da expedição os itens que mais saem"
+              ],
+              [
+                "Automatizar",
+                "Tarefa repetitiva, igual toda vez, feita muitas vezes",
+                "Registro único que alimenta planilha e sistema"
+              ],
+              [
+                "Delegar ou terceirizar",
+                "A atividade não é o foco de quem a executa",
+                "Conciliação bancária feita por um BPO financeiro"
+              ]
+            ],
+            "nota": "Padronizar costuma ser o mais difícil, sobretudo quando muita gente executa o mesmo processo."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Controle não se elimina, se automatiza",
+            "itens": [
+              "Etapas de controle continuam necessárias. Ex.: quem produz 40 peças precisa registrar as 40; ninguém memoriza a contagem.",
+              "O que dá para mudar é o jeito: uma balança contadora ou um leitor automático registra sem parar o trabalho para contar e preencher formulário.",
+              "Erros de digitação também se previnem no sistema: campos obrigatórios, formato fixo e confirmação do dado crítico, como o endereço de entrega."
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Antes de levar a proposta",
+            "itens": [
+              "Saia da visita sem dúvidas: entenda as etapas, as restrições e o que pode ou não mudar.",
+              "Valide a ideia com quem executa: \"isso funcionaria aqui?\". Quem ajuda a construir a mudança ajuda a implementá-la.",
+              "A solução pode ser simples. Às vezes a melhor saída é exigir do fornecedor a matéria-prima no padrão certo ou fazer uma pequena manutenção, não redesenhar o processo inteiro.",
+              "O TO-BE não é definitivo: tecnologia, concorrentes e o próprio cliente mudam. Revise o processo de tempos em tempos."
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: a clínica de exames",
+            "enunciado": "O diagnóstico de uma clínica de exames levantou três problemas. Para cada um, diga qual abordagem do TO-BE usar, por quê, e o que ainda precisaria ser medido ou investigado.",
+            "tabela": {
+              "colunas": [
+                "Problema",
+                "Dado coletado"
+              ],
+              "linhas": [
+                [
+                  "Laudos esperam na fila de revisão do médico",
+                  "Revisão de 14 min, mas espera média de 46 h"
+                ],
+                [
+                  "Cada técnico preenche o formulário de coleta de um jeito",
+                  "12% de erro de identificação das amostras"
+                ],
+                [
+                  "Resultados são enviados por WhatsApp e depois lançados no sistema",
+                  "Dois registros da mesma informação"
+                ]
+              ]
+            },
+            "gabarito": "1. Padronizar e dar visibilidade. O gargalo não é a revisão (14 min), é a espera (46 h), um problema de organização. Crie um critério único de revisão e uma fila visível dos laudos pendentes por data de envio, num painel ou tela, para o médico priorizar. Medir: como a espera se distribui na semana, quantos laudos entram por dia e em que horários os médicos revisam.\n2. Padronizar. Um formulário único, com campos obrigatórios fixos; se for em sistema, o próprio sistema impõe o formato e pede confirmação dos dados críticos. Medir: quais campos concentram os erros e a taxa de erro depois da mudança.\n3. Eliminar. Se a equipe tem acesso ao sistema, o envio por WhatsApp é uma etapa a mais, muitas vezes mantida só por hábito. O resultado passa a sair direto do sistema. Medir: o tempo gasto na digitação dupla e quantas vezes os dois registros divergem.\nNão há gabarito único: outra solução com o mesmo efeito também vale, desde que venha com o porquê e com o dado que a sustenta."
+          }
+        ],
+        "ferramentas": [
+          "analise-de-agregacao-de-valor",
+          "bpmn",
+          "pop",
+          "automacao-apps-script"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual pergunta vem antes de redesenhar uma etapa do processo?",
+            "opcoes": [
+              "Qual sistema o cliente usa?",
+              "Quantas pessoas executam a etapa?",
+              "Qual é o prazo do projeto?",
+              "Essa atividade precisa existir?"
+            ],
+            "correta": 3,
+            "explicacao": "Antes de melhorar uma etapa, veja se ela pode ser eliminada, automatizada ou delegada. Melhorar o que não deveria existir é esforço desperdiçado."
+          },
+          {
+            "pergunta": "No fim da produção, o artesão conta as 40 peças feitas para registrar. Qual é a abordagem adequada para essa etapa?",
+            "opcoes": [
+              "Eliminar a contagem, porque não agrega valor ao produto",
+              "Manter o controle, mas automatizá-lo (por exemplo, com balança contadora)",
+              "Ressequenciar a contagem para o início do processo",
+              "Delegar a contagem ao cliente final"
+            ],
+            "correta": 1,
+            "explicacao": "Etapa de controle não se elimina: o registro continua necessário. O que muda é o jeito de fazer, automatizando para não parar o trabalho."
+          },
+          {
+            "pergunta": "Segundo a oficina, qual abordagem costuma ser a mais difícil quando muitas pessoas executam o mesmo processo?",
+            "opcoes": [
+              "Eliminar",
+              "Automatizar",
+              "Padronizar",
+              "Ressequenciar"
+            ],
+            "correta": 2,
+            "explicacao": "Padronizar exige que todos passem a fazer igual, o que é bem mais difícil do que modelar o processo, sobretudo com muita gente envolvida."
+          }
+        ]
+      },
+      {
+        "id": "do-to-be-ao-numero",
+        "titulo": "Do TO-BE ao número",
+        "resumo": "Os três tipos de ganho, como projetá-los com premissas claras e como um ganho pequeno por execução vira um número que o gestor lembra.",
+        "minutos": 15,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Três formas de estruturar o ganho",
+            "colunas": [
+              "Ganho",
+              "Pergunta",
+              "Como calcular",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Tempo",
+                "Quanto tempo economizo por execução?",
+                "(tempo antes − tempo depois) × execuções no período",
+                "Um processo de 1 h, feito 8 vezes por dia, cai para 30 min"
+              ],
+              [
+                "Qualidade",
+                "Quanto custa o erro que deixa de acontecer?",
+                "Frequência do erro × custo de corrigir (tempo, material perdido, impacto no cliente)",
+                "Um produto de R$15 perdido a cada erro"
+              ],
+              [
+                "Capacidade",
+                "Quanto a mais o time faz no mesmo tempo?",
+                "Tempo disponível ÷ novo tempo de ciclo",
+                "A mesma pessoa passa de 8 para 16 atendimentos por dia"
+              ]
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Os três ganhos se conectam",
+            "texto": "Menos erro significa menos tempo corrigindo, e o tempo liberado vira capacidade. Por isso um único indicador gera vários. Tempo também é dinheiro: se um salário de R$3.000 paga 8 atendimentos por dia e passa a pagar 16, o custo de mão de obra por atendimento cai pela metade. A capacidade liberada pode ir para outra atividade, como tirar um gestor da operação para que ele volte a planejar."
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "A escala transforma o número",
+            "texto": "R$200 por dia parece pouco: em 30 dias são R$6.000 e, em um ano, R$72.000. Se a operação só roda em dias úteis, use 22 dias: R$4.400 por mês. Leve o ganho ao horizonte que o gestor usa para decidir e diga quantos dias considerou, porque isso é uma premissa."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Estimativa defensável",
+            "itens": [
+              "Parte de um dado real da visita: a linha de base (baseline).",
+              "Mostra a conta e as premissas: dias trabalhados por mês, horas do turno, custo da hora. O gestor vai perguntar como você chegou ao número.",
+              "Usa uma faixa plausível: \"entre 7% e 20%\" informa; \"entre 20% e 100%\" não diz nada.",
+              "É apresentada como projeção, não como promessa: depende de a melhoria ser implementada pelos dois lados.",
+              "Diz como será conferida: o mesmo indicador, medido depois da mudança. O resultado pode superar a projeção ou ficar abaixo dela, e isso precisa ficar claro."
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Valor de um ganho de tempo",
+            "formula": "Valor por mês = tempo economizado por execução × execuções por dia × dias no mês × custo da hora",
+            "legenda": [
+              "Converta tudo para a mesma unidade de tempo antes de multiplicar pelo custo da hora"
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: quanto vale reposicionar os itens?",
+            "enunciado": "Depois de guardar perto da expedição os itens que mais saem, o ciclo de abastecimento caiu de 2 min 50 s para 45 s. O operador faz 30 ciclos por turno, trabalha 22 dias por mês e custa R$25 por hora. Quanto tempo e quanto dinheiro a mudança libera?",
+            "tarefas": [
+              "Calcule a redução por ciclo e por turno.",
+              "Calcule o tempo liberado por mês e o valor por operador."
+            ],
+            "gabarito": "Por ciclo: 170 s − 45 s = 125 s (−73,5%).\nPor turno: 125 s × 30 ciclos = 3.750 s, cerca de 62 min.\nPor mês: 3.750 s × 22 dias = 82.500 s = 1.375 min, cerca de 22,9 h.\nValor: 22,9 h × R$25 ≈ R$573 por mês por operador, cerca de R$6.900 por ano.\nPremissas a declarar: 30 ciclos por turno, 22 dias úteis e R$25 por hora. Até ser medido depois da mudança, é projeção."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Ligue cada melhoria a um indicador do cliente",
+            "itens": [
+              "Indicadores que cabem em qualquer processo: tempo de ciclo, custo unitário, capacidade e taxa de erro.",
+              "Capacidade sem estudo completo: tempo disponível no turno ÷ tempo de ciclo dá quantas execuções cabem no dia. É uma estimativa teórica, mas útil.",
+              "Para cada melhoria, registre três números: o valor atual (linha de base), o valor futuro estimado (com a premissa) e como e quando o resultado será conferido."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Layout não se testa à toa",
+            "texto": "Mudar o layout custa caro, e a produção costuma cair nos primeiros dias, enquanto a equipe se adapta. Por isso, meça a capacidade atual e projete o ganho do novo layout antes de mexer. Na oficina também se lembrou que a ordem entre os escopos de produção (previsão, capacidade, estoque e layout) depende do contexto do cliente."
+          }
+        ],
+        "ferramentas": [
+          "cronoanalise-tempo-padrao",
+          "estudo-de-capacidade-produtiva",
+          "banco-de-indicadores",
+          "adequacao-de-layout"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Como se estrutura o ganho de qualidade de uma melhoria?",
+            "opcoes": [
+              "Tempo antes menos tempo depois",
+              "Frequência do erro × custo de corrigi-lo",
+              "Tempo disponível ÷ tempo de ciclo",
+              "Número de pessoas envolvidas × salário"
+            ],
+            "correta": 1,
+            "explicacao": "Ganho de qualidade é custo evitado: quantas vezes o erro acontece vezes quanto custa corrigi-lo (tempo, material perdido, impacto no cliente)."
+          },
+          {
+            "pergunta": "Qual destas formas de apresentar uma estimativa é a mais defensável?",
+            "opcoes": [
+              "\"Vamos reduzir o tempo em exatamente 14%.\"",
+              "\"A redução pode ficar entre 20% e 100%.\"",
+              "\"Vai melhorar bastante, pode confiar.\"",
+              "\"A redução deve ficar entre 7% e 20%, considerando 22 dias úteis e o tempo medido na visita.\""
+            ],
+            "correta": 3,
+            "explicacao": "Uma estimativa defensável parte do dado da visita, mostra as premissas e usa uma faixa plausível. Número exato soa como promessa; faixa larga demais não informa nada."
+          },
+          {
+            "pergunta": "O ciclo caiu 125 s. Com 30 ciclos por turno e 22 dias por mês, quanto tempo é liberado por mês, aproximadamente?",
+            "opcoes": [
+              "22,9 h",
+              "6,3 h",
+              "13,8 h",
+              "62,5 h"
+            ],
+            "correta": 0,
+            "explicacao": "125 s × 30 × 22 = 82.500 s = 1.375 min, cerca de 22,9 h por mês, que a R$25 por hora valem cerca de R$573 por operador."
+          }
+        ]
+      },
+      {
+        "id": "apresentar-e-implementar",
+        "titulo": "Apresentar e implementar com o cliente",
+        "resumo": "Como levar as melhorias ao gestor, priorizar com dados e sair da reunião com um acordo de implementação.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "lista",
+            "titulo": "Roteiro da apresentação de melhorias",
+            "itens": [
+              "Como o processo funciona hoje e qual é o objetivo dele.",
+              "Os números coletados nas visitas (a linha de base).",
+              "Onde isso afeta o resultado do cliente.",
+              "O que muda no TO-BE.",
+              "Quais indicadores melhoram e a projeção, com as premissas."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Número sempre acompanhado de proposta",
+            "texto": "Indicador sem ideia não ajuda o gestor a decidir. Para cada problema, leve a proposta e deixe claro o que a Produtiva entrega e o que depende do cliente. No escopo de processos, esse alinhamento acontece na apresentação do diagnóstico e das melhorias, entre o mapeamento e a modelagem."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Saia com uma prioridade e um acordo",
+            "itens": [
+              "Pergunte: \"na nossa visão, isto é o mais fácil de implementar. O que você acha?\"",
+              "Prefira sair com uma decisão a sair com três opções em aberto.",
+              "A implementação é um acordo dos dois lados. Ex.: a Produtiva entrega o sistema em duas semanas e o cliente indica um responsável por cobrar o uso.",
+              "A Produtiva não está na empresa todos os dias, então quem implementa é o cliente. A projeção é o que o convence a testar."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Priorizar sem palpite",
+            "texto": "Em vez de dar notas no achismo numa matriz de priorização, compare o impacto projetado de cada melhoria com o esforço para implantá-la e comece pela que traz mais ganho com menos esforço. Vale também para as melhorias internas da Produtiva: a projeção justifica o esforço para a diretoria."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Quando a equipe do cliente resiste",
+            "itens": [
+              "Comece por uma melhoria que dependa de poucas pessoas, de preferência de alguém receptivo.",
+              "O resultado dessa pessoa vira exemplo interno e puxa os demais.",
+              "Resistência generalizada costuma ser uma questão de gestão do cliente: leve-a ao gestor, com dados."
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Entregas que o cliente lembra",
+            "itens": [
+              "Apresentação curta, de preferência com até 15 slides: o número em destaque, o antes e o depois de cada processo, fotos e vídeos.",
+              "O valor está na reunião ao vivo: chegue preparado e seguro. O documento fica como referência.",
+              "Um número marcante vira case para o comercial e ajuda a vender o próximo projeto.",
+              "Não prometa o que não controla. Se não tem certeza de que consegue entregar um extra, diga que vai tentar."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Para o gerente",
+            "texto": "Dedique mais presença aos projetos difíceis e menos onde a equipe já anda sozinha. Dê a cada consultor uma frente para dominar, como apresentar o dashboard ao cliente: é assim que ele ganha segurança para conduzir reuniões."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Para o próximo projeto de processos, leve três perguntas",
+            "itens": [
+              "O que posso medir nesta visita, além de olhar?",
+              "Esta atividade precisa existir? Por quê?",
+              "Que número esta melhoria vai mudar?"
+            ]
+          }
+        ],
+        "ferramentas": [
+          "apresentacao-entregas-canva",
+          "plano-de-acao-5w2h",
+          "matriz-gut",
+          "dashboard-looker-studio"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Segundo a oficina, como priorizar as melhorias de um projeto?",
+            "opcoes": [
+              "Pela ordem em que foram encontradas",
+              "Pelas notas dadas no achismo numa matriz",
+              "Comparando o impacto projetado de cada uma com o esforço para implantá-la",
+              "Pela preferência do consultor"
+            ],
+            "correta": 2,
+            "explicacao": "Com dados e projeções, dá para ver qual melhoria traz mais ganho com menos esforço, em vez de priorizar por palpite."
+          },
+          {
+            "pergunta": "Qual é o melhor desfecho para a reunião de apresentação de melhorias?",
+            "opcoes": [
+              "Uma prioridade e um acordo de implementação com responsabilidades dos dois lados",
+              "Três opções em aberto para o gestor pensar",
+              "O relatório completo enviado por e-mail",
+              "A promessa de um resultado exato"
+            ],
+            "correta": 0,
+            "explicacao": "Sair com uma decisão e um acordo (o que a Produtiva entrega e quem do cliente cobra o uso) aumenta a chance de a melhoria acontecer."
+          },
+          {
+            "pergunta": "A equipe do cliente resiste às mudanças. O que a oficina sugere?",
+            "opcoes": [
+              "Implementar tudo de uma vez, para não dar tempo de reação",
+              "Desistir das melhorias de processo",
+              "Pedir ao gestor que substitua quem resiste",
+              "Começar por uma melhoria que dependa de poucas pessoas receptivas e usar o resultado como exemplo"
+            ],
+            "correta": 3,
+            "explicacao": "Uma melhoria que depende de poucas pessoas é mais fácil de pôr de pé, e o resultado vira exemplo interno que puxa os demais."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oficina-financas",
+    "titulo": "Oficina de Escopos: Finanças",
+    "subtitulo": "Do controle à decisão: piso e teto de preço, margem por serviço, indicadores de gerenciamento e planejamento financeiro com premissas.",
+    "publico": "Gerentes de projetos e quem estuda para o PSGP",
+    "duracao": "cerca de 1h10",
+    "escopoId": "custeio-e-precificacao",
+    "grupo": "Oficina de Escopos",
+    "responsavel": {
+      "nome": "Thiago Melo",
+      "email": "thiagomelo@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "fontes": [
+      {
+        "nome": "Oficina de Escopos: Finanças (resumo e transcrição da gravação, nov/2026)",
+        "url": ""
+      }
+    ],
+    "modulos": [
+      {
+        "id": "controle-a-decisao",
+        "titulo": "Do controle à decisão",
+        "resumo": "O que um projeto financeiro entrega hoje, o que muda quando ele entrega decisão e em que ordem os escopos financeiros entram.",
+        "minutos": 8,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "O ponto de partida",
+            "texto": "Boa parte do que a Produtiva vende como gerenciamento financeiro é, na prática, controle financeiro: organizar entradas e saídas, classificar os gastos e montar um painel. Isso agrega valor e é o escopo financeiro que as equipes executam com mais segurança.\n\nMas um painel de entradas e saídas mostra informação, não decisão. Para a consultoria ser menos operacional e mais estratégica, o projeto precisa dizer ao cliente o que fazer com os números: qual serviço sustenta a operação, qual reprecificar, o que cortar e quanto essa mudança vale."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Dois projetos para o mesmo cliente",
+            "colunas": [
+              "",
+              "Projeto de controle",
+              "Projeto orientado à decisão"
+            ],
+            "linhas": [
+              [
+                "O que entrega",
+                "Fluxo de caixa, gastos classificados e painel de entradas e saídas",
+                "O mesmo controle, mais custo e margem por serviço, preço sugerido e decisões com o ganho projetado"
+              ],
+              [
+                "Pergunta que responde",
+                "Quanto entrou e quanto saiu?",
+                "O que fazer com preços, produtos e gastos, e quanto isso vale?"
+              ],
+              [
+                "O que o cliente leva",
+                "Rotina organizada",
+                "Decisão tomada e acompanhada"
+              ]
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "A ordem dos escopos financeiros",
+            "itens": [
+              "1. Controle financeiro: classificação dos gastos, fluxo de caixa, contas a pagar e a receber e painel.",
+              "2. Custeio e precificação: custo e margem de cada serviço, piso e teto de preço e produtos mais importantes.",
+              "3. Gerenciamento financeiro: indicadores e decisões (o que cortar, priorizar ou reprecificar) e análise da DRE.",
+              "4. Planejamento financeiro: premissas, cenários e projeções. É opcional e só se faz com dados."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Por que o gerenciamento vem depois do custeio",
+            "texto": "Quase todo indicador financeiro que leva a uma decisão depende do custo: preço de venda, margem de contribuição, ponto de equilíbrio, margem de segurança, payback. Sem o custeio, o projeto fica só no controle: dá para ver que sai mais do que entra, mas não o que mudar."
+          },
+          {
+            "tipo": "texto",
+            "titulo": "O projeto financeiro completo",
+            "texto": "O pacote que entrega decisão junta controle, custeio e precificação e gerenciamento. O planejamento financeiro entra depois, quando há dados. Se o cliente pede só um planejamento e não tem histórico, primeiro é preciso organizar os dados.\n\nO custeio e precificação também conversa com plano de marketing e estruturação comercial: um novo preço vira estratégia de venda. Quem acompanha o cliente pode transformar esse projeto no próximo."
+          }
+        ],
+        "ferramentas": [
+          "fluxo-de-caixa",
+          "metodos-de-custeio",
+          "dre",
+          "banco-de-indicadores"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual a ordem recomendada na oficina para os escopos financeiros?",
+            "opcoes": [
+              "Planejamento → controle → custeio e precificação → gerenciamento",
+              "Controle → custeio e precificação → gerenciamento → planejamento",
+              "Custeio e precificação → controle → planejamento → gerenciamento",
+              "Gerenciamento → controle → custeio e precificação → planejamento"
+            ],
+            "correta": 1,
+            "explicacao": "Primeiro se organizam os dados (controle), depois se calcula custo e margem (custeio e precificação), em seguida se decide com indicadores (gerenciamento) e, havendo dados, se projeta (planejamento)."
+          },
+          {
+            "pergunta": "Por que o gerenciamento financeiro depende do custeio e precificação?",
+            "opcoes": [
+              "Porque sem custeio não dá para registrar entradas e saídas",
+              "Porque o custeio substitui o fluxo de caixa",
+              "Porque os indicadores de decisão, como margem de contribuição, ponto de equilíbrio e payback, usam o custo de cada produto ou serviço",
+              "Porque o planejamento precisa vir antes do gerenciamento"
+            ],
+            "correta": 2,
+            "explicacao": "Os indicadores que levam a uma decisão sobre preço, produto ou gasto dependem do custo. Sem ele, só há controle de entradas e saídas."
+          },
+          {
+            "pergunta": "O que distingue um projeto financeiro orientado à decisão de um projeto de controle?",
+            "opcoes": [
+              "Entregar, além do controle, custo e margem por serviço e decisões com o ganho projetado",
+              "Ter mais gráficos no painel",
+              "Usar o regime de caixa",
+              "Trocar o sistema financeiro do cliente"
+            ],
+            "correta": 0,
+            "explicacao": "O controle organiza a rotina. O projeto orientado à decisão diz o que fazer com preços, produtos e gastos e quanto isso vale."
+          }
+        ]
+      },
+      {
+        "id": "preco-piso-teto-margem",
+        "titulo": "Preço: piso, teto e margem",
+        "resumo": "A diferença entre markup e margem, por que o markup sozinho não basta e como piso, teto e margem de contribuição definem o preço.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "lista",
+            "titulo": "Três perguntas do custeio e precificação",
+            "itens": [
+              "Qual o piso e qual o teto do preço de cada produto ou serviço?",
+              "Quanto sobra de cada venda (margem de contribuição) para pagar os custos fixos e gerar lucro?",
+              "Qual produto ou serviço merece atenção primeiro?"
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Markup não é margem",
+            "colunas": [
+              "",
+              "Markup",
+              "Margem"
+            ],
+            "linhas": [
+              [
+                "Olha para",
+                "O custo",
+                "O preço"
+              ],
+              [
+                "Exemplo: custo R$ 80, preço R$ 100",
+                "100 ÷ 80 = 1,25 (25% sobre o custo)",
+                "20 ÷ 100 = 20% do preço"
+              ],
+              [
+                "Como se escreve",
+                "Um multiplicador (1,25)",
+                "Um percentual (20%)"
+              ]
+            ],
+            "nota": "Como o preço é sempre maior que o custo, o markup em percentual é sempre maior que a margem. Quando o cliente diz \"quero ganhar 25%\", pergunte: 25% sobre o custo ou sobre o preço?"
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Preço para uma margem desejada",
+            "formula": "Preço = custo ÷ (1 − margem desejada)",
+            "legenda": [
+              "Margem de 25% com custo de R$ 80: 80 ÷ 0,75 = R$ 106,67",
+              "Multiplicador equivalente: 1 ÷ (1 − 0,25) = 1,333, ou seja, 33,3% sobre o custo"
+            ],
+            "texto": "Com despesas e impostos, a ficha de Markup usa a mesma lógica: Markup = 100% ÷ [100% − (%DF + %DV + %Impostos + %Lucro)], todos os percentuais sobre o preço. Em vez de testar markups até chegar ao lucro, parta da margem que se quer e faça a conta reversa."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Por que só o markup não basta",
+            "itens": [
+              "Olha só para dentro: com custo de R$ 80 e markup de 1,5, o preço seria R$ 120, mas o mais caro do mercado cobra R$ 105. A conversa deixa de ser qual markup usar e passa a ser como baixar o custo ou posicionar melhor o serviço.",
+              "Esconde o peso do fixo: R$ 50 mil de fixos numa receita de R$ 200 mil são 25%. Se a receita cai para R$ 150 mil, os mesmos fixos viram 33,3%, e o preço calculado deixa de cobrir a estrutura.",
+              "Um percentual para tudo: cada produto tem custo e margem diferentes. O mesmo markup deixa uns caros demais para o mercado e outros sem lucro."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Piso e teto",
+            "texto": "Piso é o menor preço que ainda se paga. No limite, é só o custo variável, usado em promoções de volume quando a estrutura já é paga pelos outros produtos. No dia a dia, o piso é o custo variável mais a fatia dos fixos dividida pelo volume que se espera vender.\n\nTeto é o que o mercado aceita, levantado com cliente oculto e análise de concorrentes. Só dá para passar dele com um diferencial claro ou uma marca reconhecida. Em serviços o teto é menos preciso, porque cada concorrente tem estrutura e entrega diferentes.\n\nO preço certo fica na faixa entre os dois (por exemplo, de R$ 80 a R$ 105) e respeita a margem de contribuição de cada serviço."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Margem de contribuição",
+            "formula": "MC = preço − custos e despesas variáveis",
+            "legenda": [
+              "MC% = MC ÷ preço",
+              "Preço de R$ 100 e variáveis de R$ 70: MC = R$ 30 (30%)",
+              "É a sobra de cada venda para pagar os fixos e gerar lucro"
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Ponto de equilíbrio e margem de segurança",
+            "formula": "PE (R$) = custos fixos ÷ MC%",
+            "legenda": [
+              "Em unidades: PE = custos fixos ÷ MC unitária",
+              "Margem de segurança = (receita − PE) ÷ receita: quanto a receita pode cair antes do prejuízo"
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Absorção ou variável?",
+            "texto": "Para decidir preço e mix, use a margem de contribuição (a lógica do custeio variável): ela mostra quem paga a estrutura. Para a contabilidade e o fisco vale o custeio por absorção, com todos os custos no produto."
+          }
+        ],
+        "ferramentas": [
+          "markup",
+          "metodos-de-custeio",
+          "ponto-de-equilibrio",
+          "cliente-oculto",
+          "matriz-de-concorrentes"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um produto custa R$ 80 e é vendido por R$ 100. Qual o markup e qual a margem?",
+            "opcoes": [
+              "Markup de 20% e margem de 25%",
+              "Markup e margem de 20%",
+              "Markup de 1,20 e margem de 25%",
+              "Markup de 1,25 (25% sobre o custo) e margem de 20% sobre o preço"
+            ],
+            "correta": 3,
+            "explicacao": "O markup olha para o custo: 100 ÷ 80 = 1,25. A margem olha para o preço: 20 ÷ 100 = 20%."
+          },
+          {
+            "pergunta": "Por que um markup com os fixos em percentual pode deixar de cobrir a estrutura?",
+            "opcoes": [
+              "Porque, se o volume vendido cai, os mesmos fixos passam a pesar mais sobre a receita, por exemplo de 25% para 33,3%",
+              "Porque o markup já inclui o lucro",
+              "Porque o markup só vale para serviços",
+              "Porque os custos fixos mudam de valor todo mês"
+            ],
+            "correta": 0,
+            "explicacao": "Os fixos entram no markup como percentual da receita. Com menos receita, o mesmo valor fixo vira um percentual maior, e o preço calculado não cobre mais a estrutura."
+          },
+          {
+            "pergunta": "Qual a melhor fonte para definir o teto do preço?",
+            "opcoes": [
+              "O custo variável",
+              "O markup desejado",
+              "O preço praticado pelo mercado, levantado com cliente oculto e análise de concorrentes",
+              "O ponto de equilíbrio"
+            ],
+            "correta": 2,
+            "explicacao": "O piso vem dos custos; o teto, do mercado. Acima do teto, só com diferencial claro ou marca forte."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-receita-margem",
+        "titulo": "Portfólio: qual serviço merece atenção",
+        "resumo": "Como cruzar receita e margem para decidir o que reprecificar, proteger, impulsionar ou descontinuar, com o exercício da clínica de exames.",
+        "minutos": 15,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "titulo": "Quem sustenta e quem faz crescer",
+            "texto": "Os serviços que mais faturam sustentam a operação: pagam a estrutura. Os de margem alta deixam dinheiro para reinvestir. Um produto que fatura muito e lucra pouco mantém a empresa de pé, mas não a faz crescer. Por isso a curva ABC dos serviços precisa olhar receita e margem juntas."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Receita × margem: o que fazer",
+            "colunas": [
+              "Receita",
+              "Margem",
+              "Decisão"
+            ],
+            "linhas": [
+              [
+                "Alta",
+                "Baixa",
+                "Reprecificar ou reduzir o custo: é onde uma mudança pequena mais mexe no resultado"
+              ],
+              [
+                "Alta",
+                "Alta",
+                "Proteger: manter o preço e empurrar a venda; é o produto ideal"
+              ],
+              [
+                "Baixa",
+                "Alta",
+                "Impulsionar: pacotes, combos e oferta ativa, porque sobra muito em cada venda"
+              ],
+              [
+                "Baixa",
+                "Baixa",
+                "Descontinuar, ou reduzir muito o custo até a margem valer a pena"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Volume ou margem por venda?",
+            "colunas": [
+              "Serviço",
+              "MC por venda",
+              "Vendas no mês",
+              "MC no mês"
+            ],
+            "linhas": [
+              [
+                "P",
+                "R$ 30",
+                "100",
+                "R$ 3.000"
+              ],
+              [
+                "Q",
+                "R$ 150",
+                "10",
+                "R$ 1.500"
+              ]
+            ],
+            "nota": "Q tem a maior margem por venda, mas P paga o dobro da estrutura. Os dois papéis importam: um sustenta, o outro dá margem para crescer."
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "O que os negócios fazem",
+            "texto": "Num rodízio, a equipe oferece o tempo todo bebidas e sobremesas: são os itens de margem alta que pagam a operação. O mesmo raciocínio vale para o cliente da consultoria: descobrir quais itens fazem esse papel e direcionar preço e venda para eles."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Clínica de exames: o que fazer com cada serviço",
+            "enunciado": "Uma clínica tem três serviços e R$ 58.000 de custos fixos por mês. O preço de mercado do ultrassom fica entre R$ 160 e R$ 175.",
+            "tabela": {
+              "colunas": [
+                "Serviço",
+                "Preço",
+                "Custo variável",
+                "Exames por mês"
+              ],
+              "linhas": [
+                [
+                  "Exame de sangue",
+                  "R$ 45",
+                  "R$ 30",
+                  "2.400"
+                ],
+                [
+                  "Ultrassom",
+                  "R$ 150",
+                  "R$ 120",
+                  "500"
+                ],
+                [
+                  "Ecocardiograma",
+                  "R$ 300",
+                  "R$ 170",
+                  "120"
+                ]
+              ]
+            },
+            "tarefas": [
+              "Calcule a receita, a margem de contribuição (MC) e o peso de cada serviço na receita e na MC.",
+              "Calcule o resultado do mês, o ponto de equilíbrio em reais e a margem de segurança.",
+              "Classifique cada serviço no quadrante receita × margem e diga o que fazer com ele.",
+              "Quanto o resultado sobe se o ultrassom passar a custar R$ 165, com o mesmo volume?"
+            ],
+            "gabaritoTabela": {
+              "colunas": [
+                "Serviço",
+                "Receita",
+                "MC por exame",
+                "MC no mês",
+                "% da receita",
+                "% da MC"
+              ],
+              "linhas": [
+                [
+                  "Exame de sangue",
+                  "R$ 108.000",
+                  "R$ 15 (33,3%)",
+                  "R$ 36.000",
+                  "49,3%",
+                  "54,1%"
+                ],
+                [
+                  "Ultrassom",
+                  "R$ 75.000",
+                  "R$ 30 (20,0%)",
+                  "R$ 15.000",
+                  "34,2%",
+                  "22,5%"
+                ],
+                [
+                  "Ecocardiograma",
+                  "R$ 36.000",
+                  "R$ 130 (43,3%)",
+                  "R$ 15.600",
+                  "16,4%",
+                  "23,4%"
+                ],
+                [
+                  "Total",
+                  "R$ 219.000",
+                  "",
+                  "R$ 66.600 (30,41%)",
+                  "100%",
+                  "100%"
+                ]
+              ]
+            },
+            "gabarito": "Resultado do mês: R$ 66.600 de MC − R$ 58.000 de fixos = R$ 8.600.\nPonto de equilíbrio: R$ 58.000 ÷ 30,41% ≈ R$ 190,7 mil de receita.\nMargem de segurança: (R$ 219.000 − R$ 190.700) ÷ R$ 219.000 ≈ 12,9%. Se a receita cair cerca de 13%, a clínica empata.\n\nDecisões:\n• Exame de sangue (49% da receita e a maior fatia da MC): proteger. Manter o preço e buscar mais volume com campanhas, sem dar desconto.\n• Ultrassom (34% da receita, mas MC de só 20%): reprecificar. Há espaço até o teto do mercado, de R$ 160 a R$ 175.\n• Ecocardiograma (receita baixa, MC de 43%): impulsionar, por exemplo em pacotes e check-ups.\n\nProjeção: com o ultrassom a R$ 165, a MC sobe R$ 15 por exame. São 500 exames × R$ 15 = +R$ 7.500 por mês, e o resultado passa de R$ 8.600 para R$ 16.100, se o volume se mantiver. Apresente como projeção e deixe a premissa clara."
+          }
+        ],
+        "ferramentas": [
+          "curva-abc",
+          "markup",
+          "ponto-de-equilibrio",
+          "cliente-oculto"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um serviço tem receita alta e margem baixa. Qual a decisão típica?",
+            "opcoes": [
+              "Descontinuar",
+              "Dar desconto para vender mais",
+              "Reprecificar ou reduzir o custo",
+              "Não mexer, porque ele sustenta a operação"
+            ],
+            "correta": 2,
+            "explicacao": "Ele já vende bem; melhorar a margem dele é a mudança que mais mexe no resultado."
+          },
+          {
+            "pergunta": "No exercício da clínica, por que não baixar o preço do exame de sangue para vender mais?",
+            "opcoes": [
+              "Porque ele tem o menor volume",
+              "Porque ele responde por 54% da MC: baixar o preço reduz a sobra que paga a estrutura, então o volume deve crescer por outras estratégias",
+              "Porque o mercado cobra menos por ele",
+              "Porque ele está abaixo do ponto de equilíbrio"
+            ],
+            "correta": 1,
+            "explicacao": "O exame de sangue é o serviço a proteger. Desconto reduziria a MC que paga os fixos; o volume pode crescer com campanhas."
+          },
+          {
+            "pergunta": "A clínica fatura R$ 219 mil e tem ponto de equilíbrio de R$ 190,7 mil. O que significa a margem de segurança de 12,9%?",
+            "opcoes": [
+              "O lucro sobre a receita",
+              "O desconto máximo que cada serviço suporta",
+              "A margem de contribuição média",
+              "Quanto a receita pode cair antes de a clínica empatar"
+            ],
+            "correta": 3,
+            "explicacao": "Margem de segurança = (receita − PE) ÷ receita. É a folga de receita antes do prejuízo."
+          }
+        ]
+      },
+      {
+        "id": "gerenciamento-indicadores",
+        "titulo": "Gerenciamento financeiro: indicadores que viram decisão",
+        "resumo": "Que decisão cada indicador apoia, como investigar uma margem em queda e por que priorizar gastos e cobrar bem fazem parte do gerenciamento.",
+        "minutos": 12,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "O gerenciamento usa o que o custeio entregou (custo e margem por serviço, piso e teto, preço sugerido, ponto de equilíbrio) para decidir o que cortar, o que priorizar e o que reprecificar. Só com o controle sobra pouca decisão: dá para ver que sai mais do que entra, mas muitos gastos não podem simplesmente deixar de ser pagos sem parar a operação ou a venda."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cada indicador, uma decisão",
+            "colunas": [
+              "Indicador",
+              "Pergunta que responde",
+              "Decisão que apoia"
+            ],
+            "linhas": [
+              [
+                "Margem líquida",
+                "O negócio está ficando mais ou menos lucrativo?",
+                "Se cai, ir produto a produto atrás de onde ganhar mais"
+              ],
+              [
+                "MC por categoria (família de produtos)",
+                "Quem paga a estrutura?",
+                "Priorizar a venda de quem tem margem boa; reprecificar ou cortar custo de quem tem margem ruim"
+              ],
+              [
+                "Ponto de equilíbrio e margem de segurança",
+                "Quanto preciso vender? Quanto a receita pode cair?",
+                "Metas de venda, limite de gastos e investimentos"
+              ],
+              [
+                "Inadimplência",
+                "Quem não está pagando?",
+                "Quem cobrar e como (régua de cobrança)"
+              ],
+              [
+                "Prazo médio de recebimento e de pagamento",
+                "Em quantos dias recebo e pago?",
+                "Quando o dinheiro entra e sai: planejar o caixa"
+              ]
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "A margem caiu: preço, custo ou mix?",
+            "itens": [
+              "Preço: houve desconto ou o preço ficou defasado. Rever o preço ou tirar o desconto.",
+              "Custo: algum custo subiu. Renegociar com fornecedores, cortar gastos ou otimizar o processo.",
+              "Mix: passou a vender mais o produto de margem baixa. A margem média cai mesmo sem mudar preço nem custo; o caminho é focar nos produtos de margem maior, como as pizzarias fazem ao oferecer bebidas e sobremesas."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Priorizar os gastos de 1 a 5",
+            "texto": "Classifique cada gasto pela importância para a operação. Numa dificuldade financeira, já se sabe o que cortar primeiro (benefícios não obrigatórios, programas de indicação) e o que não pode parar (sistemas essenciais, o que traz clientes). Decidir na hora, com a conta chegando, é tarde."
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Cobrança também é gerenciamento",
+            "texto": "Dinheiro vendido e não recebido não paga nada. Uma régua de cobrança simples reduz muito a perda: lembrete automático pelo sistema, mensagem no dia do vencimento, cobrança frequente depois do atraso e lembrete antecipado para quem costuma atrasar."
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "A DRE não se inventa",
+            "texto": "A estrutura da DRE é padrão: vem da contabilidade. O projeto organiza e classifica os dados (plano de contas e centros de custo) para a DRE sair certa; não existe \"DRE própria\" do projeto. E a análise da DRE depende dos custos (CPV, CMV ou CSP): sem custeio, a DRE fica montada, mas não leva a uma decisão."
+          }
+        ],
+        "ferramentas": [
+          "dre",
+          "plano-de-contas",
+          "regua-de-cobranca",
+          "ponto-de-equilibrio",
+          "banco-de-indicadores"
+        ],
+        "quiz": [
+          {
+            "pergunta": "A margem média de uma empresa caiu, mas preços e custos não mudaram. O que provavelmente mudou?",
+            "opcoes": [
+              "O ponto de equilíbrio",
+              "O mix: passou a vender mais o produto de margem baixa",
+              "O regime da DRE",
+              "A inadimplência"
+            ],
+            "correta": 1,
+            "explicacao": "Se preço e custo ficaram iguais, a mudança está no mix: a venda se deslocou para produtos que deixam menos por venda."
+          },
+          {
+            "pergunta": "Para que serve classificar os gastos por prioridade de 1 a 5?",
+            "opcoes": [
+              "Para montar a DRE",
+              "Para calcular o markup",
+              "Para escolher o regime de caixa",
+              "Para saber de antemão o que cortar primeiro numa dificuldade financeira"
+            ],
+            "correta": 3,
+            "explicacao": "Com a prioridade definida, o corte é rápido e protege o que mantém a empresa funcionando e vendendo."
+          },
+          {
+            "pergunta": "Qual afirmação sobre a DRE está correta?",
+            "opcoes": [
+              "A estrutura é padrão; o projeto classifica os dados, e a análise depende das informações de custo",
+              "Cada projeto cria uma DRE própria para o cliente",
+              "A DRE dispensa o plano de contas",
+              "A DRE segue o regime de caixa"
+            ],
+            "correta": 0,
+            "explicacao": "A DRE é um demonstrativo padrão da contabilidade, pelo regime de competência. O projeto garante a classificação dos dados; a análise precisa dos custos."
+          }
+        ]
+      },
+      {
+        "id": "planejamento-premissas",
+        "titulo": "Planejamento financeiro com premissas",
+        "resumo": "Os tipos de planejamento, como definir e acompanhar premissas, montar o fluxo de caixa projetado, a DRE projetada e cenários com motivo.",
+        "minutos": 15,
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Planejamento financeiro é previsão, e previsão exige dados. Sem histórico não há premissa: primeiro se organizam os dados (controle) e só depois se projeta. Também não existe um planejamento só: a frequência depende da operação. Uma empresa pequena revê o planejamento a cada poucos meses; uma grande planeja anos à frente e acompanha o caixa ao longo do ano."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Três tipos de planejamento",
+            "colunas": [
+              "Tipo",
+              "Pergunta",
+              "Como"
+            ],
+            "linhas": [
+              [
+                "De caixa",
+                "Quando entra e quando sai cada valor?",
+                "Fluxo de caixa projetado, data a data"
+              ],
+              [
+                "De resultado",
+                "Quanto vamos lucrar no período?",
+                "Orçamento e DRE projetada, metas de venda e limite de gastos"
+              ],
+              [
+                "De investimento",
+                "Vale a pena? Em quanto tempo se paga?",
+                "Um planejamento só do investimento, com payback, ROI e VPL"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Premissas: hipóteses com fonte e dono",
+            "colunas": [
+              "Premissa",
+              "Valor",
+              "De onde veio",
+              "Quem acompanha"
+            ],
+            "linhas": [
+              [
+                "Saída de clientes",
+                "5% ao mês",
+                "Média dos últimos 12 meses",
+                "Financeiro"
+              ],
+              [
+                "Clientes novos",
+                "2 por mês",
+                "Conversão do comercial",
+                "Comercial"
+              ],
+              [
+                "Ticket médio",
+                "R$ 8.000",
+                "Histórico de vendas",
+                "Comercial"
+              ]
+            ],
+            "nota": "Parta de 6 a 12 meses de histórico e ajuste pelo que já se sabe que vai mudar: cliente que entra ou sai, reajuste de preço, projeto pausado. Registre a fonte e o dono de cada premissa e revise. Se o cliente não gostou do resultado, discuta as premissas, não o número final."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Fluxo de caixa projetado",
+            "formula": "Saldo final = saldo inicial + entradas − saídas",
+            "legenda": [
+              "Entradas na data em que o dinheiro entra, considerando o prazo médio de recebimento",
+              "Saídas: variáveis ligadas às vendas e fixos com data conhecida (folha, aluguel, parcelas, impostos)",
+              "Ache o mês de menor saldo e aja antes: adiar o que não é essencial, negociar prazos ou prever recursos"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "DRE projetada",
+            "texto": "Projete a receita e aplique as proporções do negócio. Exemplo: receita 100%; custos variáveis 60%, sobra uma margem de contribuição de 40%; fixos de 30%, resultado de 10%. Os variáveis acompanham a projeção de vendas; os fixos são listados um a um, porque se sabe quanto e quando se paga cada um.\n\nO orçamento e a DRE olham a competência (quando a venda acontece); o fluxo de caixa olha quando o dinheiro entra."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Cenários com motivo",
+            "itens": [
+              "Pessimista: perda do maior cliente (se um cliente é metade da receita, esse é o maior risco e diversificar é urgente), atraso de 10 dias nos recebimentos, alta de um insumo, saída de clientes subindo de 10% para 20%.",
+              "Otimista: o maior cliente indica outros, o insumo fica mais barato.",
+              "Realista: as premissas do histórico.",
+              "\"Aumentei 10%\" não é cenário. Todo cenário precisa dizer por que o número muda, e 10% pode ser muito ou pouco dependendo do negócio."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Acompanhar: previsto × realizado",
+            "texto": "Planejar sem acompanhar não adianta. Compare o previsto com o realizado todo mês. Num desvio grande, ou a premissa estava errada (ajuste o valor), ou faltou uma premissa (inclua e atualize o planejamento), ou há um gasto a investigar e reduzir.\n\nAntecipar recebíveis dá caixa agora, mas custa parte do valor. Use quando o caixa realmente precisa, comparando o custo com a alternativa."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Dinheiro no tempo: a máquina vale a pena?",
+            "enunciado": "Uma máquina custa R$ 200 mil e gera R$ 10 mil por mês durante 24 meses. A taxa mínima de atratividade é de 1% ao mês.",
+            "tarefas": [
+              "Quanto valem hoje R$ 10.000 recebidos daqui a 10 meses?",
+              "Calcule o valor presente dos ganhos e o VPL da máquina.",
+              "Compare o payback simples com o descontado."
+            ],
+            "gabarito": "VP = valor futuro ÷ (1 + i)ⁿ. R$ 10.000 daqui a 10 meses, a 1% ao mês, valem hoje 10.000 ÷ 1,01¹⁰ ≈ R$ 9.053.\n\nValor presente dos 24 ganhos de R$ 10 mil, a 1% ao mês: ≈ R$ 212,4 mil. VPL = 212,4 − 200 ≈ +R$ 12,4 mil. VPL positivo: o investimento rende mais que a taxa mínima e vale a pena.\n\nPayback simples: 200 ÷ 10 = 20 meses. Descontando a taxa de 1% ao mês, sobe para cerca de 22,4 meses, porque o dinheiro futuro vale menos hoje."
+          }
+        ],
+        "ferramentas": [
+          "projecao-financeira-cenarios",
+          "fluxo-de-caixa",
+          "dre",
+          "ponto-de-equilibrio"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um cliente quer só um planejamento financeiro, mas não tem dados históricos. O que fazer?",
+            "opcoes": [
+              "Organizar e controlar os dados primeiro; sem histórico não há premissa",
+              "Projetar com crescimento de 10% ao ano",
+              "Usar os números de outra empresa do setor",
+              "Fazer só o cenário otimista"
+            ],
+            "correta": 0,
+            "explicacao": "Sem dados, as premissas viram chute. O planejamento vem depois do controle."
+          },
+          {
+            "pergunta": "Qual destas é uma premissa bem definida?",
+            "opcoes": [
+              "\"Cenário otimista: +10%\"",
+              "\"As vendas vão melhorar\"",
+              "\"Lucro de R$ 100 mil no ano\"",
+              "\"Saída de clientes de 5% ao mês, média dos últimos 12 meses, acompanhada pelo financeiro\""
+            ],
+            "correta": 3,
+            "explicacao": "Uma boa premissa tem valor, fonte (o histórico) e dono que a acompanha."
+          },
+          {
+            "pergunta": "Comparado ao payback simples, o payback descontado de um investimento costuma ser:",
+            "opcoes": [
+              "Igual",
+              "Menor",
+              "Maior, porque o dinheiro futuro vale menos hoje",
+              "Sempre de 12 meses"
+            ],
+            "correta": 2,
+            "explicacao": "Ao trazer os ganhos futuros a valor presente, cada parcela vale menos, e leva mais tempo para recuperar o investimento: na máquina, de 20 para cerca de 22,4 meses."
+          }
+        ]
+      },
+      {
+        "id": "fechamento-financas",
+        "titulo": "Fechamento: do número à decisão",
+        "resumo": "O que cada escopo financeiro entrega, as três perguntas para todo número e o compromisso de aplicar a oficina num projeto.",
+        "minutos": 5,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "O que cada escopo entrega",
+            "colunas": [
+              "Escopo",
+              "Entrega"
+            ],
+            "linhas": [
+              [
+                "Controle financeiro",
+                "Classificação dos gastos, fluxo de caixa, contas a pagar e a receber e painel"
+              ],
+              [
+                "Custeio e precificação",
+                "Custo e margem por serviço, piso e teto de preço, produtos mais importantes e preço sugerido"
+              ],
+              [
+                "Gerenciamento financeiro",
+                "Indicadores, decisões (o que cortar, priorizar ou reprecificar) e análise da DRE"
+              ],
+              [
+                "Planejamento financeiro",
+                "Premissas, cenários, fluxo de caixa e DRE projetados e acompanhamento do previsto × realizado"
+              ]
+            ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Três perguntas para todo número",
+            "itens": [
+              "Que decisão este número ajuda a tomar?",
+              "Quanto essa decisão vale para a empresa?",
+              "Como vamos saber se deu certo?"
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Onde dá para surpreender o cliente",
+            "texto": "No custeio e precificação, além do custo, mostre quais produtos dão mais margem, o preço ideal de cada um e onde vale empurrar a venda. É o escopo financeiro em que mais dá para entregar além do prometido."
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Seu compromisso",
+            "texto": "Escolha um projeto em andamento ou que vai começar e uma coisa desta oficina para acrescentar: margem por serviço, piso e teto de preço, margem de segurança, prioridade dos gastos ou premissas com dono. Marque a data em que vai mostrar ao cliente."
+          }
+        ],
+        "ferramentas": [
+          "metodos-de-custeio",
+          "markup",
+          "ponto-de-equilibrio",
+          "projecao-financeira-cenarios"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual destas NÃO é uma das três perguntas para todo número?",
+            "opcoes": [
+              "Que decisão este número ajuda a tomar?",
+              "Quanto essa decisão vale para a empresa?",
+              "Como vamos saber se deu certo?",
+              "Quantos gráficos cabem no painel?"
+            ],
+            "correta": 3,
+            "explicacao": "As três perguntas ligam o número à decisão, ao valor e à verificação. Quantidade de gráficos não é critério."
+          },
+          {
+            "pergunta": "Qual entrega é típica do custeio e precificação?",
+            "opcoes": [
+              "Régua de cobrança",
+              "Custo e margem por serviço, com piso e teto de preço",
+              "Cenários de três anos",
+              "Fluxo de caixa diário"
+            ],
+            "correta": 1,
+            "explicacao": "Custeio e precificação calcula custo e margem de cada serviço e define a faixa de preço entre piso e teto."
+          },
+          {
+            "pergunta": "Em qual escopo financeiro a oficina diz ser mais fácil entregar além do prometido?",
+            "opcoes": [
+              "Controle financeiro",
+              "Planejamento financeiro",
+              "Custeio e precificação",
+              "Estudo de viabilidade econômica"
+            ],
+            "correta": 2,
+            "explicacao": "Mostrar os produtos de maior margem, o preço ideal e onde empurrar a venda transforma o custeio em decisão estratégica."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oficina-estoque",
+    "titulo": "Oficina de Escopos: Gestão de Estoque",
+    "subtitulo": "Do estoque à decisão: curva ABC, regra de reposição, endereçamento e indicadores para usar os dados do cliente e decidir.",
+    "publico": "Gerentes de projetos e quem estuda para o PSGP",
+    "duracao": "cerca de 1h30",
+    "escopoId": "gestao-de-estoque",
+    "grupo": "Oficina de Escopos",
+    "responsavel": {
+      "nome": "Thiago Melo",
+      "email": "thiagomelo@produtivajunior.com.br"
+    },
+    "atualizado": "2026-11-30",
+    "fontes": [
+      {
+        "nome": "Oficina de Escopos: Gestão de Estoque (slides, nov/2026)",
+        "url": ""
+      }
+    ],
+    "slides": {
+      "nome": "Slides da Oficina de Escopos: Gestão de Estoque",
+      "arquivo": "materiais/oficina-de-escopos-estoque.pdf",
+      "paginas": 53,
+      "mb": 2.4
+    },
+    "modulos": [
+      {
+        "id": "passo-zero-entender",
+        "titulo": "Abertura e passo zero: entender o estoque",
+        "resumo": "Por que entregar uma decisão e não só a organização, o método em 4 passos e o que levantar com o cliente antes de analisar.",
+        "minutos": 10,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Dois consultores, o mesmo cliente",
+            "colunas": [
+              "Consultor A",
+              "Consultor B"
+            ],
+            "linhas": [
+              [
+                "Entrega a organização",
+                "Entrega a organização e uma decisão"
+              ],
+              [
+                "Itens classificados em A, B e C",
+                "Escolhe o critério da curva ABC que serve ao objetivo do cliente"
+              ],
+              [
+                "Prateleiras identificadas e arrumadas",
+                "Define quando e quanto repor em cada classe"
+              ],
+              [
+                "Planilha ou sistema de estoque no ar",
+                "Mostra quanto dinheiro está parado e o que fazer"
+              ],
+              [
+                "Cliente: “Ficou organizado. E o que eu faço diferente na segunda-feira?”",
+                "Cliente: “Qual item a gente resolve primeiro?”"
+              ]
+            ],
+            "nota": "Ao final da oficina, você sabe escolher o critério da curva ABC que serve ao objetivo do cliente, definir o sistema de revisão (quando e quanto repor, a rotina de contagem e onde guardar) e usar os indicadores para achar a causa e montar o plano de ação."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Do dado à decisão em 4 passos",
+            "itens": [
+              "1. Confiar: posso usar este dado? Teste a base antes de analisar.",
+              "2. Priorizar: o que merece atenção? Curva ABC com o critério certo.",
+              "3. Definir a regra: quando, quanto e onde? Uma regra por tipo de item.",
+              "4. Acompanhar: deu certo? E se não? Indicadores, causa e plano de ação.",
+              "Antes do passo 1, o passo zero: entender o estoque do cliente (estrutura, reposição e armazenagem, cadastro com custo e histórico de saídas, necessidades dos clientes do cliente)."
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cada bloco entra numa fase do projeto",
+            "colunas": [
+              "Fase do escopo",
+              "Bloco da oficina",
+              "O que entra"
+            ],
+            "linhas": [
+              [
+                "Entender",
+                "Passo zero",
+                "Estrutura do estoque; reposição e armazenagem; cadastro e histórico de saídas; necessidades dos clientes do cliente"
+              ],
+              [
+                "Analisar os dados",
+                "Bloco 1 · Priorizar",
+                "Tratamento dos dados; curva ABC e prioridades; custos de armazenagem"
+              ],
+              [
+                "Organizar e controlar",
+                "Bloco 2 · Controlar",
+                "Método de controle; área de materiais; armazenamento (endereçamento)"
+              ],
+              [
+                "Acompanhar e agir",
+                "Bloco 3 · Agir",
+                "Indicadores; processos TO BE; ferramenta e planos de ação"
+              ]
+            ],
+            "nota": "O armazenamento (endereçamento) entra só nos projetos em que o cliente precisa."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Quatro frentes de levantamento",
+            "colunas": [
+              "Frente",
+              "Perguntas ao cliente",
+              "Como levantar",
+              "Decisão que alimenta"
+            ],
+            "linhas": [
+              [
+                "1. Estrutura do estoque",
+                "Quantos locais? Que tipos de item? Quem movimenta e quem autoriza?",
+                "Visita, croqui do espaço e lista de responsáveis",
+                "Onde a regra vale e quem a aplica"
+              ],
+              [
+                "2. Reposição e armazenagem hoje",
+                "Quem pede, quando e como? Como recebe, guarda, separa e registra?",
+                "Acompanhar um pedido de ponta a ponta e mapear o AS IS",
+                "Onde a regra atual falha e que sistema de revisão cabe"
+              ],
+              [
+                "3. Cadastro de itens, com custo e histórico de saídas",
+                "Existe código único? O custo está atualizado? Quantos meses de histórico há?",
+                "Exportar do sistema ou da planilha e aplicar os 5 testes do Bloco 1",
+                "Curva ABC, ponto de pedido e custo de manter"
+              ],
+              [
+                "4. Necessidades dos clientes do cliente",
+                "Que prazo esperam? Que item não pode faltar? O que acontece quando falta?",
+                "Entrevista com vendas ou atendimento e com 2 ou 3 clientes finais",
+                "Criticidade do item e nível de serviço"
+              ]
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Combinado: a contagem inicial não é nossa",
+            "texto": "O saldo vem do sistema ou da planilha do cliente e vale como hipótese até ser testado. Testar é o passo 1 do Bloco 1."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cadastro mínimo para decidir",
+            "colunas": [
+              "Campo",
+              "Para que serve"
+            ],
+            "linhas": [
+              [
+                "Código e descrição únicos",
+                "Evita duplicados na curva ABC"
+              ],
+              [
+                "Unidade de compra e de saída",
+                "Permite converter tudo para uma unidade só"
+              ],
+              [
+                "Custo atual",
+                "Valor em estoque e custo de manter"
+              ],
+              [
+                "Saídas por mês, nos últimos 12 meses",
+                "Consumo médio, pico e sazonalidade"
+              ],
+              [
+                "Fornecedor e prazo real de entrega",
+                "Ponto de pedido e estoque de segurança"
+              ],
+              [
+                "Lote mínimo ou múltiplo de compra",
+                "Lote econômico e teto por validade"
+              ],
+              [
+                "Validade e condição de guarda",
+                "Endereçamento e regra de saída"
+              ],
+              [
+                "Criticidade do item",
+                "Não vem do sistema: preenchemos com o cliente"
+              ]
+            ],
+            "nota": "Faltou um campo? Registre como lacuna, use a melhor estimativa marcada como hipótese e combine com o cliente quem vai preencher."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "O que o cliente do cliente espera",
+            "itens": [
+              "Que item, se faltar, para o atendimento ou a venda?",
+              "Quanto tempo o cliente final aceita esperar?",
+              "Quando falta: perde a venda, substitui ou espera?",
+              "Há sazonalidade, contrato ou meta de disponibilidade?"
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Exemplos de item crítico",
+            "texto": "Clínica: sem reagente, o exame para.\nAtacado: sem o item de maior giro, o cliente compra do concorrente.\nFábrica: sem resina, a linha para e o pedido atrasa.\n\nAs respostas viram a criticidade de cada item, que o Bloco 2 cruza com o valor para definir a regra."
+          }
+        ],
+        "ferramentas": [
+          "gestao-de-estoque",
+          "bpmn"
+        ],
+        "quiz": [
+          {
+            "pergunta": "No passo zero, de onde vem o saldo de estoque usado nas análises?",
+            "opcoes": [
+              "Do sistema ou da planilha do cliente, tratado como hipótese até ser testado",
+              "De uma contagem inicial feita pela equipe da Produtiva",
+              "Da média de saídas dos últimos 12 meses",
+              "Da nota fiscal da última compra de cada item"
+            ],
+            "correta": 0,
+            "explicacao": "Combinado da oficina: a contagem inicial não é nossa. O saldo vem do sistema ou da planilha do cliente e vale como hipótese até passar pelos testes do Bloco 1."
+          },
+          {
+            "pergunta": "Qual campo do cadastro mínimo não vem do sistema e precisa ser preenchido com o cliente?",
+            "opcoes": [
+              "Custo atual",
+              "Saídas por mês nos últimos 12 meses",
+              "Criticidade do item",
+              "Unidade de compra e de saída"
+            ],
+            "correta": 2,
+            "explicacao": "A criticidade depende do que acontece quando o item falta para o cliente do cliente. Ela não está no sistema: é preenchida junto com o cliente."
+          },
+          {
+            "pergunta": "O que o consultor B entrega a mais que o consultor A?",
+            "opcoes": [
+              "Mais prateleiras identificadas",
+              "Um sistema de estoque mais completo",
+              "A contagem geral do estoque feita pela equipe",
+              "Uma decisão: o critério da curva certo, quando e quanto repor em cada classe e o que fazer com o dinheiro parado"
+            ],
+            "correta": 3,
+            "explicacao": "Os dois organizam o estoque, mas só o B responde à pergunta do cliente: o que fazer diferente e por qual item começar."
+          }
+        ]
+      },
+      {
+        "id": "bloco-1-priorizar",
+        "titulo": "Bloco 1 · Priorizar: confiar nos dados e escolher a curva",
+        "resumo": "Os 5 testes antes da curva ABC, o critério que serve ao objetivo do cliente, a decisão de cada classe e quanto custa manter o estoque.",
+        "minutos": 20,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Passo 1 · Confiar: 5 testes antes de montar qualquer curva",
+            "colunas": [
+              "Teste",
+              "O que procurar",
+              "O que fazer"
+            ],
+            "linhas": [
+              [
+                "Duplicados",
+                "Mesmo item com dois nomes: “Resma A4” e “Papel A4 75g”",
+                "Unificar no cadastro e somar o histórico"
+              ],
+              [
+                "Unidade",
+                "Compra em caixa e venda em unidade",
+                "Converter tudo para uma unidade só"
+              ],
+              [
+                "Negativos",
+                "Saída ou estoque negativo, muitas vezes uma devolução de cliente lançada como venda negativa",
+                "Tratar a devolução à parte: se vendeu 100 e o cliente devolveu 10, o item vendeu 90. Confirmar o resto com o cliente"
+              ],
+              [
+                "Período",
+                "Histórico curto ou com um mês atípico",
+                "Usar 12 meses ou tratar o mês fora do padrão"
+              ],
+              [
+                "Custo",
+                "Item sem custo ou com custo de anos atrás",
+                "Atualizar com a última compra"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Passo 2 · Priorizar: os mesmos itens, três rankings",
+            "colunas": [
+              "Loja de ferragens",
+              "Faturamento",
+              "Margem total",
+              "Saídas"
+            ],
+            "linhas": [
+              [
+                "Tinta 18 L",
+                "R$ 18.000 · 1º",
+                "R$ 5.400 · 1º",
+                "60 · 4º"
+              ],
+              [
+                "Cimento 50 kg",
+                "R$ 13.600 · 2º",
+                "R$ 2.400 · 4º",
+                "400 · 3º"
+              ],
+              [
+                "Furadeira",
+                "R$ 9.900 · 3º",
+                "R$ 3.300 · 2º",
+                "30 · 5º"
+              ],
+              [
+                "Luva de raspa",
+                "R$ 6.000 · 4º",
+                "R$ 3.000 · 3º",
+                "500 · 2º"
+              ],
+              [
+                "Parafuso (cento)",
+                "R$ 5.400 · 5º",
+                "R$ 1.800 · 5º",
+                "900 · 1º"
+              ]
+            ],
+            "nota": "Números fictícios. Parafuso: último em reais, primeiro em saídas; para arrumar o balcão e a separação, ele é item A. Furadeira: 3ª em faturamento, última em saídas; protege dinheiro e margem, mas não precisa ficar à mão."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "O objetivo do cliente escolhe o critério",
+            "colunas": [
+              "Objetivo",
+              "Critério da curva",
+              "Pergunta que responde",
+              "Cuidado"
+            ],
+            "linhas": [
+              [
+                "Não perder venda",
+                "Faturamento",
+                "Que itens, se faltarem, mais doem na receita?",
+                "Item caro com pouco lucro engana"
+              ],
+              [
+                "Ganhar mais por item",
+                "Margem total",
+                "Que itens mais deixam lucro?",
+                "Exige custo atualizado"
+              ],
+              [
+                "Arrumar o armazém",
+                "Saídas (quantas vezes sai)",
+                "Que itens são mais movimentados?",
+                "Item barato e muito mexido vira A"
+              ],
+              [
+                "Liberar caixa",
+                "Valor em estoque (custo × quantidade)",
+                "Onde está o dinheiro parado?",
+                "Não mostra se o item vende"
+              ]
+            ],
+            "nota": "Pergunte primeiro o objetivo. Depois escolha a curva."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cada classe pede uma decisão",
+            "colunas": [
+              "Classe",
+              "Peso no critério",
+              "Controle",
+              "Contagem",
+              "Reposição"
+            ],
+            "linhas": [
+              [
+                "A",
+                "Poucos itens, cerca de 80%",
+                "Item a item, com estoque de segurança calculado",
+                "Mensal",
+                "Revisão frequente e pedido acompanhado"
+              ],
+              [
+                "B",
+                "Itens do meio, cerca de 15%",
+                "Regra padrão por grupo de itens",
+                "Trimestral",
+                "Revisão em dia fixo, por exemplo toda semana"
+              ],
+              [
+                "C",
+                "Muitos itens, cerca de 5%",
+                "Regra simples, aceitando mais estoque",
+                "Semestral",
+                "Lote maior e menos pedidos"
+              ]
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Quanto custa manter estoque",
+            "formula": "Custo de manter = valor médio em estoque × taxa anual",
+            "legenda": [
+              "Taxa de exemplo: 24% ao ano = 12% de capital parado (o que o dinheiro renderia) + 8% de armazenagem (espaço, energia, mão de obra) + 4% de perdas (validade, avaria, item que não sai mais)",
+              "Estoque médio de R$ 400.000 × 24% = R$ 96.000 por ano, ou R$ 8.000 por mês, só para manter",
+              "Se o estoque cair 20% (R$ 80.000): R$ 19.200 a menos por ano e R$ 80.000 liberados no caixa"
+            ],
+            "texto": "É o dinheiro que o cliente paga, mesmo sem perceber, só por ter o item guardado. Números e taxa fictícios."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Estoque parado: do número à decisão",
+            "itens": [
+              "1. Liste os itens sem saída há X dias (combine o X com o cliente).",
+              "2. Calcule quantidade × custo: é o capital parado.",
+              "3. Aplique a taxa e veja o custo de manter por ano.",
+              "4. Decida item a item e trave a recompra."
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Situação do item parado e decisão provável",
+            "colunas": [
+              "Situação do item",
+              "Decisão provável"
+            ],
+            "linhas": [
+              [
+                "Sazonal, fora de época",
+                "Guardar só se vende na próxima temporada; senão, liquidar"
+              ],
+              [
+                "Saiu do catálogo",
+                "Liquidar ou devolver ao fornecedor"
+              ],
+              [
+                "Comprado a mais",
+                "Vender em kit ou promoção junto de um item que sai"
+              ],
+              [
+                "Vencido ou estragado",
+                "Dar baixa como perda e descobrir a causa"
+              ]
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício 1 · Atacado Rota Sul: os números do mês",
+            "enunciado": "O cliente quer liberar caixa e arrumar o armazém. Taxa de custo de manter: 24% ao ano. Classe A: até somar 80% do critério (o item que passa de 80% ainda entra). B: até 95%, com a mesma regra. C: o resto. Saídas e estoque em unidades por mês; faturamento e margem em R$. Números fictícios. Em sala, 10 minutos em duplas.",
+            "tabela": {
+              "colunas": [
+                "Item",
+                "Custo",
+                "Preço",
+                "Saídas",
+                "Estoque",
+                "Dias sem saída",
+                "Faturamento",
+                "Margem total"
+              ],
+              "linhas": [
+                [
+                  "Resma de papel A4",
+                  "R$ 22",
+                  "R$ 28",
+                  "1.200",
+                  "1.800",
+                  "0",
+                  "33.600",
+                  "7.200"
+                ],
+                [
+                  "Toner compatível",
+                  "R$ 95",
+                  "R$ 150",
+                  "160",
+                  "200",
+                  "0",
+                  "24.000",
+                  "8.800"
+                ],
+                [
+                  "Copo descartável (cento)",
+                  "R$ 6",
+                  "R$ 8",
+                  "2.600",
+                  "3.000",
+                  "0",
+                  "20.800",
+                  "5.200"
+                ],
+                [
+                  "Detergente 5 L",
+                  "R$ 14",
+                  "R$ 20",
+                  "700",
+                  "900",
+                  "0",
+                  "14.000",
+                  "4.200"
+                ],
+                [
+                  "Cadeira de escritório",
+                  "R$ 280",
+                  "R$ 400",
+                  "40",
+                  "70",
+                  "0",
+                  "16.000",
+                  "4.800"
+                ],
+                [
+                  "Pasta suspensa",
+                  "R$ 1,80",
+                  "R$ 3,50",
+                  "1.000",
+                  "1.500",
+                  "0",
+                  "3.500",
+                  "1.700"
+                ],
+                [
+                  "Quadro branco 120 cm",
+                  "R$ 160",
+                  "R$ 240",
+                  "10",
+                  "40",
+                  "0",
+                  "2.400",
+                  "800"
+                ],
+                [
+                  "Agenda 2025",
+                  "R$ 12",
+                  "R$ 24",
+                  "0",
+                  "600",
+                  "240",
+                  "0",
+                  "0"
+                ],
+                [
+                  "Plastificadora",
+                  "R$ 420",
+                  "R$ 650",
+                  "0",
+                  "12",
+                  "210",
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            "tarefas": [
+              "Faça a curva ABC por faturamento e por margem total. Algum item muda de classe?",
+              "Faça a curva por saídas. Que itens são A aqui e não são A em reais, e o contrário?",
+              "Ache os itens parados (90 dias ou mais sem saída). Calcule o capital parado, o custo de manter por ano e decida o que fazer.",
+              "Para cada objetivo do cliente, qual critério de curva você usaria?"
+            ],
+            "gabarito": "Totais de cada critério: R$ 114.300 de faturamento, R$ 32.700 de margem e 5.710 saídas. Na tabela abaixo, cada célula traz a classe e a participação do item no total do critério.\n\nTarefas 1 e 2 · O que muda: o detergente é B em faturamento e A em margem; a pasta suspensa é B em reais e A em saídas; toner e cadeira são A em reais e C em saídas. Toner e cadeira merecem controle de dinheiro, não posição nobre. A pasta suspensa é o contrário.\n\nTarefa 3 · Parados: agenda 2025, 600 × R$ 12 = R$ 7.200; plastificadora, 12 × R$ 420 = R$ 5.040. Total de R$ 12.240, ou 9,4% do estoque de R$ 130.140. Custo de manter: 24% × R$ 12.240 = R$ 2.937,60 por ano. Decisão: liquidar a agenda pelo custo (R$ 12) já, oferecer a plastificadora em kit e travar a recompra dos dois.\n\nTarefa 4 · Critério: para liberar caixa, valor em estoque (só a resma prende R$ 39.600, 30,4% do total). Para arrumar o armazém, saídas: copo, resma e pasta suspensa vão para a posição mais fácil de pegar. Dois objetivos, duas curvas, duas listas de decisão.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Item",
+                "Faturamento",
+                "Margem total",
+                "Saídas"
+              ],
+              "linhas": [
+                [
+                  "Resma de papel A4",
+                  "A · 29,4%",
+                  "A · 22,0%",
+                  "A · 21,0%"
+                ],
+                [
+                  "Toner compatível",
+                  "A · 21,0%",
+                  "A · 26,9%",
+                  "C · 2,8%"
+                ],
+                [
+                  "Copo descartável (cento)",
+                  "A · 18,2%",
+                  "A · 15,9%",
+                  "A · 45,5%"
+                ],
+                [
+                  "Detergente 5 L",
+                  "B · 12,2%",
+                  "A · 12,8%",
+                  "B · 12,3%"
+                ],
+                [
+                  "Cadeira de escritório",
+                  "A · 14,0%",
+                  "A · 14,7%",
+                  "C · 0,7%"
+                ],
+                [
+                  "Pasta suspensa",
+                  "B · 3,1%",
+                  "B · 5,2%",
+                  "A · 17,5%"
+                ],
+                [
+                  "Quadro branco 120 cm",
+                  "C · 2,1%",
+                  "C · 2,4%",
+                  "C · 0,2%"
+                ],
+                [
+                  "Agenda 2025 e plastificadora",
+                  "C · 0%",
+                  "C · 0%",
+                  "C · 0%"
+                ]
+              ]
+            }
+          }
+        ],
+        "ferramentas": [
+          "curva-abc",
+          "diagrama-de-pareto",
+          "gestao-de-estoque"
+        ],
+        "quiz": [
+          {
+            "pergunta": "O cliente quer arrumar o armazém e acelerar a separação. Qual critério de curva ABC a oficina recomenda?",
+            "opcoes": [
+              "Faturamento",
+              "Margem total",
+              "Valor em estoque",
+              "Saídas (quantas vezes o item sai)"
+            ],
+            "correta": 3,
+            "explicacao": "Para arrumar o armazém, importa quais itens são mais movimentados. Cuidado: item barato e muito mexido vira A nessa curva."
+          },
+          {
+            "pergunta": "Um estoque médio de R$ 400.000, com taxa de custo de manter de 24% ao ano, custa quanto por ano só para ser mantido?",
+            "opcoes": [
+              "R$ 9.600",
+              "R$ 96.000",
+              "R$ 24.000",
+              "R$ 400.000"
+            ],
+            "correta": 1,
+            "explicacao": "Custo de manter = valor médio em estoque × taxa anual = R$ 400.000 × 24% = R$ 96.000 por ano, ou R$ 8.000 por mês."
+          },
+          {
+            "pergunta": "No teste de negativos, o item vendeu 100 e o cliente devolveu 10, lançados como venda negativa. O que fazer?",
+            "opcoes": [
+              "Tratar a devolução à parte: o item vendeu 90, e confirmar o resto com o cliente",
+              "Excluir o item do cadastro",
+              "Considerar que o item vendeu 110",
+              "Ignorar o histórico desse item"
+            ],
+            "correta": 0,
+            "explicacao": "Devolução lançada como venda negativa distorce as saídas. Trate a devolução à parte (o item vendeu 90) e confirme os demais negativos com o cliente."
+          }
+        ]
+      },
+      {
+        "id": "bloco-2-regra-de-reposicao",
+        "titulo": "Bloco 2 · Uma regra para cada tipo de item",
+        "resumo": "A matriz de valor e criticidade, os dois sistemas de revisão e as contas de ponto de pedido, estoque de segurança, lote econômico e estoque máximo.",
+        "minutos": 15,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Valor e criticidade: quatro tipos de item",
+            "colunas": [
+              "Criticidade",
+              "Valor alto",
+              "Valor baixo"
+            ],
+            "linhas": [
+              [
+                "Crítico: se faltar, o atendimento para",
+                "Controle apertado: estoque de segurança calculado, revisão contínua, contagem mensal, validade vigiada",
+                "Segurança generosa: pouco dinheiro, muito risco; dias de cobertura folgados, revisão contínua, contagem trimestral"
+              ],
+              [
+                "Não crítico: a falta se resolve",
+                "Enxuto: manter o mínimo, comprar sob demanda, contagem trimestral",
+                "Regra simples: lote maior, revisão periódica, contagem semestral"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Um estoque, dois sistemas de revisão",
+            "colunas": [
+              "",
+              "Revisão contínua",
+              "Revisão periódica"
+            ],
+            "linhas": [
+              [
+                "Analogia",
+                "A luz de reserva do carro: acende quando o tanque chega num nível",
+                "Ir ao mercado todo sábado: compra o que falta para a semana"
+              ],
+              [
+                "Como funciona",
+                "Acompanha o saldo a cada entrada e saída; quando o saldo chega ao ponto de pedido, faz o pedido; pede sempre a mesma quantidade (o lote)",
+                "Em dia fixo (toda segunda, por exemplo), confere o saldo e pede o que falta para chegar ao estoque máximo; a quantidade muda a cada pedido"
+              ],
+              [
+                "Você define",
+                "Ponto de pedido, estoque de segurança e lote",
+                "Intervalo, estoque máximo e estoque de segurança"
+              ]
+            ],
+            "nota": "Os dois convivem no mesmo estoque: itens A costumam ficar na contínua e os menos importantes, na periódica. O ponto de pedido só existe na contínua; na periódica, é o calendário que dispara o pedido."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Revisão contínua: o ponto de pedido",
+            "formula": "Ponto de pedido = consumo por dia × prazo de entrega + estoque de segurança",
+            "legenda": [
+              "Gaze estéril (pacote) de uma clínica: 40 pacotes por dia × 5 dias de entrega = 200 consumidos no prazo",
+              "200 + 100 de estoque de segurança = 300: quando o saldo chegar a 300, faça o pedido"
+            ],
+            "texto": "Números fictícios. O ponto de pedido vale só para a revisão contínua."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Estoque de segurança: um jeito simples de calcular",
+            "formula": "Segurança = (maior consumo por dia − consumo médio) × prazo de entrega",
+            "legenda": [
+              "Gaze: (60 − 40) × 5 dias = 100",
+              "Recalcule quando mudar o prazo do fornecedor, o consumo (novo serviço, nova temporada) ou a criticidade do item",
+              "Em item crítico, some uma folga de dias combinada com o cliente; em item simples, aceite uma folga menor"
+            ],
+            "texto": "É o atalho prático da oficina, que usa o pico de consumo. O treinamento de Gestão de Estoque mostra a versão estatística, ES = z × σ × √TR, que parte do desvio-padrão do consumo e do nível de serviço; as duas protegem contra o consumo acima da média durante a reposição. Na revisão contínua, o colchão cobre o prazo de entrega; na periódica, cobre o intervalo entre revisões mais o prazo, por isso é maior."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Quanto pedir: o lote econômico de compra",
+            "formula": "LEC = √(2 × D × S ÷ H)",
+            "legenda": [
+              "D = consumo por ano; S = custo de fazer um pedido; H = custo de manter 1 unidade por ano",
+              "D = 3.600, S = R$ 50, H = R$ 1: √(2 × 3.600 × 50 ÷ 1) = √360.000 = 600 unidades",
+              "No lote econômico os dois custos se igualam: 6 pedidos × R$ 50 = R$ 300 de pedir; estoque médio de 300 × R$ 1 = R$ 300 de manter"
+            ],
+            "texto": "Pedir pouco, muitas vezes, sobe o custo de pedir; pedir muito, de vez em quando, sobe o custo de manter estoque. Na revisão contínua, o LEC é a quantidade fixa de cada pedido. Na periódica, ajuda a escolher o intervalo: 3.600 ÷ 600 = 6 pedidos por ano, um a cada 2 meses. Quem fabrica o item usa o LEP (lote de produção): a mesma conta, trocando o custo de pedido pelo custo de preparar a máquina. Números fictícios."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Quanto pedir na revisão periódica",
+            "formula": "Máximo = consumo por dia × (dias entre revisões + prazo de entrega) + segurança",
+            "legenda": [
+              "Pedido = máximo − saldo",
+              "Exemplo: 10 × (7 + 3) + 20 = 120. Com 45 no estoque, pede 75"
+            ],
+            "texto": "Números fictícios."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Quem usa o quê, em cada sistema",
+            "colunas": [
+              "Parâmetro",
+              "Revisão contínua",
+              "Revisão periódica"
+            ],
+            "linhas": [
+              [
+                "Ponto de pedido",
+                "Sim: é ele que dispara o pedido",
+                "Não existe"
+              ],
+              [
+                "Quando pedir",
+                "O saldo chegou ao ponto de pedido",
+                "Chegou o dia da revisão"
+              ],
+              [
+                "Quanto pedir",
+                "Quantidade fixa: LEC (compra) ou LEP (fabricação)",
+                "Quantidade variável: máximo − saldo"
+              ],
+              [
+                "Estoque de segurança",
+                "Cobre o prazo de entrega",
+                "Cobre o intervalo entre revisões mais o prazo"
+              ],
+              [
+                "Exige",
+                "Saldo confiável todo dia (acuracidade alta)",
+                "Revisão feita no dia combinado e entrega regular do fornecedor"
+              ]
+            ],
+            "nota": "Se o cliente não consegue manter o saldo correto, o ponto de pedido não funciona. Comece pela revisão periódica e pela rotina de contagem."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Vantagens e desvantagens de cada sistema",
+            "colunas": [
+              "",
+              "Revisão contínua",
+              "Revisão periódica"
+            ],
+            "linhas": [
+              [
+                "Vantagens",
+                "Reage na hora à mudança de consumo. Segurança menor, porque cobre só o prazo",
+                "Rotina simples, em dia fixo. Junta vários itens no mesmo pedido (frete e negociação)"
+              ],
+              [
+                "Desvantagens",
+                "Exige saldo correto todo dia. Pedidos em datas variadas, difíceis de juntar",
+                "Segurança maior (intervalo mais prazo). Pode faltar entre uma revisão e outra"
+              ],
+              [
+                "Usada normalmente em",
+                "Itens A, de alto valor ou críticos",
+                "Itens menos importantes: B e C, de menor valor e menos críticos"
+              ]
+            ]
+          }
+        ],
+        "ferramentas": [
+          "estoque-de-seguranca-e-ponto-de-pedido",
+          "lote-economico",
+          "curva-abc"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Na revisão periódica, o que dispara o pedido?",
+            "opcoes": [
+              "O saldo chegar ao ponto de pedido",
+              "O dia combinado da revisão",
+              "O saldo zerar o estoque de segurança",
+              "O aviso do fornecedor de que há mercadoria"
+            ],
+            "correta": 1,
+            "explicacao": "Na periódica, é o calendário que dispara o pedido, e pede-se o que falta para chegar ao máximo. O ponto de pedido só existe na revisão contínua."
+          },
+          {
+            "pergunta": "A gaze de uma clínica tem consumo médio de 40 pacotes por dia, pico de 60 e prazo de entrega de 5 dias. Pelo método da oficina, qual é o ponto de pedido?",
+            "opcoes": [
+              "200 pacotes",
+              "100 pacotes",
+              "260 pacotes",
+              "300 pacotes"
+            ],
+            "correta": 3,
+            "explicacao": "Segurança = (60 − 40) × 5 = 100. Ponto de pedido = 40 × 5 + 100 = 300 pacotes."
+          },
+          {
+            "pergunta": "Um item de valor baixo, mas crítico (se faltar, o atendimento para), cai em qual tipo da matriz de valor e criticidade?",
+            "opcoes": [
+              "Controle apertado",
+              "Enxuto",
+              "Segurança generosa",
+              "Regra simples"
+            ],
+            "correta": 2,
+            "explicacao": "Pouco dinheiro, muito risco: dias de cobertura folgados, revisão contínua e contagem trimestral."
+          }
+        ]
+      },
+      {
+        "id": "bloco-2-validade-contagem-enderecamento",
+        "titulo": "Bloco 2 · Validade, contagem e endereçamento",
+        "resumo": "Quanto se pode ter de um item que vence, como desenhar a contagem cíclica e onde guardar cada item, com o exercício da Clínica Aurora.",
+        "minutos": 15,
+        "blocos": [
+          {
+            "tipo": "lista",
+            "titulo": "Item que vence: quanto posso ter, no máximo?",
+            "itens": [
+              "1. Quantos dias o item ainda vive? O anestésico tópico chega com 45 dias de validade pela frente.",
+              "2. Quanto a clínica usa nesse tempo? 3 frascos por dia × 45 dias = 135 frascos. Esse é o teto.",
+              "3. Compare com o lote de compra: o fornecedor só vende caixa com 200, que passa do teto em 65 frascos. Esses 65 vão vencer.",
+              "4. Decida com o cliente: pedir caixa menor, parcelar a entrega ou aceitar a perda sabendo o custo."
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Teto por validade",
+            "formula": "Teto = consumo por dia × dias de validade que restam na chegada",
+            "legenda": [
+              "Anestésico tópico: 3 × 45 = 135 frascos",
+              "O ponto de pedido diz quando pedir. O teto diz quanto pode ter"
+            ],
+            "texto": "Na prateleira, o que vence primeiro sai primeiro. Se vencer, dê baixa e registre a causa. Números fictícios."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Rotina de contagem: mais vezes o que importa",
+            "colunas": [
+              "",
+              "Inventário geral",
+              "Inventário cíclico"
+            ],
+            "linhas": [
+              [
+                "Frequência",
+                "Uma ou duas vezes por ano",
+                "A mensal, B trimestral, C semestral"
+              ],
+              [
+                "Operação",
+                "Para o estoque por horas ou dias",
+                "Continua funcionando"
+              ],
+              [
+                "Resultado",
+                "Foto do saldo naquele dia",
+                "Mostra onde e por que o saldo erra"
+              ]
+            ]
+          },
+          {
+            "tipo": "formula",
+            "titulo": "A conta do inventário cíclico",
+            "formula": "Contagens por ano = itens A × 12 + itens B × 4 + itens C × 2",
+            "legenda": [
+              "600 itens (60 A, 120 B e 420 C): 60 × 12 + 120 × 4 + 420 × 2 = 2.040 contagens por ano, cerca de 8 por dia útil",
+              "Divergiu? Ache a causa: entrada sem registro, saída sem requisição, unidade errada ou item no endereço errado"
+            ],
+            "texto": "Nosso papel é desenhar a rotina de inventário do cliente (quais itens, com que frequência, quem conta, como registrar a divergência) e treinar a equipe. Quem conta é o cliente. Números fictícios."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Endereçamento: onde fica cada item",
+            "colunas": [
+              "Critério",
+              "Regra",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Saídas",
+                "Quanto mais sai, mais perto da porta e na altura da cintura",
+                "Item A em saídas"
+              ],
+              [
+                "Peso e tamanho",
+                "Pesado embaixo, leve em cima",
+                "Galão no chão"
+              ],
+              [
+                "Segurança",
+                "Inflamável, frio ou controlado em local próprio",
+                "Geladeira, armário trancado"
+              ],
+              [
+                "Validade",
+                "O que vence primeiro fica na frente",
+                "Lotes do mesmo item"
+              ],
+              [
+                "Afinidade",
+                "Itens usados juntos ficam juntos",
+                "Kit de curativo"
+              ]
+            ],
+            "nota": "Código do endereço: A-03-2-B é a rua A, módulo 03, nível 2, posição B. Um endereço para cada item. O endereçamento entra só nos projetos em que o cliente precisa."
+          },
+          {
+            "tipo": "texto",
+            "titulo": "O almoxarifado em duas vistas",
+            "texto": "Vista de cima: a rua A, perto da porta de saída, guarda os itens A em saídas; depois vêm a rua B (itens B) e a rua C (itens C). Quanto mais perto da porta, menos caminhada para o que sai todo dia.\n\nVista lateral de uma estante: no nível 3, os itens leves e de pouca saída (formulários); no nível 2, a zona de ouro, na altura da cintura (gaze, seringa, esparadrapo); no nível 1, os pesados (soro e água destilada).\n\nA curva ABC por saídas, do Bloco 1, vira o mapa do armazém."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício 2 · Clínica Aurora: o almoxarifado",
+            "enunciado": "Considere valor alto o item com custo acima de R$ 100. Crítico: se faltar, o atendimento para e não há substituto. A estante tem 3 níveis: alto, cintura e chão, e há uma porta de entrada. Consumo e pico em unidades por dia. Números fictícios. Em sala, 10 minutos em duplas.",
+            "tabela": {
+              "colunas": [
+                "Item",
+                "Custo",
+                "Consumo médio/dia",
+                "Pico/dia",
+                "Prazo",
+                "Situação"
+              ],
+              "linhas": [
+                [
+                  "Luva de procedimento (caixa)",
+                  "R$ 32",
+                  "12",
+                  "18",
+                  "4 dias",
+                  "Sem luva, o atendimento para"
+                ],
+                [
+                  "Reagente de glicose (kit)",
+                  "R$ 480",
+                  "2",
+                  "3",
+                  "7 dias",
+                  "Sem reagente, o exame para. Geladeira. Chega com 60 dias de validade"
+                ],
+                [
+                  "Álcool 70% (galão de 5 L)",
+                  "R$ 55",
+                  "1",
+                  "2",
+                  "3 dias",
+                  "Inflamável e pesado. Tem substituto (álcool em gel)"
+                ],
+                [
+                  "Papel para laudos (resma)",
+                  "R$ 28",
+                  "0,5",
+                  "1",
+                  "5 dias",
+                  "A falta se resolve comprando na papelaria"
+                ],
+                [
+                  "Tensiômetro digital reserva",
+                  "R$ 320",
+                  "Raro",
+                  "Raro",
+                  "10 dias",
+                  "Um de reserva; o que está em uso pode ser substituído por ele"
+                ]
+              ]
+            },
+            "tarefas": [
+              "Classifique os 5 itens na matriz de valor e criticidade: valor alto ou baixo, crítico ou não. Em qual dos quatro tipos cada um cai?",
+              "Calcule o estoque de segurança e o ponto de pedido da luva e do reagente. No reagente, calcule também o máximo pela validade.",
+              "Para cada item, escolha o sistema de revisão (contínua ou periódica) e a frequência de contagem. Só quem fica na contínua tem ponto de pedido.",
+              "Endereçamento: em que nível da estante fica cada item, e por quê? Leia a coluna Situação."
+            ],
+            "gabarito": "Tipo e regra de cada item: tabela abaixo. Cuidado com o álcool: parece essencial, mas tem substituto; a pergunta de criticidade é sobre a falta, não sobre o uso. Tensiômetro: dinheiro parado em item que quase não sai; manter um só e repor quando for usado. Só os itens em revisão contínua têm ponto de pedido; álcool e papel usam o máximo da revisão periódica.\n\nLuva: segurança (18 − 12) × 4 = 24; ponto de pedido 12 × 4 + 24 = 72 caixas.\nReagente de glicose: segurança (3 − 2) × 7 = 7; ponto de pedido 2 × 7 + 7 = 21 kits; máximo pela validade 2 × 60 = 120 kits.\n\nOnde fica cada item: luva no nível 2, perto da porta (maior saída e leve); reagente em geladeira própria, com o vencimento mais próximo na frente (precisa de frio e tem validade); álcool no nível 1, em armário de inflamáveis (pesado e inflamável); papel no nível 3 (leve e de pouca saída); tensiômetro no nível 3, em armário fechado (valor alto e pouca saída).",
+            "gabaritoTabela": {
+              "colunas": [
+                "Item",
+                "Valor",
+                "Crítico",
+                "Tipo",
+                "Revisão",
+                "Contagem"
+              ],
+              "linhas": [
+                [
+                  "Reagente de glicose",
+                  "Alto",
+                  "Sim",
+                  "Controle apertado",
+                  "Contínua",
+                  "Mensal"
+                ],
+                [
+                  "Luva de procedimento",
+                  "Baixo",
+                  "Sim",
+                  "Segurança generosa",
+                  "Contínua",
+                  "Trimestral"
+                ],
+                [
+                  "Álcool 70%",
+                  "Baixo",
+                  "Não",
+                  "Regra simples",
+                  "Periódica",
+                  "Semestral"
+                ],
+                [
+                  "Papel para laudos",
+                  "Baixo",
+                  "Não",
+                  "Regra simples",
+                  "Periódica",
+                  "Semestral"
+                ],
+                [
+                  "Tensiômetro reserva",
+                  "Alto",
+                  "Não",
+                  "Enxuto",
+                  "Sob demanda",
+                  "Trimestral"
+                ]
+              ]
+            }
+          }
+        ],
+        "ferramentas": [
+          "estoque-de-seguranca-e-ponto-de-pedido",
+          "curva-abc",
+          "5s"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um anestésico chega com 45 dias de validade e a clínica usa 3 frascos por dia. O fornecedor só vende caixa com 200. O que a conta mostra?",
+            "opcoes": [
+              "O teto é 135 frascos e a caixa passa dele em 65, que vão vencer",
+              "A caixa de 200 cabe no teto, sem perda",
+              "O teto é de 200 frascos, o tamanho da caixa",
+              "Basta aumentar o estoque de segurança"
+            ],
+            "correta": 0,
+            "explicacao": "Teto = 3 frascos por dia × 45 dias = 135. A caixa de 200 passa do teto em 65 frascos: pedir caixa menor, parcelar a entrega ou aceitar a perda sabendo o custo."
+          },
+          {
+            "pergunta": "No inventário cíclico apresentado na oficina, com que frequência se contam os itens A, B e C?",
+            "opcoes": [
+              "A semestral, B trimestral, C mensal",
+              "Todos uma vez por ano",
+              "A mensal, B trimestral, C semestral",
+              "A semanal, B mensal, C anual"
+            ],
+            "correta": 2,
+            "explicacao": "O cíclico conta mais vezes o que importa: A todo mês, B a cada trimestre e C a cada semestre, sem parar a operação."
+          },
+          {
+            "pergunta": "Pelo critério de saídas do endereçamento, onde deve ficar o item que mais sai?",
+            "opcoes": [
+              "No nível mais alto, longe da porta",
+              "No chão, no fundo do almoxarifado",
+              "Sempre em armário trancado",
+              "Perto da porta e na altura da cintura"
+            ],
+            "correta": 3,
+            "explicacao": "Quanto mais sai, mais perto da porta e na altura da cintura, a zona de ouro: menos caminhada para o que sai todo dia."
+          }
+        ]
+      },
+      {
+        "id": "bloco-3-agir",
+        "titulo": "Bloco 3 · Ler os números e agir",
+        "resumo": "Que decisão cada indicador apoia, como achar a causa quando ele piora, como ler os números juntos e como o achado vira plano de ação.",
+        "minutos": 20,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Por item, pelo estoque todo ou os dois",
+            "colunas": [
+              "Visão",
+              "Para que serve",
+              "Parâmetros e indicadores"
+            ],
+            "linhas": [
+              [
+                "Só por item",
+                "Decide o que fazer com cada item",
+                "Ponto de pedido, estoque de segurança, lote (LEC ou LEP), teto por validade, tipo na matriz de valor e criticidade, endereço"
+              ],
+              [
+                "Só o estoque todo",
+                "Mostra o tamanho do estoque",
+                "Valor total em estoque, custo anual de manter, ocupação do espaço, plano de contagem cíclica (contagens por dia)"
+              ],
+              [
+                "Os dois",
+                "Um número geral e um por item",
+                "Acuracidade, giro, cobertura, ruptura, estoque parado, curva ABC (ranking do todo, classe de cada item)"
+              ]
+            ],
+            "nota": "Leia sempre os dois: o número geral mostra o tamanho do problema, o número por item mostra onde agir. Uma ruptura geral de 9% pode esconder três itens A que faltam todo mês."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cinco indicadores, cada um para uma decisão",
+            "colunas": [
+              "Indicador",
+              "Como calcular",
+              "Pergunta e decisão",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Acuracidade",
+                "Itens que batem ÷ itens contados × 100",
+                "Posso confiar no saldo? Se não, corrigir antes de decidir",
+                "34 de 40 = 85%"
+              ],
+              [
+                "Giro",
+                "Custo das saídas no ano ÷ estoque médio",
+                "Quantas vezes o estoque se renova? Define o tamanho dos lotes e do estoque",
+                "R$ 960.000 ÷ R$ 160.000 = 6"
+              ],
+              [
+                "Cobertura",
+                "Estoque ÷ consumo por dia (ou 365 ÷ giro)",
+                "Para quantos dias tenho item? Decide o que repor agora e o que segurar",
+                "365 ÷ 6 = cerca de 61 dias"
+              ],
+              [
+                "Ruptura",
+                "Pedidos não atendidos por falta ÷ pedidos × 100",
+                "Com que frequência falta? Decide onde subir o estoque de segurança",
+                "14 de 200 = 7%"
+              ],
+              [
+                "Estoque parado",
+                "Valor dos itens sem saída há X dias ÷ valor total",
+                "Quanto dinheiro está dormindo? Decide o que liquidar e o que parar de comprar",
+                "R$ 18.000 ÷ R$ 240.000 = 7,5%"
+              ]
+            ],
+            "nota": "Números fictícios. Aqui o giro usa o custo das saídas, na mesma base (custo) do estoque médio."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Número ruim: causa, dado e primeira ação",
+            "colunas": [
+              "Indicador",
+              "Causa provável",
+              "Dado que confirma",
+              "Primeira ação"
+            ],
+            "linhas": [
+              [
+                "Acuracidade baixa",
+                "Entrada ou saída sem registro, unidade errada, item no endereço errado",
+                "Divergências da contagem, agrupadas por motivo",
+                "Contagem cíclica dos itens A e regra “sem requisição, sem saída”"
+              ],
+              [
+                "Giro baixo",
+                "Lote grande demais, previsão otimista, item que não sai mais",
+                "Lote médio de compra contra consumo; lista de itens sem saída",
+                "Rever lote e segurança por classe; liquidar o que não sai"
+              ],
+              [
+                "Ruptura alta",
+                "Ponto de pedido desatualizado, consumo maior, fornecedor atrasando",
+                "Prazo real de entrega contra o prazo usado no cálculo",
+                "Recalcular o ponto de pedido e alertar quando a cobertura ficar menor que o prazo"
+              ],
+              [
+                "Parado alto",
+                "Compra sem demanda, sobra de sazonal, item descontinuado",
+                "Data da última saída e da última compra de cada item",
+                "Liquidar, devolver ou doar; travar a recompra"
+              ]
+            ],
+            "nota": "A causa é uma hipótese: confirme nos dados e com quem trabalha no estoque antes de agir."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Um indicador sozinho engana",
+            "colunas": [
+              "Combinação",
+              "Leitura",
+              "Decisão"
+            ],
+            "linhas": [
+              [
+                "Acuracidade baixa, com qualquer outro",
+                "Os outros números não são confiáveis",
+                "Corrigir o saldo dos itens A antes de decidir"
+              ],
+              [
+                "Giro baixo e ruptura baixa",
+                "Estoque grande demais",
+                "Reduzir segurança e lote; liberar caixa"
+              ],
+              [
+                "Giro baixo e ruptura alta",
+                "Tem o que não precisa e falta o que precisa",
+                "Rever a curva ABC e a regra de cada tipo de item"
+              ],
+              [
+                "Giro alto e ruptura alta",
+                "Estoque curto ou fornecedor mais lento",
+                "Subir segurança e ponto de pedido; negociar prazo"
+              ]
+            ],
+            "nota": "Primeiro a acuracidade. Depois, o resto."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Do número ao plano de ação",
+            "colunas": [
+              "Campo do plano",
+              "Exemplo: papel térmico (rolo) em uma loja"
+            ],
+            "linhas": [
+              [
+                "Problema",
+                "Ruptura de 12% no papel térmico"
+              ],
+              [
+                "Causa provável",
+                "O prazo do fornecedor subiu de 5 para 12 dias e o ponto de pedido continuou em 140"
+              ],
+              [
+                "Ação",
+                "Recalcular: segurança (28 − 20) × 12 = 96; ponto de pedido 20 × 12 + 96 = 336"
+              ],
+              [
+                "Quem e quando",
+                "Almoxarife, em 15 dias"
+              ],
+              [
+                "Como saber se deu certo",
+                "Ruptura abaixo de 3% em 60 dias"
+              ]
+            ],
+            "nota": "Números fictícios: consumo médio de 20 rolos por dia e pico de 28. Com o prazo antigo de 5 dias, a mesma conta dava 20 × 5 + (28 − 20) × 5 = 140."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "O painel que entregamos: quatro listas",
+            "itens": [
+              "1. Repor agora: itens A com cobertura menor que o prazo de entrega.",
+              "2. Excesso: cobertura acima do teto combinado, com o valor em reais.",
+              "3. Parados: sem saída há X dias, com valor e custo de manter.",
+              "4. Divergências: itens contados que não bateram, com a causa registrada."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Cada lista tem dono e frequência",
+            "texto": "Repor agora, todo dia; excesso e parados, toda semana. Cada indicador leva meta, cor e ação sugerida ao lado do número. Um número só vale se muda uma decisão."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício 3 · Fábrica Plasforte: o estoque",
+            "enunciado": "Combinado com o cliente: cobertura máxima de 45 dias. Há risco quando a cobertura é menor que o prazo. Taxa de custo de manter: 24% ao ano. Indicadores do mês: acuracidade de 82%, giro de 4,0 por ano, ruptura de 9% e estoque parado de 14% do valor. Números fictícios. Em sala, 10 minutos em duplas.",
+            "tabela": {
+              "colunas": [
+                "Item",
+                "Estoque",
+                "Saída/dia",
+                "Prazo",
+                "Tipo"
+              ],
+              "linhas": [
+                [
+                  "Resina PP (kg)",
+                  "18.000",
+                  "2.500",
+                  "10 dias",
+                  "Insumo"
+                ],
+                [
+                  "Filme PE (kg)",
+                  "3.000",
+                  "500",
+                  "12 dias",
+                  "Insumo"
+                ],
+                [
+                  "Tinta flexográfica (kg)",
+                  "2.400",
+                  "30",
+                  "15 dias",
+                  "Insumo"
+                ],
+                [
+                  "Caixa de papelão (un)",
+                  "12.000",
+                  "400",
+                  "5 dias",
+                  "Insumo"
+                ],
+                [
+                  "Sacola 30×40 (milheiro)",
+                  "420",
+                  "12",
+                  "5 dias",
+                  "Produto acabado"
+                ],
+                [
+                  "Sacola modelo antigo (milheiro)",
+                  "300",
+                  "0",
+                  "—",
+                  "Produto acabado, R$ 90 o milheiro, sem saída há 150 dias"
+                ]
+              ]
+            },
+            "tarefas": [
+              "Calcule a cobertura em dias de cada item (estoque ÷ saída por dia). Quem está em risco, quem está em excesso e qual é o parado? Quanto custa manter o parado por ano?",
+              "Leia os quatro indicadores juntos: qual é o diagnóstico em uma frase e qual indicador atacar primeiro?",
+              "Monte o plano de ação do item de maior risco: problema, causa provável, ação e como saber se deu certo."
+            ],
+            "gabarito": "Cobertura de cada item: tabela abaixo. Custo de manter o parado: 24% × R$ 27.000 = R$ 6.480 por ano. O contraste: falta resina e filme, mas sobram 80 dias de tinta. O dinheiro está no item errado.\n\nDiagnóstico: o giro de 4,0 equivale a cerca de 91 dias de cobertura (365 ÷ 4). Há muito estoque, mas com ruptura de 9%: o dinheiro está nos itens errados e o saldo do sistema não é confiável (acuracidade de 82%). Atacar primeiro a acuracidade, começando por resina e filme; depois recalcular os pontos de pedido e, por último, liquidar os parados.\n\nPlano para o filme PE, o item de maior risco:\n• Problema: cobertura de 6 dias para um prazo de 12.\n• Causa provável: ponto de pedido que não acompanha o prazo do fornecedor, e saldo possivelmente errado.\n• Ação: contar o filme hoje, recalcular segurança e ponto de pedido com o prazo de 12 dias e criar alerta para cobertura menor que o prazo.\n• Como saber se deu certo: ruptura abaixo de 3% em 60 dias.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Item",
+                "Cobertura",
+                "Prazo",
+                "Leitura"
+              ],
+              "linhas": [
+                [
+                  "Resina PP",
+                  "7,2 dias",
+                  "10 dias",
+                  "Risco: faltam cerca de 2,8 dias"
+                ],
+                [
+                  "Filme PE",
+                  "6,0 dias",
+                  "12 dias",
+                  "Risco: faltam cerca de 6 dias"
+                ],
+                [
+                  "Tinta flexográfica",
+                  "80 dias",
+                  "15 dias",
+                  "Excesso: 80 dias, acima do teto de 45"
+                ],
+                [
+                  "Caixa de papelão",
+                  "30 dias",
+                  "5 dias",
+                  "Dentro da faixa"
+                ],
+                [
+                  "Sacola 30×40",
+                  "35 dias",
+                  "5 dias",
+                  "Dentro da faixa"
+                ],
+                [
+                  "Sacola modelo antigo",
+                  "Sem saída",
+                  "—",
+                  "Parado: 300 × R$ 90 = R$ 27.000"
+                ]
+              ]
+            }
+          }
+        ],
+        "ferramentas": [
+          "banco-de-indicadores",
+          "dashboard-looker-studio",
+          "plano-de-acao-5w2h",
+          "estoque-de-seguranca-e-ponto-de-pedido"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um estoque tem giro baixo e ruptura alta. Qual é a leitura da oficina?",
+            "opcoes": [
+              "Estoque grande demais: reduzir segurança e lote",
+              "Tem o que não precisa e falta o que precisa: rever a curva ABC e a regra de cada tipo de item",
+              "Estoque curto ou fornecedor mais lento: subir a segurança",
+              "Está tudo certo: basta acompanhar"
+            ],
+            "correta": 1,
+            "explicacao": "Giro baixo mostra estoque demais; ruptura alta mostra que falta item. Juntos, indicam dinheiro nos itens errados: rever a curva e a regra de cada tipo de item."
+          },
+          {
+            "pergunta": "Qual indicador se lê primeiro, antes de qualquer outro?",
+            "opcoes": [
+              "Giro",
+              "Ruptura",
+              "Estoque parado",
+              "Acuracidade"
+            ],
+            "correta": 3,
+            "explicacao": "Com acuracidade baixa, os outros números não são confiáveis. Corrija o saldo dos itens A antes de decidir."
+          },
+          {
+            "pergunta": "O custo das saídas no ano foi de R$ 960.000 e o estoque médio, de R$ 160.000. Quais são o giro e a cobertura aproximada?",
+            "opcoes": [
+              "Giro de 6 e cobertura de cerca de 61 dias",
+              "Giro de 0,17 e cobertura de 6 dias",
+              "Giro de 6 e cobertura de 6 dias",
+              "Giro de 16 e cobertura de cerca de 23 dias"
+            ],
+            "correta": 0,
+            "explicacao": "Giro = R$ 960.000 ÷ R$ 160.000 = 6. Cobertura = 365 ÷ 6 ≈ 61 dias."
+          }
+        ]
+      },
+      {
+        "id": "fechamento",
+        "titulo": "Fechamento: as 3 perguntas e o seu compromisso",
+        "resumo": "As três perguntas que todo projeto de estoque precisa responder, o que cada bloco entrega para o seguinte e o compromisso para o seu projeto.",
+        "minutos": 5,
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "3 perguntas para todo projeto de estoque",
+            "colunas": [
+              "Pergunta",
+              "Passos da oficina"
+            ],
+            "linhas": [
+              [
+                "1. Que decisão este número ajuda a tomar?",
+                "Confiar e priorizar (Bloco 1)"
+              ],
+              [
+                "2. Que regra vale para cada tipo de item, e quem a aplica?",
+                "Definir a regra (Bloco 2)"
+              ],
+              [
+                "3. Como vamos conferir se deu certo, e o que fazemos se piorar?",
+                "Acompanhar (Bloco 3)"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "O que cada bloco entrega para o seguinte",
+            "colunas": [
+              "Bloco",
+              "Entrega",
+              "O próximo bloco usa para"
+            ],
+            "linhas": [
+              [
+                "Bloco 1 · Priorizar",
+                "Dados testados; curva ABC com critério e decisão por classe; capital parado e custo de manter",
+                "Definir quando e quanto repor em cada classe, escolher a frequência de contagem e decidir onde cada item fica"
+              ],
+              [
+                "Bloco 2 · Controlar",
+                "Regra por tipo de item e sistema de revisão; ponto de pedido, segurança e lote; contagem por classe e mapa de endereços",
+                "Medir acuracidade, giro, cobertura e ruptura, ler os indicadores juntos e montar o plano de ação"
+              ]
+            ],
+            "nota": "Sem prioridade, a regra de reposição vira a mesma para todos os itens. Regra sem indicador não se corrige."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Seu compromisso de ação",
+            "itens": [
+              "Em qual projeto? Um cliente e um escopo em andamento ou que vai começar.",
+              "O que vou acrescentar? Um item de hoje: critério da curva, ponto de pedido, contagem por classe, lista de parados.",
+              "Quando mostro ao cliente? Uma data, não “em breve”."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Regra do compromisso",
+            "texto": "Escolha uma coisa pequena. Um compromisso que cabe na semana se cumpre. Depois, conte para a sua dupla."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Entender o estoque abre o projeto. Decidir é o que o cliente leva."
+          }
+        ],
+        "ferramentas": [
+          "gestao-de-estoque",
+          "curva-abc",
+          "banco-de-indicadores"
+        ],
+        "quiz": [
+          {
+            "pergunta": "Qual destas é uma das 3 perguntas que, segundo a oficina, todo projeto de estoque precisa responder?",
+            "opcoes": [
+              "Quantas prateleiras novas o cliente vai comprar?",
+              "Qual sistema de estoque é o mais barato?",
+              "Quantos consultores vão ao inventário?",
+              "Que decisão este número ajuda a tomar?"
+            ],
+            "correta": 3,
+            "explicacao": "As três perguntas são: que decisão este número ajuda a tomar; que regra vale para cada tipo de item, e quem a aplica; e como vamos conferir se deu certo, e o que fazemos se piorar."
+          },
+          {
+            "pergunta": "O que o Bloco 1 entrega para o Bloco 2 usar?",
+            "opcoes": [
+              "Dados testados, curva ABC com critério e decisão por classe, e o capital parado com o custo de manter",
+              "O plano de ação dos indicadores",
+              "O mapa de endereços do almoxarifado",
+              "O ponto de pedido de cada item"
+            ],
+            "correta": 0,
+            "explicacao": "Com a prioridade pronta, o Bloco 2 define quando e quanto repor em cada classe, a frequência de contagem e onde cada item fica. Sem prioridade, a regra vira a mesma para todos os itens."
+          },
+          {
+            "pergunta": "Que compromisso a oficina pede de cada participante?",
+            "opcoes": [
+              "Refazer o escopo inteiro do projeto atual",
+              "Escolher uma coisa pequena da oficina, aplicar num projeto e mostrar ao cliente numa data definida",
+              "Fazer o inventário geral do cliente",
+              "Trocar o sistema de estoque do cliente"
+            ],
+            "correta": 1,
+            "explicacao": "Uma coisa pequena, num projeto real, com data para mostrar ao cliente: um compromisso que cabe na semana se cumpre."
+          }
+        ]
+      }
+    ]
   }
 ]

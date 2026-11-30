@@ -2642,10 +2642,7 @@
                 <div data-bloco-tabela style="background:#fff;border:1px solid #E7EEF1;border-radius:14px;padding:18px 20px">
                   <sc-if value="{{ b.hasTitulo }}" hint-placeholder-val="{{ true }}"><h3 style="font-size:16.5px;font-weight:600;color:#163B45;font-family:'Schibsted Grotesk';margin-bottom:10px">{{ b.titulo }}</h3></sc-if>
                   <div style="overflow-x:auto">
-                    <table style="width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45">
-                      <thead><tr><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><th style="text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</th></sc-for></tr></thead>
-                      <tbody><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><tr><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><td style="vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</td></sc-for></tr></sc-for></tbody>
-                    </table>
+                    <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
                   </div>
                   <sc-if value="{{ b.hasNota }}" hint-placeholder-val="{{ false }}"><p style="font-size:13px;color:#5E747B;margin:10px 0 0;line-height:1.5">{{ b.nota }}</p></sc-if>
                 </div>
@@ -2657,10 +2654,7 @@
                   <p style="font-size:14.5px;color:#3C545B;margin:8px 0 0;line-height:1.6;white-space:pre-line">{{ b.enunciado }}</p>
                   <sc-if value="{{ b.hasTab }}" hint-placeholder-val="{{ false }}">
                     <div style="overflow-x:auto;margin-top:12px">
-                      <table style="width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45">
-                        <thead><tr><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><th style="text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</th></sc-for></tr></thead>
-                        <tbody><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><tr><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><td style="vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</td></sc-for></tr></sc-for></tbody>
-                      </table>
+                      <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
                     </div>
                   </sc-if>
                   <sc-if value="{{ b.hasTarefas }}" hint-placeholder-val="{{ false }}">
@@ -2673,10 +2667,7 @@
                     <p style="font-size:14px;color:#22393F;margin:10px 0 0;line-height:1.6;white-space:pre-line">{{ b.gabarito }}</p>
                     <sc-if value="{{ b.hasGabTab }}" hint-placeholder-val="{{ false }}">
                       <div style="overflow-x:auto;margin-top:10px">
-                        <table style="width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45">
-                          <thead><tr><sc-for list="{{ b.gabTab.cols }}" as="c" hint-placeholder-count="3"><th style="text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</th></sc-for></tr></thead>
-                          <tbody><sc-for list="{{ b.gabTab.rows }}" as="r" hint-placeholder-count="3"><tr><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><td style="vertical-align:top;padding:7px 10px;border-bottom:1px solid #E7EEF1;color:#3C545B">{{ c }}</td></sc-for></tr></sc-for></tbody>
-                        </table>
+                        <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.gabTab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.gabTab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #E7EEF1;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
                       </div>
                     </sc-if>
                   </details>

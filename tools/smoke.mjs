@@ -826,10 +826,11 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   const hrefs = await page.locator('a[data-treino-slides-card]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
   check(hrefs.length === 2 && hrefs.includes(VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf') && hrefs.includes(VERCEL + 'oficina-de-escopos-estoque.pdf'), 'treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel)');
   await page.locator('[data-treino-card]', { hasText: 'Oficina de Escopos: Finanças' }).getByRole('button', { name: /Começar/ }).click(); await page.waitForTimeout(400);
-  check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 6/.test(await texto()) && (await page.locator('[data-bloco-tabela] table').count()) >= 1, 'Oficina de Finanças abre no módulo 1, com tabela');
+  check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 6/.test(await texto()) && /Projeto orientado à decisão/.test(await page.locator('[data-bloco-tabela] [data-tabela]').first().innerText()), 'Oficina de Finanças abre no módulo 1, com a tabela preenchida');
   await page.evaluate(() => { location.hash = '#/treinamento/oficina-financas/3'; }); await page.waitForTimeout(500);
   const gab = page.locator('[data-ex-gabarito]').first();
-  check(!(await gab.evaluate((d) => d.open)) && !(await gab.locator('p').first().isVisible()) && /Clínica de exames/.test(await page.locator('[data-bloco-exercicio]').first().innerText()), 'exercício da oficina começa com o gabarito fechado');
+  check(!(await gab.evaluate((d) => d.open)) && !(await gab.locator('p').first().isVisible()) && /Clínica de exames/.test(await page.locator('[data-bloco-exercicio]').first().innerText())
+    && /Ecocardiograma/.test(await page.locator('[data-bloco-exercicio] [data-tabela]').first().innerText()), 'exercício da oficina mostra os dados e começa com o gabarito fechado');
   await gab.locator('summary').click(); await page.waitForTimeout(200);
   check(await gab.evaluate((d) => d.open) && /R\$ 8\.600/.test(await gab.innerText()), '"Ver gabarito" abre a resolução (resultado de R$ 8.600)');
   await page.evaluate(() => { location.hash = '#/treinamento/estoque/1'; }); await page.waitForTimeout(500);
