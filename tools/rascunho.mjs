@@ -3,13 +3,13 @@
  * rascunho.mjs — transforma o que está em fontes/ em rascunhos de conteúdo para revisão.
  *
  *   node tools/rascunho.mjs --inventario     fontes/drive/*.txt → fontes/inventario.json
- *   node tools/rascunho.mjs --escopos        PPGP 2026 (fontes/ppgp-2026) + escopos-mapa → src/data/rascunhos/escopo-*.json
+ *   node tools/rascunho.mjs --escopos        PPGP 2026 (fontes/ppgp-2026) + documentos do CIEP (fontes/ciep) + escopos-mapa → src/data/rascunhos/escopo-*.json
  *   node tools/rascunho.mjs pmmc swot …      PDF de metodologia + ferramentas-mapa → src/data/rascunhos/<id>.json
  *   node tools/rascunho.mjs --ferramentas    todas as ferramentas do mapa (inclusive stubs)
  *
  * Regras que não se negociam:
  *   - o texto vem do arquivo-fonte; o que o parser não acha fica null e vai para `pendencias`;
- *   - todo campo carrega `origem` (drive:<id>#<seção> | ppgp:<arquivo>#p<página> | manual:<e-mail>);
+ *   - todo campo carrega `origem` (drive:<id>#<seção> | ppgp:<arquivo>#p<página> | ciep:<arquivo> | manual:<e-mail>);
  *   - o rascunho nasce com revisao.status = "rascunho" e nunca entra no pack.
  */
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
@@ -251,6 +251,18 @@ function ferramenta(def, mapa) {
 const COLUNAS_PPGP = { estudar: 'estudar', etapas: 'escopo', entregaveis: 'entregaveis', saber: 'saber', riscos: 'riscos', cases: 'cases' };
 const textoDe = (x) => (typeof x === 'string' ? x : x.nome ?? x.texto);
 const origDe = (x) => (typeof x === 'string' ? [x] : x.ppgp === undefined ? [textoDe(x)] : [].concat(x.ppgp));
+// Escopo reformulado pelo CIEP (`ciep` no mapa): as colunas listadas em ciep.colunas vêm do documento em
+// fontes/ciep/ e não do slide. Cada item guarda em `ciep` o trecho original (um ou vários); sem `ciep`, o
+// texto de exibição precisa aparecer igual no documento. A frente de cada etapa ("Upsell: X (duração)")
+// precisa ter o nome X no documento. Comparação sem acento, sem caixa e sem a marcação do Markdown.
+const normDoc = (t) => semAcento(desescapar(t).replace(/\*+/g, ' '));
+const baseFrente = (f) => f.replace(/^Upsell:\s*/, '').replace(/\s*\([^)]*\)$/, '');
+function lerCiep(c) {
+  const p = join(ROOT, c.arquivo || '');
+  if (!existsSync(p)) return null;
+  const bytes = readFileSync(p);
+  return { texto: normDoc(bytes.toString('utf8')), hash: sha(bytes) };
+}
 function escopos() {
   const mapa = json(join(ROOT, 'fontes/escopos-mapa.json'));
   const ppgp = json(join(ROOT, mapa.fonte));
@@ -266,7 +278,18 @@ function escopos() {
     const sl = ppgp.escopos.find((s) => s.pagina === def.pagina);
     if (!sl) { erro(`${def.id}: página ${def.pagina} não existe no PPGP`); continue; }
     let fiel = true;
+    const ciep = def.ciep ? lerCiep(def.ciep) : null;
+    if (def.ciep && !ciep) { erro(`${def.id}: documento do CIEP ${def.ciep.arquivo} não existe`); continue; }
+    const doCiep = new Set(ciep ? def.ciep.colunas || [] : []);
+    for (const campo of doCiep) {
+      if (!['etapas', 'entregaveis'].includes(campo)) { erro(`${def.id}: ciep.colunas só aceita etapas e entregaveis (veio "${campo}")`); fiel = false; continue; }
+      for (const x of def[campo] || []) {
+        for (const t of [].concat(x.ciep ?? textoDe(x))) if (!ciep.texto.includes(normDoc(t))) { erro(`${def.id}.${campo}: "${t}" não está em ${def.ciep.arquivo}`); fiel = false; }
+        if (x.frente && !ciep.texto.includes(normDoc(baseFrente(x.frente)))) { erro(`${def.id}: frente "${x.frente}" não está em ${def.ciep.arquivo}`); fiel = false; }
+      }
+    }
     for (const [campo, col] of Object.entries(COLUNAS_PPGP)) {
+      if (doCiep.has(campo)) continue;
       const doc = sl[col].map((x) => (typeof x === 'string' ? x : x.texto));
       const nosso = (def[campo] || []).flatMap(origDe);
       const i = doc.findIndex((t, k) => t !== nosso[k]);
@@ -278,7 +301,7 @@ function escopos() {
     }
     // subtítulos do slide ("GAMIFICAÇÃO:", "CULTURA") viram `frente` da etapa
     let k = 0;
-    for (const et of def.etapas) {
+    if (!doCiep.has('etapas')) for (const et of def.etapas) {
       const origs = origDe(et); const x = sl.escopo[k]; k += origs.length;
       const fr = x && typeof x === 'object' ? x.frente : undefined;
       if (semAcento(fr || '') !== semAcento(et.frente || '')) { erro(`${def.id}: etapa "${et.nome}" com frente "${et.frente || ''}", no PPGP "${fr || ''}"`); fiel = false; }
@@ -295,11 +318,14 @@ function escopos() {
     const estudar = lista(def.estudar), entregaveis = lista(def.entregaveis);
     const cron = def.cronogramaId ? lerFonte(def.cronogramaId) : null;
     if (def.cronogramaId && !cron) erro(`${def.id}: cronograma ${def.cronogramaId} não está em fontes/drive`);
-    const fontes = [{ tipo: 'pdf', nome: pdf.nome, arquivo: pdf.arquivo, pagina: def.pagina, hash: pdf.sha256 }];
+    const fontes = [];
+    if (ciep) fontes.push({ tipo: 'md', nome: def.ciep.nome, arquivo: def.ciep.arquivo, hash: ciep.hash, ...(def.ciep.recebidoEm ? { recebidoEm: def.ciep.recebidoEm } : {}) });
+    fontes.push({ tipo: 'pdf', nome: pdf.nome, arquivo: pdf.arquivo, pagina: def.pagina, hash: pdf.sha256 });
     if (cron) fontes.push({ tipo: 'drive-sheet', id: cron.id, nome: cron.meta.nome.trim(), hash: cron.hash, url: urlDrive(cron) });
     const ref = `ppgp:${pdf.arquivo}#p${def.pagina}`;
     const origem = { nome: manual, grupo: manual, descricao: manual, estudar: ref, etapas: ref, entregaveis: ref, saber: ref, riscos: ref, casesReferencia: ref,
       'etapas.ferramentas': manual, 'entregaveis.ferramentas': manual, 'estudar.ferramentas': manual };
+    for (const campo of doCiep) origem[campo] = `ciep:${def.ciep.arquivo}`;
     const pendencias = [...(def.pendencias || [])];
     const marcados = [...estudar, ...etapas, ...entregaveis].filter((x) => x.marcado).map((x) => x.nome);
     if (marcados.length) pendencias.push(`Marcados com asterisco no PPGP 2026 (significado a confirmar com o CIEP): ${marcados.join('; ')}`);
@@ -311,7 +337,7 @@ function escopos() {
       origem, pendencias, revisao: { status: 'rascunho', revisor: null, data: null },
     });
   }
-  if (erros) { console.error(`\n${erros} divergência(s) com o PPGP — corrija fontes/escopos-mapa.json`); process.exitCode = 1; }
+  if (erros) { console.error(`\n${erros} divergência(s) com o PPGP ou com o CIEP — corrija fontes/escopos-mapa.json`); process.exitCode = 1; }
 }
 
 // ---------------------------------------------------------------- main

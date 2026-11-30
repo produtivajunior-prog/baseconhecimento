@@ -371,6 +371,7 @@ class Component extends DCLogic {
     const etapas = (esc.etapas || []).map((q) => { const h = q.frente && q.frente !== frente ? '<li class="fr">' + e(q.frente) + '</li>' : ''; frente = q.frente || frente; return h + '<li><b>' + q.ordem + '.</b> ' + e(q.nome) + '</li>'; }).join('');
     const estudar = (esc.estudar || []).map((q) => '<li><span class="cb"></span>' + e(q.nome) + '</li>').join('');
     const pdf = (esc.fontes || []).find(f => f.tipo === 'pdf');
+    const md = (esc.fontes || []).find(f => f.tipo === 'md');
     return '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>' + e(esc.nome) + ' — roteiro do Diagnóstico Inicial</title><style>' +
       '@page{size:A4;margin:16mm}body{font:12.5pt/1.45 -apple-system,"Segoe UI",Roboto,sans-serif;color:#172A30;margin:0;padding:24px;max-width:190mm}' +
       'h1{font-size:22pt;margin:0 0 4px}h2{font-size:13pt;margin:22px 0 8px;color:#1E7C92;text-transform:uppercase;letter-spacing:.04em}' +
@@ -388,7 +389,7 @@ class Component extends DCLogic {
       (entreg ? '<h2>O que vamos entregar</h2><ul class="cols">' + entreg + '</ul>' : '') +
       (etapas ? '<h2>Como o projeto acontece</h2><ul class="cols">' + etapas + '</ul>' : '') +
       (estudar ? '<h2>Para a equipe estudar antes</h2><ul>' + estudar + '</ul>' : '') +
-      '<div class="nota">Fonte: ' + e(pdf ? 'Revisão dos Escopos (PPGP 2026)': 'Hangar') + '.</div></body></html>';
+      '<div class="nota">Fonte: ' + e([md ? md.nome : '', pdf ? 'Revisão dos Escopos (PPGP 2026)' : ''].filter(Boolean).join(' e ') || 'Hangar') + '.</div></body></html>';
   }
   abrirRoteiro(esc) {
     const html = this.roteiroEscopo(esc); const nome = this.slugDe(esc.nome) + '-diagnostico-inicial.html';
@@ -860,7 +861,7 @@ class Component extends DCLogic {
         open:()=>this.openEscopo(v.escopo.id) };
     });
   }
-  // Escopos fundidos no PPGP 2026 (ex.: gamificacao → cultura-gamificacao-prosel) guardam o id antigo em
+  // Escopos fundidos ou renomeados (ex.: gamificacao e cultura-gamificacao-prosel → cultura-organizacional) guardam o id antigo em
   // antigosIds: links e cases antigos continuam abrindo o escopo certo.
   escopoPorId(id) { return this.ESCOPOS.find(e => e.id === id) || this.ESCOPOS.find(e => (e.antigosIds||[]).includes(id)) || null; }
 
@@ -1953,6 +1954,7 @@ class Component extends DCLogic {
         cronogramasRef, hasCronogramasRef: cronogramasRef.length>0, cronogramasRefTexto: cronogramasRef.join(', '),
         hasCronograma: !!cron, cronogramaUrl: cron ? cron.url : '', cronogramaNome: cron ? cron.nome : '',
         hasMarcados: [...(e.etapas||[]), ...(e.entregaveis||[]), ...(e.estudar||[])].some(x => x.marcado),
+        etapasOrdemTxt: /^ciep:/.test((e.origem||{}).etapas || '') ? 'Na ordem do documento do CIEP (' + (((e.fontes||[]).find(f => f.tipo === 'md')||{}).nome || 'CIEP') + ').' : 'Na ordem do PPGP 2026.',
         abrirRoteiro: () => this.abrirRoteiro(e), baixarRoteiro: () => this.baixarRoteiro(e),
         cadastrarCase: () => this.openNovoCase({ cliente:'', escopoId:e.id }),
         irEstudar:()=>this.irPara('esc-estudar'), irReuniao:()=>this.irPara('esc-reuniao'), irEtapas:()=>this.irPara('esc-etapas'), irEntregaveis:()=>this.irPara('esc-entregaveis'), irCases:()=>this.irPara('esc-cases'),
