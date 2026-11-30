@@ -2,10 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "mkdir -p public && cp dist/Hangar.html public/index.html",
+  "buildCommand": "mkdir -p public && cp dist/Hangar.html public/index.html && cp -r materiais public/materiais",
   "outputDirectory": "public",
   "cleanUrls": true,
-  "rewrites": [{ "source": "/((?!index\\.html$|api/).*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/((?!index\\.html$|api/|materiais/).*)", "destination": "/index.html" }],
   "headers": [
     {
       "source": "/(.*)",

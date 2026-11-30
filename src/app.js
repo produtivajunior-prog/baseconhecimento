@@ -94,6 +94,7 @@ class Component extends DCLogic {
     { key:'cadastrar', label:'Cadastrar', sub:[{ key:'cadastro', label:'Ferramentas e escopos' }, { key:'docs', label:'Gerar documentação' }] },
   ].map(g => ({ ...g, telas: g.telas || g.sub.map(x => x.key) }));
   QUESTOES = DADOS.questoes || { areas: [], cards: [], imagens: {} };
+  PSGP = DADOS.psgp || {};
   // Página "Como funciona a Produtiva" — src/data/produtiva.json.
   PRODUTIVA = DADOS.produtiva || { oQueE: { atuacao: [] }, areas: [], fluxo: { passos: [] }, membro: { itens: [] } };
 
@@ -1373,9 +1374,19 @@ class Component extends DCLogic {
     const nRevisar = Q.cards.filter(c => prog[c.id] === 0 || prog[c.id] === 1).length; const nSalvas = Q.cards.filter(c => salvas[c.id]).length;
     const daOrigem = Q.cards.filter(c => this.qDaOrigem(c, s.qOrigem)); const nSabatinas = Q.cards.filter(c => c.origem === 'sabatinas').length;
     const tudo = { qArea: 'todas', qTemas: [], qStatus: 'todas', qOrigem: 'todas' };
+    // edital do PSGP (src/data/psgp.json): etapas, PDF e tópicos da prova técnica; cada tópico filtra o banco
+    const ed = (this.PSGP || {}).edital || null;
+    const irTopico = (tp) => { this.qFiltro({ ...tudo, qAba: 'banco', qArea: tp.area, qTemas: tp.temas || [] });
+      if (typeof window !== 'undefined') setTimeout(() => { const el = document.getElementById('q-lista'); if (el) el.scrollIntoView({ block: 'start' }); }, 50); };
     return {
       qTotal: Q.cards.length, qAcertou: geral.acertei, qPctAcertou: Q.cards.length ? Math.round(geral.acertei / Q.cards.length * 100) : 0,
       qNAnki: Q.cards.length - nSabatinas, qNSabatinas: nSabatinas,
+      qTemEdital: !!ed, qEdTitulo: ed ? ed.titulo : '', qEdResumo: ed ? ed.resumo || '' : '', qEdUrl: ed ? this.urlMaterial(ed.arquivo) : '', qEdInfo: this.infoMaterial(ed),
+      qEdPublicado: ed && ed.publicadoEm ? ed.publicadoEm.split('-').reverse().join('/') : '', qEdAutor: ed ? ed.autor || '' : '',
+      qEdEtapas: ed ? (ed.etapas || []) : [],
+      qEdTopicos: ed ? (ed.topicos || []).map(tp => ({ nome: tp.nome, temLink: !!tp.area, semLink: !tp.area,
+        n: tp.area ? Q.cards.filter(c => c.area === tp.area && (!(tp.temas || []).length || tp.temas.includes(c.tema))).length : 0, go: () => irTopico(tp) })) : [],
+      qIrOficinas: () => this.abrirTreinamentos(),
       qAbas: abas, qAbaBanco: aba === 'banco', qAbaSimulado: aba === 'simulado', qAbaCaderno: aba === 'caderno',
       qDaBusca: !!s.qSoIds, qVerTodas: () => this.qFiltro(tudo), qFiltrosVisiveis: aba === 'banco' && !s.qSoIds,
       qAreaSel: s.qArea, qAreaOps: [{ value: 'todas', label: 'Todas as áreas (' + daOrigem.length + ')' }].concat(Q.areas.map(a => ({ value: a.id, label: a.nome + ' (' + daOrigem.filter(c => c.area === a.id).length + ')' }))),
@@ -1451,21 +1462,38 @@ class Component extends DCLogic {
     return itens.slice().sort((a, b) => b.valor - a.valor).map(x => { const pct = x.valor / total * 100; acum += pct;
       return { ...x, pct, acum, classe: acum <= ca + 1e-9 ? 'A' : acum <= cb + 1e-9 ? 'B' : 'C' }; });
   }
+  // PDFs de materiais/ (slides de treinamento, edital do PSGP). No site, o caminho é do próprio servidor (Vercel ou
+  // Coolify); com o Hangar.html aberto do disco (file://), o link vai para a publicação da Vercel.
+  urlMaterial(arq) { return !arq ? '' : (typeof location !== 'undefined' && /^https?:$/.test(location.protocol) ? '/' : 'https://hangar-produtiva.vercel.app/') + arq; }
+  infoMaterial(x) { return x ? 'PDF · ' + x.paginas + ' páginas · ' + String(x.mb).replace('.', ',') + ' MB' : ''; }
+  // tabela de um bloco (colunas + linhas de texto) no formato que o template percorre
+  tabelaVals(tb) { return tb ? { cols: tb.colunas || [], rows: (tb.linhas || []).map(l => ({ cels: l })) } : { cols: [], rows: [] }; }
   treinoVals(s) {
     const prog = s.treinoProg || {}; const brl = (v) => 'R$ ' + this.fmtNum(v, 2);
     const treinosLista = this.TREINOS.map(t => { const sit = this.treinoSituacao(t, prog);
       return { ...t, nModulos: sit.total, minutos: (t.modulos || []).reduce((a, m) => a + (m.minutos || 0), 0),
         progressoTexto: sit.feitos ? sit.feitos + ' de ' + sit.total + ' módulos concluídos' : 'Ainda não começou',
         pct: sit.total ? Math.round(sit.feitos / sit.total * 100) : 0, botao: sit.feitos === sit.total && sit.total ? 'Rever' : sit.feitos || sit.mods.some(m => m.iniciado) ? 'Continuar' : 'Começar',
+        temSlides: !!t.slides, slidesUrl: this.urlMaterial((t.slides || {}).arquivo), slidesInfo: this.infoMaterial(t.slides),
         abrir: () => { const prox = sit.mods.findIndex(m => !m.feito); this.abrirTreino(t.id, prox < 0 ? 0 : prox); } }; });
+    // grupos na ordem em que aparecem em treinamentos.json
+    const GRUPO_DESC = { 'Treinamentos de escopo (PTPJ)': 'Para consultores: o escopo do conceito à entrega, com exercícios e teste rápido em cada módulo.',
+      'Oficina de Escopos': 'Para gerentes e para quem estuda para o PSGP: como usar os dados do cliente para decidir e entregar mais do que o escopo pede.' };
+    const treinoGrupos = [];
+    treinosLista.forEach(x => { const nome = x.grupo || 'Outros treinamentos'; let g = treinoGrupos.find(y => y.nome === nome);
+      if (!g) { g = { nome, descricao: GRUPO_DESC[nome] || '', hasDescricao: !!GRUPO_DESC[nome], itens: [] }; treinoGrupos.push(g); } g.itens.push(x); });
     const t = s.treinoId ? this.TREINOS.find(x => x.id === s.treinoId) : null;
-    const base = { treinosLista, hasTreinos: treinosLista.length > 0, treinoListaVisivel: !t, treinoAberto: !!t, voltarTreinos: () => this.abrirTreinamentos() };
+    const base = { treinosLista, treinoGrupos, hasTreinos: treinosLista.length > 0, treinoListaVisivel: !t, treinoAberto: !!t, voltarTreinos: () => this.abrirTreinamentos() };
     if (!t) return base;
     const sit = this.treinoSituacao(t, prog); const i = Math.max(0, Math.min(t.modulos.length - 1, s.treinoMod || 0)); const m = t.modulos[i];
     const resp = ((prog[t.id] || {}).quiz || {})[m.id] || [];
     const escopo = t.escopoId ? this.escopoPorId(t.escopoId) : null;
     const blocos = (m.blocos || []).map(b => ({ ...b, isTexto: b.tipo === 'texto', isLista: b.tipo === 'lista', isFormula: b.tipo === 'formula', isDestaque: b.tipo === 'destaque',
-      hasTitulo: !!b.titulo, itens: b.itens || [], legenda: b.legenda || [], hasLegenda: !!(b.legenda && b.legenda.length) }));
+      isTabela: b.tipo === 'tabela', isExercicio: b.tipo === 'exercicio',
+      hasTitulo: !!b.titulo, itens: b.itens || [], legenda: b.legenda || [], hasLegenda: !!(b.legenda && b.legenda.length),
+      tab: this.tabelaVals(b.tipo === 'tabela' ? b : b.tabela), hasTab: !!(b.tipo === 'tabela' || b.tabela), nota: b.nota || '', hasNota: !!b.nota,
+      tarefas: b.tarefas || [], hasTarefas: !!(b.tarefas && b.tarefas.length), gabarito: b.gabarito || '',
+      gabTab: this.tabelaVals(b.gabaritoTabela), hasGabTab: !!b.gabaritoTabela }));
     const quiz = (m.quiz || []).map((q, qi) => { const r = resp[qi]; const respondida = r !== undefined && r !== null;
       return { n: qi + 1, pergunta: q.pergunta, respondida, pendente: !respondida, acertou: respondida && r === q.correta, errou: respondida && r !== q.correta, explicacao: q.explicacao,
         opcoes: q.opcoes.map((o, oi) => { const certa = oi === q.correta, escolhida = oi === r;
@@ -1488,6 +1516,7 @@ class Component extends DCLogic {
       treinoConcluido: sit.total > 0 && sit.feitos === sit.total, treinoNota: sit.acertos + ' de ' + sit.perguntas + ' acertos nos testes',
       treinoEscopo: escopo ? escopo.nome : '', hasTreinoEscopo: !!escopo, abrirTreinoEscopo: () => { if (escopo) this.openEscopo(escopo.id); },
       treinoFontes: fontes, treinoResponsavel: (t.responsavel || {}).nome || '',
+      treinoTemSlides: !!t.slides, treinoSlidesNome: (t.slides || {}).nome || '', treinoSlidesUrl: this.urlMaterial((t.slides || {}).arquivo), treinoSlidesInfo: this.infoMaterial(t.slides),
       treinoModulos: t.modulos.map((x, k) => ({ n: k + 1, titulo: x.titulo, ativo: k === i, feito: sit.mods[k].feito, pendente: !sit.mods[k].feito,
         bg: k === i ? '#EAF6F9' : 'transparent', cor: k === i ? '#163B45' : '#3C545B', peso: k === i ? '600' : '500', ir: () => this.abrirTreino(t.id, k) })),
       modN: i + 1, modTotal: t.modulos.length, modTitulo: m.titulo, modResumo: m.resumo, modMinutos: m.minutos ? '~' + m.minutos + ' min' : '',

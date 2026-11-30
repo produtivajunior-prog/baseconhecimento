@@ -36,10 +36,13 @@ src/
     modelos.json            modelos-padrão (blocos que a IA preenche)
     documento-padrao.json   documento PMMC (10 seções, do PDF oficial)
     produtiva.json          páginas "Como funciona" (áreas, subnúcleos, fluxo comercial) e "Auxílios e reembolsos"
-    treinamentos.json       Capacitação › Treinamentos: módulos (blocos de conteúdo, ferramentas, case, exercício) e teste rápido
+    treinamentos.json       Capacitação › Treinamentos: o de Gestão de Estoque (PTPJ) e as 4 Oficinas de Escopos, em módulos
+                            (texto, lista, fórmula, destaque, tabela, exercício com gabarito), teste rápido e slides em PDF
     questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki + 52 das sabatinas, áreas/temas e as 38 figuras (WebP embutido)
+    psgp.json               Capacitação › Questões do PSGP: o edital do processo seletivo (etapas, datas, tópicos da prova técnica e o PDF)
     rascunhos/              rascunhos gerados de fontes/, aguardando revisão — NUNCA entram no pack
 assets/            logo e fontes; index.json mapeia uuid ↔ arquivo
+materiais/        PDFs abertos em /materiais/<arquivo>.pdf: slides dos treinamentos e edital do PSGP (publicados junto do app)
 vendor/            dc-runtime.js, React embutido e o invólucro do bundle
 tools/             pack / verify / rascunho / promover / smoke / unpack / ppgp-extrair.py / anki-questoes.py
 dist/              artefatos gerados — não editar à mão
@@ -130,6 +133,17 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   resolução (cortes 80/90) e o de parâmetros tem a calculadora de estoque de segurança e ponto de pedido. As respostas
   ficam neste navegador (`hangar.treinos`); "Refazer teste" limpa um módulo. Para criar outro treinamento, acrescente
   um item em `src/data/treinamentos.json` (o `verify` confere ids, ferramentas, escopo, case e gabarito das perguntas).
+
+  A lista separa os treinamentos por `grupo`. Em **Oficina de Escopos** (para gerentes e para quem estuda para o PSGP)
+  estão as oficinas da Diretoria de Projetos de nov/2026: **Estratégia** (4 módulos), **Processos** (6), **Finanças** (6)
+  e **Gestão de Estoque** (6), escritas a partir do resumo e da transcrição de cada gravação (a de Estoque, dos slides),
+  sem nomes de clientes ou de membros. Além dos blocos de sempre, há `tabela` (colunas e linhas) e `exercicio`
+  (enunciado, dados em tabela, tarefas e gabarito que só abre em "Ver gabarito"). Quem prefere estudar pelos slides usa
+  o campo `slides` do treinamento (`{ nome, arquivo: "materiais/<nome>.pdf", paginas, mb }`): a lista mostra
+  "Slides (PDF)" e o treinamento mostra "Estudar pelos slides". O PDF fica em `materiais/` e é publicado junto do app
+  (`vercel.json` copia para `public/materiais`; o `Dockerfile` copia para o nginx). Hoje há slides no de Gestão de
+  Estoque (PTPJ 2026.2) e na Oficina de Estoque; para as outras oficinas, basta pôr o PDF em `materiais/` e preencher
+  `slides`. O `verify` confere se o arquivo existe, se é PDF e se o tamanho em `mb` bate.
 - **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): 479 perguntas para se preparar
   para o Processo Seletivo de Gerentes de Projetos, em 7 áreas (Revisão Geral, Gestão Estratégica, de Projetos,
   Financeira, da Produção, Escopos e Quiz de Leal) e 32 temas. São 427 do baralho Anki que a Produtiva usa e 52 dos
@@ -155,6 +169,9 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   perguntas das sabatinas de `fontes/questoes-sabatinas.json` (reimportar o Anki não as perde); para mudar só uma
   delas, edite esse arquivo e rode `python3 tools/anki-questoes.py --so-extras`. O `verify` confere áreas, temas, ids,
   figuras, se sobrou HTML e se as perguntas das sabatinas no banco são as do arquivo (com revisão aprovada).
+  No topo fica o **edital do PSGP** em vigor (`src/data/psgp.json`: resumo, etapas com datas, PDF em `materiais/` e os
+  tópicos sugeridos para a prova técnica); cada tópico com `area` (e `temas`) filtra o banco. No próximo edital, troque o
+  PDF e o `psgp.json`.
 - **Como funciona a Produtiva** (`#/produtiva`, A Produtiva): página de boas-vindas com o que é a Produtiva e as áreas
   de atuação (cada uma abre os escopos do grupo), as 5 áreas da empresa com "o que faz" e "procure quando",
   os subnúcleos de Projetos (CIEP, CIT, CS), o caminho do primeiro contato ao projeto (SDR → closer → gerente
@@ -208,7 +225,7 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
 ## Publicar na web (Coolify)
 
 O repositório já tem `Dockerfile` + `deploy/nginx.conf`: um nginx que serve `dist/Hangar.html`
-como `index.html` (gzip, HTML sem cache, `/healthz` para health check).
+como `index.html` (gzip, HTML sem cache, `/healthz` para health check) e os PDFs de `materiais/` em `/materiais/`.
 
 1. No Coolify: **+ New → Application → Public/Private Repository (GitHub)** e escolha
    `produtivajunior-prog/baseconhecimento`, branch `main` (depois do merge do PR).
@@ -223,8 +240,8 @@ do `dist/Hangar.html` e dê push. Testar localmente: `docker build -t hangar . &
 
 Redes com firewall que bloqueia "Dynamic DNS" (ex.: Wi-Fi da UFRN, FortiGuard) barram o endereço
 `*.sslip.io` do Coolify. Por isso o Hangar também é publicado na Vercel (`*.vercel.app`), configurado
-em `vercel.json`: sem build de framework, copia `dist/Hangar.html` para `public/index.html`, com os
-mesmos cabeçalhos do nginx. O projeto Vercel fica ligado a este repositório e publica sozinho a cada
+em `vercel.json`: sem build de framework, copia `dist/Hangar.html` para `public/index.html` e `materiais/` para
+`public/materiais`, com os mesmos cabeçalhos do nginx. O projeto Vercel fica ligado a este repositório e publica sozinho a cada
 push na `main` (não precisa de Redeploy manual). Com um domínio próprio (ex.: `hangar.produtivajunior.com.br`)
 o sslip deixa de ser necessário.
 

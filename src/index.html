@@ -2304,6 +2304,45 @@
       <span data-q-geral style="font-size:13px;font-weight:600;color:#163B45;white-space:nowrap">{{ qAcertou }} de {{ qTotal }} acertadas</span>
     </div>
 
+    <!-- edital do PSGP (src/data/psgp.json) -->
+    <sc-if value="{{ qTemEdital }}" hint-placeholder-val="{{ false }}">
+      <section data-q-edital style="background:#fff;border:1px solid #E2EBEE;border-radius:16px;padding:18px 20px;margin-top:20px">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap">
+          <div style="flex:1;min-width:240px">
+            <div style="font-size:12.5px;font-weight:600;color:#1E7C92;letter-spacing:.02em">EDITAL</div>
+            <h2 style="font-size:19px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';margin-top:2px">{{ qEdTitulo }}</h2>
+            <div style="font-size:12.5px;color:#8AA0A7;margin-top:2px">Publicado em {{ qEdPublicado }} · {{ qEdAutor }}</div>
+            <p style="font-size:14px;color:#5E747B;margin:8px 0 0;line-height:1.55">{{ qEdResumo }}</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;align-items:stretch">
+            <a href="{{ qEdUrl }}" target="_blank" rel="noopener" data-q-edital-pdf style="text-align:center;border:none;background:#1E7C92;color:#fff;font-size:14px;font-weight:600;padding:10px 16px;border-radius:10px;text-decoration:none" style-hover="background:#17687A">Abrir edital (PDF) ↗</a>
+            <button onclick="{{ qIrOficinas }}" style="border:1px solid #DCE7EB;background:#fff;color:#1E7C92;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:10px;cursor:pointer" style-hover="border-color:#9FD7E2;background:#EAF6F9">Oficinas de Escopos →</button>
+          </div>
+        </div>
+        <details style="margin-top:12px">
+          <summary style="cursor:pointer;font-size:14px;font-weight:600;color:#1E7C92">Etapas, datas e tópicos da prova técnica</summary>
+          <div class="hg-g2" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px">
+            <div>
+              <div style="font-size:13px;font-weight:700;color:#163B45;margin-bottom:8px">Etapas</div>
+              <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px">
+                <sc-for list="{{ qEdEtapas }}" as="e" hint-placeholder-count="5"><li style="font-size:13.5px;color:#3C545B;line-height:1.45">{{ e.nome }} <span style="display:block;color:#1E7C92;font-weight:600;font-size:12.5px">{{ e.quando }}</span></li></sc-for>
+              </ul>
+            </div>
+            <div>
+              <div style="font-size:13px;font-weight:700;color:#163B45;margin-bottom:4px">Tópicos sugeridos para a prova técnica</div>
+              <div style="font-size:12.5px;color:#8AA0A7;margin-bottom:8px">Clique para ver as questões do banco sobre o tópico.</div>
+              <div style="display:flex;flex-wrap:wrap;gap:7px">
+                <sc-for list="{{ qEdTopicos }}" as="tp" hint-placeholder-count="6">
+                  <sc-if value="{{ tp.temLink }}" hint-placeholder-val="{{ true }}"><button onclick="{{ tp.go }}" data-q-topico style="border:1.5px solid #DCE7EB;background:#fff;color:#3C545B;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:100px;cursor:pointer;text-align:left" style-hover="border-color:#9FD7E2;background:#EAF6F9">{{ tp.nome }} <span style="opacity:.7;font-weight:500">· {{ tp.n }}</span></button></sc-if>
+                  <sc-if value="{{ tp.semLink }}" hint-placeholder-val="{{ false }}"><span style="border:1.5px dashed #DCE7EB;background:#FAFCFC;color:#7C9097;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:100px">{{ tp.nome }}</span></sc-if>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </details>
+      </section>
+    </sc-if>
+
     <nav class="hg-nav" aria-label="Seções das questões" style="display:flex;gap:26px;border-bottom:1px solid #E2EBEE;margin-top:22px">
       <sc-for list="{{ qAbas }}" as="a" hint-placeholder-count="3">
         <button onclick="{{ a.go }}" style="border:none;background:transparent;border-bottom:2px solid {{ a.borda }};color:{{ a.cor }};font-size:14.5px;font-weight:{{ a.peso }};padding:10px 2px;margin-bottom:-1px;cursor:pointer;white-space:nowrap">{{ a.label }}</button>
@@ -2490,29 +2529,38 @@
   <main class="hg-main" style="max-width:1000px;margin:0 auto;padding:34px 28px 80px">
     <div style="display:inline-flex;align-items:center;gap:8px;background:#EAF6F9;color:#1E7C92;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:100px;margin-bottom:14px">Treinamentos</div>
     <h1 style="font-size:32px;font-weight:700;color:#163B45;letter-spacing:-0.025em;line-height:1.12">Aprenda antes de ir ao cliente</h1>
-    <p style="font-size:15.5px;color:#5E747B;margin:10px 0 0;line-height:1.55;max-width:700px">Cada treinamento junta o que o Hangar e o Drive da Produtiva já têm sobre um escopo: conceito, método, ferramentas, exercícios e um teste rápido por módulo. O seu progresso fica lembrado neste navegador.</p>
-    <div style="display:flex;flex-direction:column;gap:14px;margin-top:26px">
-      <sc-for list="{{ treinosLista }}" as="t" hint-placeholder-count="1">
-        <article style="background:#fff;border:1px solid #E7EEF1;border-radius:16px;padding:22px 24px">
-          <div style="display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap">
-            <div style="flex:1;min-width:240px">
-              <h2 style="font-size:21px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';letter-spacing:-0.015em">{{ t.titulo }}</h2>
-              <p style="font-size:14.5px;color:#5E747B;margin:6px 0 0;line-height:1.55">{{ t.subtitulo }}</p>
-              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:12.5px;color:#5E747B">
-                <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.nModulos }} módulos</span>
-                <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.duracao }}</span>
-                <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.publico }}</span>
+    <p style="font-size:15.5px;color:#5E747B;margin:10px 0 0;line-height:1.55;max-width:700px">Cada treinamento junta o que o Hangar e o Drive da Produtiva já têm sobre um escopo: conceito, método, ferramentas, exercícios e um teste rápido por módulo. Quem preferir estudar pelos slides encontra o PDF em cada um. O seu progresso fica lembrado neste navegador.</p>
+    <sc-for list="{{ treinoGrupos }}" as="g" hint-placeholder-count="2">
+      <section data-treino-grupo style="margin-top:28px">
+        <h2 style="font-size:19px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';letter-spacing:-0.01em">{{ g.nome }}</h2>
+        <sc-if value="{{ g.hasDescricao }}" hint-placeholder-val="{{ true }}"><p style="font-size:14px;color:#5E747B;margin:4px 0 0;line-height:1.5;max-width:720px">{{ g.descricao }}</p></sc-if>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-top:14px">
+          <sc-for list="{{ g.itens }}" as="t" hint-placeholder-count="2">
+            <article data-treino-card style="background:#fff;border:1px solid #E7EEF1;border-radius:16px;padding:22px 24px">
+              <div style="display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap">
+                <div style="flex:1;min-width:240px">
+                  <h3 style="font-size:21px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';letter-spacing:-0.015em">{{ t.titulo }}</h3>
+                  <p style="font-size:14.5px;color:#5E747B;margin:6px 0 0;line-height:1.55">{{ t.subtitulo }}</p>
+                  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:12.5px;color:#5E747B">
+                    <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.nModulos }} módulos</span>
+                    <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.duracao }}</span>
+                    <span style="background:#F3F7F8;padding:4px 10px;border-radius:7px">{{ t.publico }}</span>
+                  </div>
+                </div>
+                <div style="display:flex;flex-direction:column;align-items:stretch;gap:8px">
+                  <button onclick="{{ t.abrir }}" style="border:none;background:#1E7C92;color:#fff;font-size:14.5px;font-weight:600;padding:11px 20px;border-radius:11px;cursor:pointer" style-hover="background:#17687A">{{ t.botao }} →</button>
+                  <sc-if value="{{ t.temSlides }}" hint-placeholder-val="{{ false }}"><a href="{{ t.slidesUrl }}" target="_blank" rel="noopener" data-treino-slides-card title="{{ t.slidesInfo }}" style="text-align:center;border:1px solid #DCE7EB;background:#fff;color:#1E7C92;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:11px;text-decoration:none" style-hover="border-color:#9FD7E2;background:#EAF6F9">Slides (PDF) ↗</a></sc-if>
+                </div>
               </div>
-            </div>
-            <button onclick="{{ t.abrir }}" style="border:none;background:#1E7C92;color:#fff;font-size:14.5px;font-weight:600;padding:11px 20px;border-radius:11px;cursor:pointer" style-hover="background:#17687A">{{ t.botao }} →</button>
-          </div>
-          <div style="display:flex;align-items:center;gap:12px;margin-top:16px">
-            <div style="flex:1;height:7px;border-radius:100px;background:#EEF3F5;overflow:hidden"><div style="height:100%;width:{{ t.pct }}%;background:#3DAFC7;border-radius:100px"></div></div>
-            <span style="font-size:13px;color:#5E747B;white-space:nowrap">{{ t.progressoTexto }}</span>
-          </div>
-        </article>
-      </sc-for>
-    </div>
+              <div style="display:flex;align-items:center;gap:12px;margin-top:16px">
+                <div style="flex:1;height:7px;border-radius:100px;background:#EEF3F5;overflow:hidden"><div style="height:100%;width:{{ t.pct }}%;background:#3DAFC7;border-radius:100px"></div></div>
+                <span style="font-size:13px;color:#5E747B;white-space:nowrap">{{ t.progressoTexto }}</span>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
     <p style="font-size:13.5px;color:#8AA0A7;margin:22px 0 0">Quer um treinamento de outro escopo? Fale com o CIEP.</p>
   </main>
   </sc-if>
@@ -2528,6 +2576,12 @@
           <span style="font-size:12px;color:#5E747B">{{ treinoPct }}%</span>
         </div>
         <div style="font-size:12px;color:#8AA0A7;margin:0 6px 12px">{{ treinoProgressoTexto }}</div>
+        <sc-if value="{{ treinoTemSlides }}" hint-placeholder-val="{{ false }}">
+          <a href="{{ treinoSlidesUrl }}" target="_blank" rel="noopener" data-treino-slides style="display:block;margin:0 6px 12px;border:1px solid #DCE7EB;background:#F7FBFC;border-radius:11px;padding:9px 11px;text-decoration:none" style-hover="border-color:#9FD7E2;background:#EAF6F9">
+            <span style="display:block;font-size:13px;font-weight:600;color:#1E7C92">Estudar pelos slides ↗</span>
+            <span style="display:block;font-size:11.5px;color:#7C9097;margin-top:2px">{{ treinoSlidesInfo }}</span>
+          </a>
+        </sc-if>
         <nav style="display:flex;flex-direction:column;gap:2px">
           <sc-for list="{{ treinoModulos }}" as="mm" hint-placeholder-count="7">
             <button onclick="{{ mm.ir }}" style="display:flex;align-items:flex-start;gap:9px;text-align:left;border:none;background:{{ mm.bg }};color:{{ mm.cor }};font-weight:{{ mm.peso }};font-size:13.5px;line-height:1.35;padding:8px 8px;border-radius:9px;cursor:pointer" style-hover="background:#F3F8F9">
@@ -2582,6 +2636,41 @@
                 <div style="background:#FFF8EC;border:1px solid #F1DDB4;border-radius:14px;padding:16px 20px">
                   <sc-if value="{{ b.hasTitulo }}" hint-placeholder-val="{{ true }}"><div style="font-size:13.5px;font-weight:700;color:#9A6B17;margin-bottom:5px">{{ b.titulo }}</div></sc-if>
                   <p style="font-size:14.5px;color:#5B4A23;line-height:1.6">{{ b.texto }}</p>
+                </div>
+              </sc-if>
+              <sc-if value="{{ b.isTabela }}" hint-placeholder-val="{{ false }}">
+                <div data-bloco-tabela style="background:#fff;border:1px solid #E7EEF1;border-radius:14px;padding:18px 20px">
+                  <sc-if value="{{ b.hasTitulo }}" hint-placeholder-val="{{ true }}"><h3 style="font-size:16.5px;font-weight:600;color:#163B45;font-family:'Schibsted Grotesk';margin-bottom:10px">{{ b.titulo }}</h3></sc-if>
+                  <div style="overflow-x:auto">
+                    <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
+                  </div>
+                  <sc-if value="{{ b.hasNota }}" hint-placeholder-val="{{ false }}"><p style="font-size:13px;color:#5E747B;margin:10px 0 0;line-height:1.5">{{ b.nota }}</p></sc-if>
+                </div>
+              </sc-if>
+              <sc-if value="{{ b.isExercicio }}" hint-placeholder-val="{{ false }}">
+                <div data-bloco-exercicio style="background:#fff;border:1.5px solid #9FD7E2;border-radius:16px;padding:20px 22px">
+                  <div style="font-size:12.5px;font-weight:600;color:#1E7C92">EXERCÍCIO</div>
+                  <h3 style="font-size:18px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';margin-top:4px">{{ b.titulo }}</h3>
+                  <p style="font-size:14.5px;color:#3C545B;margin:8px 0 0;line-height:1.6;white-space:pre-line">{{ b.enunciado }}</p>
+                  <sc-if value="{{ b.hasTab }}" hint-placeholder-val="{{ false }}">
+                    <div style="overflow-x:auto;margin-top:12px">
+                      <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.tab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.tab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #F1F5F6;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ b.hasTarefas }}" hint-placeholder-val="{{ false }}">
+                    <ol style="margin:12px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px">
+                      <sc-for list="{{ b.tarefas }}" as="tf" hint-placeholder-count="3"><li style="font-size:14.5px;color:#3C545B;line-height:1.55">{{ tf }}</li></sc-for>
+                    </ol>
+                  </sc-if>
+                  <details data-ex-gabarito style="margin-top:14px;background:#F6FAFB;border:1px solid #E2EEF1;border-radius:12px;padding:10px 14px">
+                    <summary style="cursor:pointer;font-size:14px;font-weight:600;color:#1E7C92">Ver gabarito</summary>
+                    <p style="font-size:14px;color:#22393F;margin:10px 0 0;line-height:1.6;white-space:pre-line">{{ b.gabarito }}</p>
+                    <sc-if value="{{ b.hasGabTab }}" hint-placeholder-val="{{ false }}">
+                      <div style="overflow-x:auto;margin-top:10px">
+                        <div data-tabela style="display:table;width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45"><div style="display:table-row"><sc-for list="{{ b.gabTab.cols }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;text-align:left;vertical-align:bottom;padding:7px 10px;border-bottom:1.5px solid #DCE7EB;color:#5E747B;font-size:12.5px;font-weight:600">{{ c }}</div></sc-for></div><sc-for list="{{ b.gabTab.rows }}" as="r" hint-placeholder-count="3"><div style="display:table-row"><sc-for list="{{ r.cels }}" as="c" hint-placeholder-count="3"><div style="display:table-cell;vertical-align:top;padding:7px 10px;border-bottom:1px solid #E7EEF1;color:#3C545B">{{ c }}</div></sc-for></div></sc-for></div>
+                      </div>
+                    </sc-if>
+                  </details>
                 </div>
               </sc-if>
             </section>
@@ -2707,6 +2796,7 @@
         <div style="margin-top:34px;border-top:1px solid #E7EEF1;padding-top:18px">
           <div style="font-size:13px;font-weight:700;color:#163B45;margin-bottom:8px">Material de origem</div>
           <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px">
+            <sc-if value="{{ treinoTemSlides }}" hint-placeholder-val="{{ false }}"><li style="font-size:13.5px;color:#5E747B"><a href="{{ treinoSlidesUrl }}" target="_blank" rel="noopener" style="color:#1E7C92">{{ treinoSlidesNome }}</a> <span style="color:#9DAEB4">({{ treinoSlidesInfo }})</span></li></sc-if>
             <sc-for list="{{ treinoFontes }}" as="fo" hint-placeholder-count="3">
               <li style="font-size:13.5px;color:#5E747B"><sc-if value="{{ fo.hasUrl }}" hint-placeholder-val="{{ true }}"><a href="{{ fo.url }}" target="_blank" rel="noopener" style="color:#1E7C92">{{ fo.nome }}</a></sc-if><sc-if value="{{ fo.semUrl }}" hint-placeholder-val="{{ false }}">{{ fo.nome }}</sc-if></li>
             </sc-for>
