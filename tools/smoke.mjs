@@ -816,6 +816,32 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   check(/Treinamentos/i.test(await texto()) && /Treinamento Gestão de Estoque · módulo 5/.test(await texto()), 'busca geral acha os módulos do treinamento');
   await page.keyboard.press('Escape'); await page.waitForTimeout(150);
 }
+// ---- Oficinas de Escopos (grupos, tabelas, exercício com gabarito), slides dos treinamentos e edital do PSGP ----
+{
+  const VERCEL = 'https://hangar-produtiva.vercel.app/materiais/';
+  await page.evaluate(() => { location.hash = '#/treinamentos'; }); await page.waitForTimeout(400);
+  const grupos = (await page.locator('[data-treino-grupo] h2').allInnerTexts()).map((x) => x.trim());
+  const nCards = await page.locator('[data-treino-card]').count();
+  check(grupos.join('|') === 'Treinamentos de escopo (PTPJ)|Oficina de Escopos' && nCards === 5, `lista de treinamentos em 2 grupos, com 5 treinamentos (${grupos.join(' / ')}; ${nCards})`);
+  const hrefs = await page.locator('a[data-treino-slides-card]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+  check(hrefs.length === 2 && hrefs.includes(VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf') && hrefs.includes(VERCEL + 'oficina-de-escopos-estoque.pdf'), 'treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel)');
+  await page.locator('[data-treino-card]', { hasText: 'Oficina de Escopos: Finanças' }).getByRole('button', { name: /Começar/ }).click(); await page.waitForTimeout(400);
+  check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 6/.test(await texto()) && (await page.locator('[data-bloco-tabela] table').count()) >= 1, 'Oficina de Finanças abre no módulo 1, com tabela');
+  await page.evaluate(() => { location.hash = '#/treinamento/oficina-financas/3'; }); await page.waitForTimeout(500);
+  const gab = page.locator('[data-ex-gabarito]').first();
+  check(!(await gab.evaluate((d) => d.open)) && !(await gab.locator('p').first().isVisible()) && /Clínica de exames/.test(await page.locator('[data-bloco-exercicio]').first().innerText()), 'exercício da oficina começa com o gabarito fechado');
+  await gab.locator('summary').click(); await page.waitForTimeout(200);
+  check(await gab.evaluate((d) => d.open) && /R\$ 8\.600/.test(await gab.innerText()), '"Ver gabarito" abre a resolução (resultado de R$ 8.600)');
+  await page.evaluate(() => { location.hash = '#/treinamento/estoque/1'; }); await page.waitForTimeout(500);
+  check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf' && /PDF · 68 páginas/.test(await texto()), 'Gestão de Estoque (PTPJ) tem o atalho "Estudar pelos slides" com o PDF do PTPJ 2026.2');
+  await page.evaluate(() => { location.hash = '#/questoes'; }); await page.waitForTimeout(500);
+  check(/Edital PSGP 2026\.3/.test(await page.locator('[data-q-edital]').innerText()) && (await page.locator('a[data-q-edital-pdf]').getAttribute('href')) === VERCEL + 'edital-psgp-2026-3.pdf', 'Questões do PSGP mostra o edital 2026.3 com o PDF');
+  await page.locator('[data-q-edital] summary').click(); await page.waitForTimeout(200);
+  await page.locator('button[data-q-topico]', { hasText: 'Ferramentas da qualidade' }).click(); await page.waitForTimeout(400);
+  const achou = (await page.locator('[data-q-achadas]').innerText()).replace(/\s+/g, ' ');
+  check(/Foram encontradas 4 questões/.test(achou) && /Qualidade e melhoria contínua/.test(await page.locator('[data-q-item]').first().innerText()), `tópico do edital filtra o banco: Ferramentas da qualidade (${achou})`);
+  await page.getByRole('button', { name: '↺ Limpar filtros' }).click(); await page.waitForTimeout(200);
+}
 await page.getByRole('button', { name: 'Monitoramento do Hangar (só administradores)' }).click(); await page.waitForTimeout(400);
 check(/#\/monitoramento$/.test(await page.evaluate(() => location.hash)), 'botão de monitoramento no topo do Hangar abre #/monitoramento');
 check(/só funciona no endereço da Vercel/.test(await texto()) && (await page.locator('#mon-senha').count()) === 0, 'fora da Vercel o monitoramento avisa e não pede senha');

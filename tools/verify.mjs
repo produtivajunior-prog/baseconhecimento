@@ -51,6 +51,7 @@ const trilha = json('trilha');
 const produtiva = json('produtiva');
 const treinamentos = json('treinamentos');
 const questoes = json('questoes');
+const psgp = json('psgp');
 
 const enumDe = (obj) => Array.isArray(obj) ? obj : Object.keys(obj);
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -365,9 +366,25 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
   check(!problemas_.some((x) => x.startsWith('produtiva')), `produtiva.json  ${aids.size} áreas, ${((produtiva.fluxo || {}).passos || []).length} passos do fluxo comercial, ${((produtiva.auxilios || {}).itens || []).length} auxílios`, 'produtiva.json com erros');
 }
 
+// ---------------------------------------------------------------- materiais (PDFs servidos em /materiais/)
+// Slides de treinamento e documentos (ex.: edital do PSGP) ficam em materiais/ e são publicados junto do app
+// (vercel.json copia para public/materiais; o Dockerfile copia para o nginx). O dado guarda o caminho e o tamanho.
+const materialProblema = (m) => {
+  if (!m || typeof m.arquivo !== 'string' || !/^materiais\/[a-z0-9][a-z0-9-]*\.pdf$/.test(m.arquivo)) return 'arquivo precisa ser materiais/<nome-kebab>.pdf';
+  let b = null; try { b = readFileSync(join(ROOT, m.arquivo)); } catch { return `${m.arquivo} não existe`; }
+  if (b.subarray(0, 5).toString('latin1') !== '%PDF-') return `${m.arquivo} não é um PDF`;
+  const mb = b.length / 1048576;
+  if (mb > 25) return `${m.arquivo} tem ${mb.toFixed(1)} MB (máximo 25 MB)`;
+  if (typeof m.mb !== 'number' || Math.abs(m.mb - mb) > 0.15) return `mb deve ser ${mb.toFixed(1)} (tamanho real de ${m.arquivo})`;
+  if (!Number.isInteger(m.paginas) || m.paginas < 1) return 'paginas precisa ser inteiro';
+  return null;
+};
+
 // ---------------------------------------------------------------- treinamentos
 {
-  const tipos = new Set(['texto', 'lista', 'formula', 'destaque']);
+  const tipos = new Set(['texto', 'lista', 'formula', 'destaque', 'tabela', 'exercicio']);
+  const tabelaOk = (tb) => !!tb && isStrArr(tb.colunas, 2) && Array.isArray(tb.linhas) && tb.linhas.length > 0
+    && tb.linhas.every((l) => Array.isArray(l) && l.length === tb.colunas.length && l.every((x) => typeof x === 'string'));
   const exercicios = new Set(['abc', 'es-pp']);
   const caseIdsT = new Set(cases.map((c) => c.id));
   const tIds = new Set();
@@ -381,6 +398,8 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
     if (t.responsavel && !EMAIL.test(t.responsavel.email || '')) p(ctx, 'responsavel.email precisa ser @produtivajunior.com.br');
     if (!ISO.test(t.atualizado || '')) p(ctx, 'atualizado precisa ser AAAA-MM-DD');
     for (const f of t.fontes || []) if (!f.nome || (f.url && !/^https:\/\//.test(f.url))) p(ctx, `fonte inválida: ${JSON.stringify(f)}`);
+    if (t.grupo !== undefined && (typeof t.grupo !== 'string' || !t.grupo.trim())) p(ctx, 'grupo precisa ser texto');
+    if (t.slides) { const e = materialProblema(t.slides); if (e) p(ctx, `slides: ${e}`); if (!t.slides.nome) p(ctx, 'slides.nome obrigatório'); }
     if (!Array.isArray(t.modulos) || !t.modulos.length) p(ctx, 'modulos precisa ser lista não vazia');
     const mIds = new Set();
     for (const m of t.modulos || []) {
@@ -392,6 +411,13 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
         if (b.tipo === 'lista' && !isStrArr(b.itens, 1)) p(c, `bloco ${i + 1}: lista sem itens`);
         if (b.tipo === 'formula' && !b.formula) p(c, `bloco ${i + 1}: fórmula vazia`);
         if ((b.tipo === 'texto' || b.tipo === 'destaque') && !b.texto) p(c, `bloco ${i + 1}: texto vazio`);
+        if (b.tipo === 'tabela' && !tabelaOk(b)) p(c, `bloco ${i + 1}: tabela precisa de 2+ colunas e linhas do mesmo tamanho`);
+        if (b.tipo === 'exercicio') {
+          if (!b.titulo || !b.enunciado || !b.gabarito) p(c, `bloco ${i + 1}: exercício precisa de titulo, enunciado e gabarito`);
+          if (b.tabela && !tabelaOk(b.tabela)) p(c, `bloco ${i + 1}: tabela do exercício inválida`);
+          if (b.gabaritoTabela && !tabelaOk(b.gabaritoTabela)) p(c, `bloco ${i + 1}: tabela do gabarito inválida`);
+          if (b.tarefas !== undefined && !isStrArr(b.tarefas, 1)) p(c, `bloco ${i + 1}: tarefas precisa ser lista de textos`);
+        }
       }
       for (const fid of m.ferramentas || []) if (!ids.has(fid)) p(c, `ferramenta "${fid}" não existe em ferramentas.json`);
       if (m.case && !caseIdsT.has(m.case)) p(c, `case "${m.case}" não existe em cases.json`);
@@ -407,6 +433,24 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
   const nMods = (Array.isArray(treinamentos) ? treinamentos : []).reduce((n, t) => n + (t.modulos || []).length, 0);
   const nQ = (Array.isArray(treinamentos) ? treinamentos : []).reduce((n, t) => n + (t.modulos || []).reduce((a, m) => a + (m.quiz || []).length, 0), 0);
   check(!problemas_.some((x) => x.startsWith('treinamentos')), `treinamentos.json  ${treinamentos.length} treinamento(s), ${nMods} módulos, ${nQ} perguntas`, 'treinamentos.json com erros');
+}
+
+// ---------------------------------------------------------------- psgp (edital na página de Questões)
+{
+  const ctx = 'psgp';
+  const ed = (psgp || {}).edital;
+  if (ed) {
+    const e = materialProblema(ed); if (e) p(ctx, `edital: ${e}`);
+    if (!ed.titulo || !ISO.test(ed.publicadoEm || '')) p(ctx, 'edital precisa de titulo e publicadoEm (AAAA-MM-DD)');
+    if (!Array.isArray(ed.etapas) || !ed.etapas.length || ed.etapas.some((x) => !x.nome || !x.quando)) p(ctx, 'edital.etapas precisa de nome e quando');
+    const areas = new Map((questoes.areas || []).map((a) => [a.id, new Set((a.temas || []).map((t) => t.id))]));
+    for (const tp of ed.topicos || []) {
+      if (!tp.nome) p(ctx, 'tópico sem nome');
+      if (tp.area && !areas.has(tp.area)) p(ctx, `tópico "${tp.nome}": área "${tp.area}" não existe no banco de questões`);
+      for (const tm of tp.temas || []) if (!tp.area || !areas.get(tp.area)?.has(tm)) p(ctx, `tópico "${tp.nome}": tema "${tm}" não existe na área ${tp.area}`);
+    }
+  }
+  check(!problemas_.some((x) => x.startsWith('psgp')), `psgp.json  edital ${ed ? ed.titulo + ' com ' + (ed.etapas || []).length + ' etapas e ' + (ed.topicos || []).length + ' tópicos' : 'ausente'}`, 'psgp.json com erros');
 }
 
 // ---------------------------------------------------------------- questões (banco do PSGP)
@@ -537,7 +581,7 @@ if (dist) {
   try { dados = extrairDados(dist.logic); }
   catch (e) { check(false, '', `o script do bundle não avalia: ${e.message}`); }
   if (dados) {
-    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes]];
+    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes], ['psgp', psgp]];
     for (const [chave, esperado] of pares) {
       const n = Array.isArray(esperado) ? `${esperado.length} itens` : 'ok';
       check(isDeepStrictEqual(dados[chave], esperado), `dist carrega DADOS.${chave}  ${n}`, `DADOS.${chave} no bundle DIVERGE de src/data — rode node tools/pack.mjs`);

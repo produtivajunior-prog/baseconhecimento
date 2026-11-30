@@ -6,6 +6,7 @@
     "publico": "Consultores que vão atuar em projetos do escopo Gestão de Estoque",
     "duracao": "cerca de 1h30",
     "escopoId": "gestao-de-estoque",
+    "grupo": "Treinamentos de escopo (PTPJ)",
     "responsavel": {
       "nome": "Thiago Melo",
       "email": "thiagomelo@produtivajunior.com.br"
@@ -33,6 +34,12 @@
         "url": ""
       }
     ],
+    "slides": {
+      "nome": "Slides do PTPJ 2026.2: Gestão de Estoque",
+      "arquivo": "materiais/ptpj-2026-2-gestao-de-estoque.pdf",
+      "paginas": 68,
+      "mb": 16.6
+    },
     "modulos": [
       {
         "id": "o-que-e-estoque",

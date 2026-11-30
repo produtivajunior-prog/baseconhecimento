@@ -47,6 +47,7 @@ const DADOS = {
   trilha: dados('trilha'),
   treinamentos: dados('treinamentos'),
   questoes: dados('questoes'),
+  psgp: dados('psgp'),
   produtiva: dados('produtiva'),
 };
 
