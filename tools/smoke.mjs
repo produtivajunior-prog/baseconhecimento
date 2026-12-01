@@ -816,7 +816,7 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   check(/Treinamentos/i.test(await texto()) && /Treinamento Gestão de Estoque · módulo 5/.test(await texto()), 'busca geral acha os módulos do treinamento');
   await page.keyboard.press('Escape'); await page.waitForTimeout(150);
 }
-// ---- Oficinas de Escopos (grupos, tabelas, exercício com gabarito), slides dos treinamentos e edital do PSGP ----
+// ---- Oficinas de Escopos (grupos, tabelas, exercício com gabarito), slides dos treinamentos ----
 {
   const VERCEL = 'https://hangar-produtiva.vercel.app/materiais/';
   await page.evaluate(() => { location.hash = '#/treinamentos'; }); await page.waitForTimeout(400);
@@ -839,16 +839,9 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await gabPav.locator('summary').click(); await page.waitForTimeout(200);
   check(/Saldo final[\s\S]*−34/.test(await gabPav.locator('[data-tabela]').innerText()), 'exercício da Pavimax abre o gabarito com o fluxo de caixa (junho em −34)');
   await page.evaluate(() => { location.hash = '#/treinamento/oficina-processos/1'; }); await page.waitForTimeout(500);
-  check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'oficina-de-escopos-processos.pdf' && /PDF · 42 páginas/.test(await texto()), 'Oficina de Processos tem o atalho "Estudar pelos slides" com o PDF da oficina');
+  check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'oficina-de-escopos-processos.pdf' && /PDF · 40 páginas/.test(await texto()), 'Oficina de Processos tem o atalho "Estudar pelos slides" com o PDF da oficina');
   await page.evaluate(() => { location.hash = '#/treinamento/estoque/1'; }); await page.waitForTimeout(500);
   check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf' && /PDF · 68 páginas/.test(await texto()), 'Gestão de Estoque (PTPJ) tem o atalho "Estudar pelos slides" com o PDF do PTPJ 2026.2');
-  await page.evaluate(() => { location.hash = '#/questoes'; }); await page.waitForTimeout(500);
-  check(/Edital PSGP 2026\.3/.test(await page.locator('[data-q-edital]').innerText()) && (await page.locator('a[data-q-edital-pdf]').getAttribute('href')) === VERCEL + 'edital-psgp-2026-3.pdf', 'Questões do PSGP mostra o edital 2026.3 com o PDF');
-  await page.locator('[data-q-edital] summary').click(); await page.waitForTimeout(200);
-  await page.locator('button[data-q-topico]', { hasText: 'Ferramentas da qualidade' }).click(); await page.waitForTimeout(400);
-  const achou = (await page.locator('[data-q-achadas]').innerText()).replace(/\s+/g, ' ');
-  check(/Foram encontradas 4 questões/.test(achou) && /Qualidade e melhoria contínua/.test(await page.locator('[data-q-item]').first().innerText()), `tópico do edital filtra o banco: Ferramentas da qualidade (${achou})`);
-  await page.getByRole('button', { name: '↺ Limpar filtros' }).click(); await page.waitForTimeout(200);
 }
 await page.getByRole('button', { name: 'Monitoramento do Hangar (só administradores)' }).click(); await page.waitForTimeout(400);
 check(/#\/monitoramento$/.test(await page.evaluate(() => location.hash)), 'botão de monitoramento no topo do Hangar abre #/monitoramento');

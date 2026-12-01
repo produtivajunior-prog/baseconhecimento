@@ -94,7 +94,6 @@ class Component extends DCLogic {
     { key:'cadastrar', label:'Cadastrar', sub:[{ key:'cadastro', label:'Ferramentas e escopos' }, { key:'docs', label:'Gerar documentação' }] },
   ].map(g => ({ ...g, telas: g.telas || g.sub.map(x => x.key) }));
   QUESTOES = DADOS.questoes || { areas: [], cards: [], imagens: {} };
-  PSGP = DADOS.psgp || {};
   // Página "Como funciona a Produtiva" — src/data/produtiva.json.
   PRODUTIVA = DADOS.produtiva || { oQueE: { atuacao: [] }, areas: [], fluxo: { passos: [] }, membro: { itens: [] } };
 
@@ -1374,19 +1373,9 @@ class Component extends DCLogic {
     const nRevisar = Q.cards.filter(c => prog[c.id] === 0 || prog[c.id] === 1).length; const nSalvas = Q.cards.filter(c => salvas[c.id]).length;
     const daOrigem = Q.cards.filter(c => this.qDaOrigem(c, s.qOrigem)); const nSabatinas = Q.cards.filter(c => c.origem === 'sabatinas').length;
     const tudo = { qArea: 'todas', qTemas: [], qStatus: 'todas', qOrigem: 'todas' };
-    // edital do PSGP (src/data/psgp.json): etapas, PDF e tópicos da prova técnica; cada tópico filtra o banco
-    const ed = (this.PSGP || {}).edital || null;
-    const irTopico = (tp) => { this.qFiltro({ ...tudo, qAba: 'banco', qArea: tp.area, qTemas: tp.temas || [] });
-      if (typeof window !== 'undefined') setTimeout(() => { const el = document.getElementById('q-lista'); if (el) el.scrollIntoView({ block: 'start' }); }, 50); };
     return {
       qTotal: Q.cards.length, qAcertou: geral.acertei, qPctAcertou: Q.cards.length ? Math.round(geral.acertei / Q.cards.length * 100) : 0,
       qNAnki: Q.cards.length - nSabatinas, qNSabatinas: nSabatinas,
-      qTemEdital: !!ed, qEdTitulo: ed ? ed.titulo : '', qEdResumo: ed ? ed.resumo || '' : '', qEdUrl: ed ? this.urlMaterial(ed.arquivo) : '', qEdInfo: this.infoMaterial(ed),
-      qEdPublicado: ed && ed.publicadoEm ? ed.publicadoEm.split('-').reverse().join('/') : '', qEdAutor: ed ? ed.autor || '' : '',
-      qEdEtapas: ed ? (ed.etapas || []) : [],
-      qEdTopicos: ed ? (ed.topicos || []).map(tp => ({ nome: tp.nome, temLink: !!tp.area, semLink: !tp.area,
-        n: tp.area ? Q.cards.filter(c => c.area === tp.area && (!(tp.temas || []).length || tp.temas.includes(c.tema))).length : 0, go: () => irTopico(tp) })) : [],
-      qIrOficinas: () => this.abrirTreinamentos(),
       qAbas: abas, qAbaBanco: aba === 'banco', qAbaSimulado: aba === 'simulado', qAbaCaderno: aba === 'caderno',
       qDaBusca: !!s.qSoIds, qVerTodas: () => this.qFiltro(tudo), qFiltrosVisiveis: aba === 'banco' && !s.qSoIds,
       qAreaSel: s.qArea, qAreaOps: [{ value: 'todas', label: 'Todas as áreas (' + daOrigem.length + ')' }].concat(Q.areas.map(a => ({ value: a.id, label: a.nome + ' (' + daOrigem.filter(c => c.area === a.id).length + ')' }))),
@@ -1462,7 +1451,7 @@ class Component extends DCLogic {
     return itens.slice().sort((a, b) => b.valor - a.valor).map(x => { const pct = x.valor / total * 100; acum += pct;
       return { ...x, pct, acum, classe: acum <= ca + 1e-9 ? 'A' : acum <= cb + 1e-9 ? 'B' : 'C' }; });
   }
-  // PDFs de materiais/ (slides de treinamento, edital do PSGP). No site, o caminho é do próprio servidor (Vercel ou
+  // PDFs de materiais/ (slides de treinamento). No site, o caminho é do próprio servidor (Vercel ou
   // Coolify); com o Hangar.html aberto do disco (file://), o link vai para a publicação da Vercel.
   urlMaterial(arq) { return !arq ? '' : (typeof location !== 'undefined' && /^https?:$/.test(location.protocol) ? '/' : 'https://hangar-produtiva.vercel.app/') + arq; }
   infoMaterial(x) { return x ? 'PDF · ' + x.paginas + ' páginas · ' + String(x.mb).replace('.', ',') + ' MB' : ''; }
