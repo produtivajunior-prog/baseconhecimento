@@ -824,15 +824,22 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   const nCards = await page.locator('[data-treino-card]').count();
   check(grupos.join('|') === 'Treinamentos de escopo (PTPJ)|Oficina de Escopos' && nCards === 5, `lista de treinamentos em 2 grupos, com 5 treinamentos (${grupos.join(' / ')}; ${nCards})`);
   const hrefs = await page.locator('a[data-treino-slides-card]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-  check(hrefs.length === 2 && hrefs.includes(VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf') && hrefs.includes(VERCEL + 'oficina-de-escopos-estoque.pdf'), 'treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel)');
+  const comSlides = ['ptpj-2026-2-gestao-de-estoque.pdf', 'oficina-de-escopos-processos.pdf', 'oficina-de-escopos-financas.pdf', 'oficina-de-escopos-estoque.pdf'];
+  check(hrefs.length === 4 && comSlides.every((f) => hrefs.includes(VERCEL + f)), `treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel): ${hrefs.length} de 4`);
   await page.locator('[data-treino-card]', { hasText: 'Oficina de Escopos: Finanças' }).getByRole('button', { name: /Começar/ }).click(); await page.waitForTimeout(400);
-  check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 6/.test(await texto()) && /Projeto orientado à decisão/.test(await page.locator('[data-bloco-tabela] [data-tabela]').first().innerText()), 'Oficina de Finanças abre no módulo 1, com a tabela preenchida');
+  check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 7/.test(await texto()) && /Projeto orientado à decisão/.test(await page.locator('[data-bloco-tabela] [data-tabela]').first().innerText()), 'Oficina de Finanças abre no módulo 1, com a tabela preenchida');
   await page.evaluate(() => { location.hash = '#/treinamento/oficina-financas/3'; }); await page.waitForTimeout(500);
   const gab = page.locator('[data-ex-gabarito]').first();
   check(!(await gab.evaluate((d) => d.open)) && !(await gab.locator('p').first().isVisible()) && /Clínica de exames/.test(await page.locator('[data-bloco-exercicio]').first().innerText())
     && /Ecocardiograma/.test(await page.locator('[data-bloco-exercicio] [data-tabela]').first().innerText()), 'exercício da oficina mostra os dados e começa com o gabarito fechado');
   await gab.locator('summary').click(); await page.waitForTimeout(200);
   check(await gab.evaluate((d) => d.open) && /R\$ 8\.600/.test(await gab.innerText()), '"Ver gabarito" abre a resolução (resultado de R$ 8.600)');
+  await page.evaluate(() => { location.hash = '#/treinamento/oficina-financas/5'; }); await page.waitForTimeout(500);
+  const gabPav = page.locator('[data-bloco-exercicio]', { hasText: 'Pavimax' }).locator('[data-ex-gabarito]');
+  await gabPav.locator('summary').click(); await page.waitForTimeout(200);
+  check(/Saldo final[\s\S]*−34/.test(await gabPav.locator('[data-tabela]').innerText()), 'exercício da Pavimax abre o gabarito com o fluxo de caixa (junho em −34)');
+  await page.evaluate(() => { location.hash = '#/treinamento/oficina-processos/1'; }); await page.waitForTimeout(500);
+  check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'oficina-de-escopos-processos.pdf' && /PDF · 42 páginas/.test(await texto()), 'Oficina de Processos tem o atalho "Estudar pelos slides" com o PDF da oficina');
   await page.evaluate(() => { location.hash = '#/treinamento/estoque/1'; }); await page.waitForTimeout(500);
   check((await page.locator('a[data-treino-slides]').getAttribute('href')) === VERCEL + 'ptpj-2026-2-gestao-de-estoque.pdf' && /PDF · 68 páginas/.test(await texto()), 'Gestão de Estoque (PTPJ) tem o atalho "Estudar pelos slides" com o PDF do PTPJ 2026.2');
   await page.evaluate(() => { location.hash = '#/questoes'; }); await page.waitForTimeout(500);

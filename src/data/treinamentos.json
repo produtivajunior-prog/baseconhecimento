@@ -784,7 +784,7 @@
   },
   {
     "id": "oficina-estrategia",
-    "titulo": "Oficina de Escopos: Estratégia",
+    "titulo": "Oficina de Escopos: Análise de Mercado",
     "subtitulo": "Como transformar a análise de concorrentes e clientes em ajustes de escopo com impacto que o cliente vê: o que comparar, como filtrar as propostas e como registrar a ficha de mercado.",
     "publico": "Gerentes de projetos e quem estuda para o PSGP",
     "duracao": "cerca de 30 min",
@@ -794,10 +794,10 @@
       "nome": "Thiago Melo",
       "email": "thiagomelo@produtivajunior.com.br"
     },
-    "atualizado": "2026-11-30",
+    "atualizado": "2026-12-01",
     "fontes": [
       {
-        "nome": "Oficina de Escopos: Estratégia (resumo e transcrição da gravação, nov/2026)",
+        "nome": "Oficina de Escopos: Estratégia, sobre análise de mercado (resumo e transcrição da gravação, nov/2026)",
         "url": ""
       }
     ],
@@ -1253,13 +1253,23 @@
       "nome": "Thiago Melo",
       "email": "thiagomelo@produtivajunior.com.br"
     },
-    "atualizado": "2026-11-30",
+    "atualizado": "2026-12-01",
     "fontes": [
       {
         "nome": "Oficina de Escopos: Processos (resumo e transcrição da gravação, nov/2026)",
         "url": ""
+      },
+      {
+        "nome": "Oficina de Escopos: Processos (slides, nov/2026)",
+        "url": ""
       }
     ],
+    "slides": {
+      "nome": "Slides da Oficina de Escopos: Processos",
+      "arquivo": "materiais/oficina-de-escopos-processos.pdf",
+      "paginas": 42,
+      "mb": 1.6
+    },
     "modulos": [
       {
         "id": "dado-desde-a-imersao",
@@ -1389,21 +1399,59 @@
           {
             "tipo": "texto",
             "titulo": "Lean é filosofia, não receita",
-            "texto": "O Lean não é uma metodologia com passo a passo: é uma forma de enxergar a operação a partir do valor para o cliente. Tudo o que consome tempo, dinheiro ou pessoas sem criar valor é desperdício, e desperdício é custo. Um teste prático: o cliente pagaria por essa atividade se soubesse que ela existe? A primeira regra é ir ao local onde o trabalho acontece e observar o processo real. Evidência da visita vem antes de qualquer proposta."
+            "texto": "O Lean não é uma metodologia com passo a passo: é uma forma de enxergar a operação a partir do valor para o cliente. Nasceu na Toyota, que percebeu que a maior parte do tempo não era gasta produzindo, mas esperando e reprocessando. A pergunta central não é \"como fazemos mais rápido?\", e sim \"o que aqui realmente cria valor para o cliente?\". Tudo o que consome tempo, dinheiro ou pessoas sem criar valor é desperdício, e desperdício é custo. Um teste prático: o cliente pagaria por essa atividade se soubesse que ela existe? A primeira regra é o genchi genbutsu: vá ao lugar real, veja a coisa real, entenda a situação real. Evidência da visita vem antes de qualquer proposta."
           },
           {
-            "tipo": "lista",
-            "titulo": "Os 8 desperdícios",
-            "itens": [
-              "Produção excessiva: produzir mais, ou antes, do que a demanda pede.",
-              "Espera: pessoas, pedidos ou documentos parados aguardando a próxima etapa, como um pedido à espera de aprovação.",
-              "Transporte: mover materiais, documentos ou informações sem necessidade.",
-              "Processamento impróprio: fazer mais do que o cliente precisa, como um relatório de 20 páginas quando 5 bastariam.",
-              "Estoque: material ou trabalho acumulado além do necessário.",
-              "Movimentação desnecessária: deslocamentos e gestos de quem executa que não agregam.",
-              "Defeito e retrabalho: erro que obriga a refazer, como um formulário preenchido errado.",
-              "Conhecimento mal aproveitado: ideias e competências da equipe que não são usadas."
-            ]
+            "tipo": "tabela",
+            "titulo": "Os 8 desperdícios nos clientes da Produtiva",
+            "colunas": [
+              "Desperdício",
+              "O que é",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Espera",
+                "Pessoas, pedidos ou documentos parados aguardando a próxima etapa",
+                "Pedido parado por dias à espera de aprovação"
+              ],
+              [
+                "Retrabalho",
+                "Refazer o que saiu errado da primeira vez",
+                "Formulário preenchido errado e refeito"
+              ],
+              [
+                "Movimento",
+                "Deslocamentos e gestos de quem executa que não agregam",
+                "Vendedor percorre salas para liberar um crédito que poderia ser digital"
+              ],
+              [
+                "Processamento impróprio",
+                "Fazer mais do que o cliente precisa",
+                "Relatório de 20 páginas quando o cliente precisava de 5"
+              ],
+              [
+                "Superprodução",
+                "Produzir mais, ou antes, do que alguém usa",
+                "Relatório gerado toda semana que ninguém lê"
+              ],
+              [
+                "Estoque",
+                "Trabalho acumulado além do necessário",
+                "Fila de solicitações represadas, e-mails sem resposta"
+              ],
+              [
+                "Defeito",
+                "Erro que chega ao cliente",
+                "Pedido errado expedido, contrato com cláusula incorreta"
+              ],
+              [
+                "Conhecimento",
+                "Ideias e competências da equipe que não são usadas",
+                "Profissional experiente sem autonomia para decidir"
+              ]
+            ],
+            "nota": "É a lista dos slides, adaptada a empresas de serviço. Na lista clássica do Lean, Transporte (mover materiais ou informações sem necessidade) aparece no lugar de Retrabalho, que fica junto com Defeito."
           },
           {
             "tipo": "tabela",
@@ -1510,7 +1558,7 @@
         "id": "o-que-medir-na-visita",
         "titulo": "O que medir em cada visita",
         "resumo": "Os cinco dados que dá para coletar em qualquer processo e como um único indicador vira vários.",
-        "minutos": 12,
+        "minutos": 14,
         "blocos": [
           {
             "tipo": "tabela",
@@ -1575,14 +1623,37 @@
             ]
           },
           {
+            "tipo": "tabela",
+            "titulo": "Dois projetos reais: o que cada equipe coletou",
+            "colunas": [
+              "",
+              "Processo produtivo",
+              "Estoque farmacêutico"
+            ],
+            "linhas": [
+              [
+                "O que a equipe trouxe",
+                "36 s de parada média cronometrada na máquina; 60 s de paradas em 2 min de observação; 1 produto por minuto perdido por uma falha estrutural",
+                "\"Falta de espaço adequado para armazenagem\"; \"empilhamento inadequado nos recebimentos\"; \"erros na conferência de pedidos\""
+              ],
+              [
+                "Resultado",
+                "Cada problema quantificado antes da proposta",
+                "Só 1 melhoria chegou com número medido"
+              ]
+            ],
+            "nota": "Observar não é o mesmo que coletar: qualquer consultor enxerga o desperdício, poucos saem da visita com o tamanho dele. Sem o dado, não dá para responder quanto a melhoria economiza por mês nem quanto o problema custa hoje, e a implementação vira uma decisão de fé."
+          },
+          {
             "tipo": "exercicio",
             "titulo": "Exercício: a loja que perde vendas",
-            "enunciado": "Numa loja de artigos esportivos, o cliente pede um produto e o vendedor vai ao estoque sem saber se há a cor ou o tamanho; muitas vezes volta sem o item. Parte desses clientes vai embora sem comprar. Que dados você coletaria na visita e como projetaria o impacto?",
+            "enunciado": "Loja de artigos esportivos com 3 vendedores. O gerente relatou: \"o atendimento está demorado e os clientes desistem\". Em 40 minutos de observação, você viu clientes esperando enquanto o vendedor ia ao depósito buscar o produto, vendedores checando o estoque por WhatsApp com o almoxarife e 1 cliente indo embora sem comprar depois de 12 minutos sem atendimento. Lembre: \"vi clientes esperando\" é observação; \"tempo médio de espera: X min\" é dado.",
             "tarefas": [
-              "Liste dados fáceis de coletar nessa visita.",
-              "Projete a perda mensal sabendo que, em média, 5 clientes por dia saem sem comprar por esse motivo e que o ticket médio é de R$100."
+              "Quais 3 dados você teria coletado nessa visita?",
+              "Quais 2 perguntas você faria antes de sair?",
+              "Projete a perda mensal se, em média, 5 clientes por dia saem sem comprar e o ticket médio é de R$100."
             ],
-            "gabarito": "Dados fáceis: tempo de espera do cliente (observação ou cliente oculto); horários de início e fim de atendimento, se o sistema registra; quantas idas ao estoque terminam sem o item; quantos clientes saem sem comprar por falta de informação.\nProjeção: 5 clientes × R$100 = R$500 por dia. Com a loja aberta 30 dias por mês, cerca de R$15.000 por mês em vendas perdidas.\nUse médias (nem o melhor nem o pior dia), declare as premissas (dias de loja aberta e ticket médio) e apresente como projeção."
+            "gabarito": "Dados a coletar:\n• Tempo de espera do cliente, da entrada até ser atendido: cronometre pelo menos 10 atendimentos.\n• Tempo de cada ida ao depósito e quantas vezes por hora o vendedor precisa ir.\n• Taxa de abandono: de cada 10 clientes que entram, quantos saem sem comprar.\n\nPerguntas antes de sair:\n• \"O vendedor consegue consultar o estoque em tempo real no sistema, ou depende do WhatsApp com o almoxarife?\"\n• \"Qual é o ticket médio de quem compra? E quantos clientes desistem por semana?\"\nA primeira pergunta decide o TO-BE: se o sistema tem o dado, o WhatsApp é candidato a eliminar; se não tem, padronize a consulta antes de qualquer automação.\n\nProjeção: 5 clientes × R$100 = R$500 por dia. Com a loja aberta 30 dias por mês, cerca de R$15.000 por mês em vendas perdidas. Use médias (nem o melhor nem o pior dia), declare as premissas (dias de loja aberta e ticket médio) e apresente como projeção."
           },
           {
             "tipo": "destaque",
@@ -1635,8 +1706,8 @@
       {
         "id": "construindo-o-to-be",
         "titulo": "Construindo o TO-BE",
-        "resumo": "A pergunta que vem antes de qualquer modelagem e as formas de mudar um processo: eliminar, padronizar, simplificar, ressequenciar, automatizar ou delegar.",
-        "minutos": 14,
+        "resumo": "A pergunta que vem antes de qualquer modelagem e a sequência de decisão do TO-BE: eliminar, padronizar, simplificar, ressequenciar e, só então, automatizar.",
+        "minutos": 18,
         "blocos": [
           {
             "tipo": "destaque",
@@ -1645,45 +1716,68 @@
           },
           {
             "tipo": "tabela",
-            "titulo": "Seis formas de mudar um processo",
+            "titulo": "A sequência de decisão do TO-BE",
             "colunas": [
               "Abordagem",
-              "Quando usar",
+              "Pergunta",
+              "Use quando",
+              "Não use quando",
               "Exemplo"
             ],
             "linhas": [
               [
-                "Eliminar",
-                "A etapa não muda o resultado",
-                "A validação de cronograma por vídeo deu lugar a um áudio curto e a comentários direto na planilha"
+                "1. Eliminar",
+                "Esta atividade precisa existir?",
+                "A atividade não agrega valor para ninguém",
+                "Existe por razão regulatória ou de controle",
+                "Relatório semanal de estoque que ninguém lia: cancelado sem avisar, zero reclamações"
               ],
               [
-                "Padronizar",
-                "Cada pessoa faz de um jeito, e isso gera erro ou variação",
-                "Formulário único de coleta, com campos obrigatórios"
+                "2. Padronizar",
+                "Todo mundo faz igual?",
+                "Cada pessoa faz diferente, gerando inconsistência",
+                "A variação é intencional e necessária",
+                "Formulário de coleta com 12% de erro: com um formulário único, os erros caíram para 2%"
               ],
               [
-                "Simplificar",
-                "O processo tem passos, controles paralelos ou aprovações demais para o que entrega",
-                "Trocar planilhas soltas por um sistema único"
+                "3. Simplificar",
+                "Tem etapas desnecessárias?",
+                "Aprovações duplicadas, etapas que não agregam",
+                "O processo ainda não foi padronizado",
+                "Nota fiscal com 3 aprovações passou a ter 1 acima de certo valor: o ciclo caiu de 4 h para 40 min"
               ],
               [
-                "Ressequenciar",
-                "A ordem das etapas ou dos itens cria espera ou deslocamento",
-                "Guardar perto da expedição os itens que mais saem"
+                "4. Ressequenciar",
+                "A ordem cria esperas evitáveis?",
+                "A ordem gera esperas ou retrabalho evitáveis",
+                "A dependência entre as etapas é técnica",
+                "A separação do pedido, que esperava o pagamento, passou a começar na aprovação de crédito"
               ],
               [
-                "Automatizar",
-                "Tarefa repetitiva, igual toda vez, feita muitas vezes",
-                "Registro único que alimenta planilha e sistema"
-              ],
-              [
-                "Delegar ou terceirizar",
-                "A atividade não é o foco de quem a executa",
-                "Conciliação bancária feita por um BPO financeiro"
+                "5. Automatizar",
+                "É repetitivo e de baixa variabilidade?",
+                "Repetitivo, alto volume, baixa variabilidade",
+                "Antes de eliminar e padronizar o que sobrou",
+                "A confirmação de agendamento, enviada à mão por WhatsApp, passou a sair do sistema por gatilho"
               ]
             ],
-            "nota": "Padronizar costuma ser o mais difícil, sobretudo quando muita gente executa o mesmo processo."
+            "nota": "Para cada problema, percorra a sequência na ordem antes de propor a solução. Na conversa da oficina também apareceu delegar ou terceirizar, quando a atividade não é o foco de quem a executa (ex.: conciliação bancária feita por um BPO financeiro)."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Como aplicar cada abordagem",
+            "itens": [
+              "Eliminar: pergunte \"o que acontece se paramos de fazer isso?\". Se ninguém souber ou ninguém usar o resultado, suspenda por 30 dias; se ninguém reclamar, elimine de vez.",
+              "Padronizar: observe 3 ou mais pessoas fazendo o mesmo processo. Documente o melhor método atual, crie um checklist com os passos obrigatórios e treine todos.",
+              "Simplificar: conte etapas e aprovações. Se o processo passa por mais de 2 aprovadores, pergunte se cada um agrega e reduza os níveis ao mínimo.",
+              "Ressequenciar: procure esperas entre etapas. Se B depende de A, mas só usa o resultado nos 5 minutos finais, há problema de ordem: separe as dependências reais das de hábito e antecipe ou paralelize o que der.",
+              "Automatizar: escreva a regra exata em texto. Se conseguir, é automatizável; se precisar de julgamento humano, não é."
+            ]
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "A ordem importa",
+            "texto": "Erro comum: automatizar antes de ver o que pode ser eliminado. Uma empresa automatizou os relatórios semanais de estoque e depois descobriu que ninguém os usava: o destinatário tinha mudado de função meses antes. Antes, pergunte: esse relatório é usado? Por quem? Se ninguém usa, elimine; se o formato está errado, simplifique; só se ele é necessário e padronizado, automatize. Não adicione velocidade a um processo que não deveria existir."
           },
           {
             "tipo": "lista",
@@ -1701,7 +1795,7 @@
               "Saia da visita sem dúvidas: entenda as etapas, as restrições e o que pode ou não mudar.",
               "Valide a ideia com quem executa: \"isso funcionaria aqui?\". Quem ajuda a construir a mudança ajuda a implementá-la.",
               "A solução pode ser simples. Às vezes a melhor saída é exigir do fornecedor a matéria-prima no padrão certo ou fazer uma pequena manutenção, não redesenhar o processo inteiro.",
-              "O TO-BE não é definitivo: tecnologia, concorrentes e o próprio cliente mudam. Revise o processo de tempos em tempos."
+              "O TO-BE não é o processo final: é o melhor processo que a empresa consegue operar hoje e o ponto de partida da próxima melhoria (no Lean, o standard work). Tecnologia, concorrentes e o próprio cliente mudam; revise o processo de tempos em tempos."
             ]
           },
           {
@@ -1715,8 +1809,8 @@
               ],
               "linhas": [
                 [
-                  "Laudos esperam na fila de revisão do médico",
-                  "Revisão de 14 min, mas espera média de 46 h"
+                  "Laudos ficam 2 dias na fila de revisão médica, mesmo sem dúvidas",
+                  "Revisão de 14 min, mas espera de 46 h"
                 ],
                 [
                   "Cada técnico preenche o formulário de coleta de um jeito",
@@ -1728,7 +1822,7 @@
                 ]
               ]
             },
-            "gabarito": "1. Padronizar e dar visibilidade. O gargalo não é a revisão (14 min), é a espera (46 h), um problema de organização. Crie um critério único de revisão e uma fila visível dos laudos pendentes por data de envio, num painel ou tela, para o médico priorizar. Medir: como a espera se distribui na semana, quantos laudos entram por dia e em que horários os médicos revisam.\n2. Padronizar. Um formulário único, com campos obrigatórios fixos; se for em sistema, o próprio sistema impõe o formato e pede confirmação dos dados críticos. Medir: quais campos concentram os erros e a taxa de erro depois da mudança.\n3. Eliminar. Se a equipe tem acesso ao sistema, o envio por WhatsApp é uma etapa a mais, muitas vezes mantida só por hábito. O resultado passa a sair direto do sistema. Medir: o tempo gasto na digitação dupla e quantas vezes os dois registros divergem.\nNão há gabarito único: outra solução com o mesmo efeito também vale, desde que venha com o porquê e com o dado que a sustenta."
+            "gabarito": "1. Ressequenciar e simplificar. A espera de 46 h é organizacional, não técnica: a revisão leva só 14 min. Crie um critério de revisão: laudo com dúvida passa por revisão obrigatória; laudo simples é liberado direto. Uma fila visível dos pendentes, por data de envio, ajuda o médico a priorizar. Medir: quantos laudos entram por dia, que parte é simples e como a espera se distribui na semana.\n2. Padronizar. Formulário único e obrigatório, com campos fixos; se for em sistema, o próprio sistema impõe o formato e pede confirmação dos dados críticos. Enquanto não houver padrão, qualquer automação vai automatizar o caos. Medir: quais campos concentram os erros e a taxa de erro depois da mudança.\n3. Antes de qualquer coisa, eliminar. O técnico consegue acessar o sistema direto? Se sim, o envio por WhatsApp é desperdício e sai do processo. Só se houver restrição técnica real entra a automação da transferência. Medir: o tempo gasto na digitação dupla e quantas vezes os dois registros divergem.\nNão há gabarito único: outra solução com o mesmo efeito também vale, desde que venha com o porquê e com o dado que a sustenta."
           }
         ],
         "ferramentas": [
@@ -1770,14 +1864,25 @@
             ],
             "correta": 2,
             "explicacao": "Padronizar exige que todos passem a fazer igual, o que é bem mais difícil do que modelar o processo, sobretudo com muita gente envolvida."
+          },
+          {
+            "pergunta": "Na sequência de decisão do TO-BE, quando entra a automação?",
+            "opcoes": [
+              "Primeiro, porque é a forma mais rápida de ganhar tempo",
+              "Por último, depois de eliminar, padronizar, simplificar e ressequenciar o que sobrou",
+              "Logo depois de eliminar, antes de padronizar",
+              "Só quando o cliente pede um sistema novo"
+            ],
+            "correta": 1,
+            "explicacao": "Automatizar antes de eliminar e padronizar é acelerar o que talvez nem devesse existir, ou automatizar o caos. Por isso a sequência é eliminar → padronizar → simplificar → ressequenciar → automatizar."
           }
         ]
       },
       {
         "id": "do-to-be-ao-numero",
         "titulo": "Do TO-BE ao número",
-        "resumo": "Os três tipos de ganho, como projetá-los com premissas claras e como um ganho pequeno por execução vira um número que o gestor lembra.",
-        "minutos": 15,
+        "resumo": "Os três tipos de ganho, como projetá-los com premissas claras, como um ganho pequeno por execução vira um número que o gestor lembra e o exercício integrador da Distribuidora Luar.",
+        "minutos": 25,
         "blocos": [
           {
             "tipo": "tabela",
@@ -1846,7 +1951,7 @@
               "Calcule a redução por ciclo e por turno.",
               "Calcule o tempo liberado por mês e o valor por operador."
             ],
-            "gabarito": "Por ciclo: 170 s − 45 s = 125 s (−73,5%).\nPor turno: 125 s × 30 ciclos = 3.750 s, cerca de 62 min.\nPor mês: 3.750 s × 22 dias = 82.500 s = 1.375 min, cerca de 22,9 h.\nValor: 22,9 h × R$25 ≈ R$573 por mês por operador, cerca de R$6.900 por ano.\nPremissas a declarar: 30 ciclos por turno, 22 dias úteis e R$25 por hora. Até ser medido depois da mudança, é projeção."
+            "gabarito": "Por ciclo: 170 s − 45 s = 125 s (−73,5%).\nPor turno: 125 s × 30 ciclos = 3.750 s, cerca de 62 min.\nPor mês: 3.750 s × 22 dias = 82.500 s = 1.375 min, ou 22,92 h.\nValor: 22,92 h × R$25 = R$572,92 por mês por operador (os slides arredondam para R$572), cerca de R$6.875 por ano.\nPremissas a declarar: 30 ciclos por turno, 22 dias úteis e R$25 por hora. Até ser medido depois da mudança, é projeção."
           },
           {
             "tipo": "lista",
@@ -1856,6 +1961,37 @@
               "Capacidade sem estudo completo: tempo disponível no turno ÷ tempo de ciclo dá quantas execuções cabem no dia. É uma estimativa teórica, mas útil.",
               "Para cada melhoria, registre três números: o valor atual (linha de base), o valor futuro estimado (com a premissa) e como e quando o resultado será conferido."
             ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício integrador: Distribuidora Luar",
+            "enunciado": "Distribuidora de alimentos não perecíveis no interior do RN, com 4 operadores, 20 pedidos por dia e 22 dias de trabalho por mês. A visita levantou três problemas. Para cada um, diga qual dos 8 desperdícios é, qual abordagem do TO-BE usar e por quê, e projete o ganho. Declare as premissas.",
+            "tabela": {
+              "colunas": [
+                "Problema",
+                "O que a visita mediu"
+              ],
+              "linhas": [
+                [
+                  "P1. Separação de pedidos",
+                  "Cada operador tem seu método. Cada pedido leva de 15 a 42 min (média de 28 min). 30% dos pedidos saem com ao menos 1 item errado, e cada erro custa 90 min de trabalho (devolução, reprocessamento e reentrega)."
+                ],
+                [
+                  "P2. O pedido vira três registros",
+                  "O pedido chega por WhatsApp, o gerente digita no sistema, imprime e leva ao depósito. A transcrição leva 8 min por pedido, e 2 pedidos por semana chegam ao depósito com item errado."
+                ],
+                [
+                  "P3. Conferência dupla no recebimento",
+                  "A cada entrega de fornecedor, 2 operadores conferem juntos, item a item, por 90 min. São 3 entregas por semana, e os dois fazem exatamente a mesma verificação."
+                ]
+              ]
+            },
+            "tarefas": [
+              "Para P1, P2 e P3: qual desperdício é, qual abordagem do TO-BE e por quê?",
+              "Projete o ganho mensal do P1 se os erros caírem de 30% para 5%. Considere R$10 por hora de trabalho no retrabalho.",
+              "Bônus: se o tempo médio de separação cair de 28 para 20 min, quantas horas por mês são liberadas?"
+            ],
+            "gabarito": "Base do cálculo: 20 pedidos por dia × 22 dias = 440 pedidos por mês.\n\nP1. Retrabalho e defeito → padronizar: checklist de separação e conferência antes de fechar a caixa.\n• Hoje: 30% × 440 = 132 pedidos com erro. Meta: 5% × 440 = 22. São 110 retrabalhos evitados por mês.\n• Cada retrabalho: 90 min × R$10 por hora = R$15. Ganho: 110 × R$15 = R$1.650 por mês.\n• Bônus: 8 min × 440 pedidos = 3.520 min, cerca de 58,7 h por mês liberadas.\n\nP2. Processamento impróprio → eliminar primeiro: o cliente faz o pedido num formulário digital que cai direto no sistema. Se for inviável, automatizar a passagem do WhatsApp para o sistema. Ganho: 8 min × 440 = 58,7 h por mês, mais o custo dos 2 erros por semana evitados.\n\nP3. Espera (os dois param juntos na mesma conferência; também dá para ver como processamento impróprio, a mesma verificação feita duas vezes) → simplificar: 1 operador confere e o supervisor valida só os totais. Ganho: 3 entregas × 4 semanas × 90 min = 18 h por mês de 1 operador, liberadas para a separação. É ganho de capacidade, não custo direto.\n\nGrupos com premissas diferentes chegam a ganhos diferentes. Por isso as premissas vão escritas junto do número."
           },
           {
             "tipo": "destaque",
@@ -1901,7 +2037,7 @@
               "62,5 h"
             ],
             "correta": 0,
-            "explicacao": "125 s × 30 × 22 = 82.500 s = 1.375 min, cerca de 22,9 h por mês, que a R$25 por hora valem cerca de R$573 por operador."
+            "explicacao": "125 s × 30 × 22 = 82.500 s = 1.375 min, cerca de 22,9 h por mês, que a R$25 por hora valem R$572,92 por operador."
           }
         ]
       },
@@ -1919,7 +2055,8 @@
               "Os números coletados nas visitas (a linha de base).",
               "Onde isso afeta o resultado do cliente.",
               "O que muda no TO-BE.",
-              "Quais indicadores melhoram e a projeção, com as premissas."
+              "Quais indicadores melhoram e a projeção, com as premissas.",
+              "Na prática, três partes: antes (a linha de base medida na visita), depois (o processo novo e a lógica da decisão: eliminar? padronizar?) e projeção (o ganho em faixa, com premissas: \"estimamos entre X e Y por mês, assumindo Z execuções por turno\")."
             ]
           },
           {
@@ -1965,6 +2102,15 @@
             "tipo": "destaque",
             "titulo": "Para o gerente",
             "texto": "Dedique mais presença aos projetos difíceis e menos onde a equipe já anda sozinha. Dê a cada consultor uma frente para dominar, como apresentar o dashboard ao cliente: é assim que ele ganha segurança para conduzir reuniões."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Caixa de ferramentas: o que levar daqui",
+            "itens": [
+              "Checklist de imersão: tempo de ciclo cronometrado, frequência de interrupção, volume processado, taxa de erro e pessoas e tempo envolvidos.",
+              "Critério do TO-BE: para cada problema, eliminar → padronizar → simplificar → ressequenciar → automatizar, registrando qual foi escolhido e por quê.",
+              "Template de estimativa: o que foi medido + execuções por período + resultado em faixa + premissas declaradas, na estrutura antes × depois × projeção."
+            ]
           },
           {
             "tipo": "lista",
@@ -2023,28 +2169,38 @@
   {
     "id": "oficina-financas",
     "titulo": "Oficina de Escopos: Finanças",
-    "subtitulo": "Do controle à decisão: piso e teto de preço, margem por serviço, indicadores de gerenciamento e planejamento financeiro com premissas.",
+    "subtitulo": "Do controle à decisão: piso e teto de preço, margem por serviço, indicadores de gerenciamento, planejamento com premissas e dinheiro no tempo.",
     "publico": "Gerentes de projetos e quem estuda para o PSGP",
-    "duracao": "cerca de 1h10",
+    "duracao": "cerca de 1h50",
     "escopoId": "custeio-e-precificacao",
     "grupo": "Oficina de Escopos",
     "responsavel": {
       "nome": "Thiago Melo",
       "email": "thiagomelo@produtivajunior.com.br"
     },
-    "atualizado": "2026-11-30",
+    "atualizado": "2026-12-01",
     "fontes": [
       {
         "nome": "Oficina de Escopos: Finanças (resumo e transcrição da gravação, nov/2026)",
         "url": ""
+      },
+      {
+        "nome": "Oficina de Escopos: Finanças (slides, nov/2026)",
+        "url": ""
       }
     ],
+    "slides": {
+      "nome": "Slides da Oficina de Escopos: Finanças",
+      "arquivo": "materiais/oficina-de-escopos-financas.pdf",
+      "paginas": 54,
+      "mb": 3.2
+    },
     "modulos": [
       {
         "id": "controle-a-decisao",
         "titulo": "Do controle à decisão",
         "resumo": "O que um projeto financeiro entrega hoje, o que muda quando ele entrega decisão e em que ordem os escopos financeiros entram.",
-        "minutos": 8,
+        "minutos": 10,
         "blocos": [
           {
             "tipo": "texto",
@@ -2074,17 +2230,54 @@
                 "O que o cliente leva",
                 "Rotina organizada",
                 "Decisão tomada e acompanhada"
+              ],
+              [
+                "O que o cliente diz",
+                "\"Está bonito. E o que eu faço com isso?\"",
+                "\"Quando começamos?\""
               ]
             ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Do número à decisão em 4 passos",
+            "colunas": [
+              "Passo",
+              "Pergunta",
+              "O que fazer"
+            ],
+            "linhas": [
+              [
+                "1. Ler",
+                "O que o número diz?",
+                "Compare, separe e ache onde está o desvio"
+              ],
+              [
+                "2. Decidir",
+                "Qual alavanca mexer?",
+                "Preço, custo, mix, prazo ou corte"
+              ],
+              [
+                "3. Projetar",
+                "Quanto isso vale?",
+                "Com premissas e faixas, não com um número único"
+              ],
+              [
+                "4. Acompanhar",
+                "Deu certo?",
+                "Compare o previsto com o realizado"
+              ]
+            ],
+            "nota": "Na oficina, o ponto de partida é um controle já feito: fluxo de caixa em dia, contas a pagar e a receber, plano de contas e centros de custo, gastos classificados e painel no ar. O foco não é montar o controle, e sim usar o que ele entrega."
           },
           {
             "tipo": "lista",
             "titulo": "A ordem dos escopos financeiros",
             "itens": [
-              "1. Controle financeiro: classificação dos gastos, fluxo de caixa, contas a pagar e a receber e painel.",
-              "2. Custeio e precificação: custo e margem de cada serviço, piso e teto de preço e produtos mais importantes.",
-              "3. Gerenciamento financeiro: indicadores e decisões (o que cortar, priorizar ou reprecificar) e análise da DRE.",
-              "4. Planejamento financeiro: premissas, cenários e projeções. É opcional e só se faz com dados."
+              "1. Controle financeiro (\"Para onde está indo o meu dinheiro?\"): classificação dos gastos, fluxo de caixa, contas a pagar e a receber e painel.",
+              "2. Custeio e precificação (\"Quanto custa cada serviço e por quanto devo vender?\"): custo e margem de cada serviço, piso e teto de preço e produtos mais importantes.",
+              "3. Gerenciamento financeiro (\"Onde estou perdendo dinheiro e o que faço agora?\"): indicadores e decisões (o que cortar, priorizar e cobrar) e análise da DRE.",
+              "4. Planejamento financeiro (\"Nos próximos meses, o dinheiro vai dar?\"): premissas, projeção de caixa e cenários. É opcional e só se faz com dados."
             ]
           },
           {
@@ -2144,7 +2337,7 @@
         "id": "preco-piso-teto-margem",
         "titulo": "Preço: piso, teto e margem",
         "resumo": "A diferença entre markup e margem, por que o markup sozinho não basta e como piso, teto e margem de contribuição definem o preço.",
-        "minutos": 12,
+        "minutos": 14,
         "blocos": [
           {
             "tipo": "lista",
@@ -2197,14 +2390,26 @@
             "titulo": "Por que só o markup não basta",
             "itens": [
               "Olha só para dentro: com custo de R$ 80 e markup de 1,5, o preço seria R$ 120, mas o mais caro do mercado cobra R$ 105. A conversa deixa de ser qual markup usar e passa a ser como baixar o custo ou posicionar melhor o serviço.",
-              "Esconde o peso do fixo: R$ 50 mil de fixos numa receita de R$ 200 mil são 25%. Se a receita cai para R$ 150 mil, os mesmos fixos viram 33,3%, e o preço calculado deixa de cobrir a estrutura.",
-              "Um percentual para tudo: cada produto tem custo e margem diferentes. O mesmo markup deixa uns caros demais para o mercado e outros sem lucro."
+              "Esconde o peso do fixo: R$ 50 mil de fixos numa receita de R$ 200 mil são 25%. Se a receita cai 20%, para R$ 160 mil, os mesmos fixos passam a pesar 31,25%, e o preço calculado deixa de cobrir a estrutura.",
+              "Um percentual para tudo: cada produto tem custo e margem diferentes. O mesmo markup deixa uns caros demais para o mercado e outros sem lucro. Um serviço pode aguentar 40% de markup, e outro, só 10%."
             ]
           },
           {
             "tipo": "texto",
             "titulo": "Piso e teto",
             "texto": "Piso é o menor preço que ainda se paga. No limite, é só o custo variável, usado em promoções de volume quando a estrutura já é paga pelos outros produtos. No dia a dia, o piso é o custo variável mais a fatia dos fixos dividida pelo volume que se espera vender.\n\nTeto é o que o mercado aceita, levantado com cliente oculto e análise de concorrentes. Só dá para passar dele com um diferencial claro ou uma marca reconhecida. Em serviços o teto é menos preciso, porque cada concorrente tem estrutura e entrega diferentes.\n\nO preço certo fica na faixa entre os dois (por exemplo, de R$ 80 a R$ 105) e respeita a margem de contribuição de cada serviço."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Piso sustentável e ponto de equilíbrio",
+            "formula": "Piso sustentável = custo variável + custos fixos ÷ volume esperado",
+            "legenda": [
+              "Ex.: R$ 80 + R$ 15.000 ÷ 1.000 serviços = R$ 95",
+              "Ponto de equilíbrio = fixos ÷ sobra por serviço. Com preço de R$ 100: R$ 15.000 ÷ R$ 20 = 750 serviços",
+              "Vendendo 1.000, o volume fica 250 acima do equilíbrio: folga de 25%, a margem de segurança",
+              "Se o volume esperado cai para 750, o piso sobe para R$ 100: quanto menos se vende, mais o preço carrega a estrutura"
+            ],
+            "texto": "O piso mínimo (só o variável, R$ 80) serve apenas para uma promoção pontual: cobre o variável, mas não paga a estrutura."
           },
           {
             "tipo": "formula",
@@ -2253,7 +2458,7 @@
           {
             "pergunta": "Por que um markup com os fixos em percentual pode deixar de cobrir a estrutura?",
             "opcoes": [
-              "Porque, se o volume vendido cai, os mesmos fixos passam a pesar mais sobre a receita, por exemplo de 25% para 33,3%",
+              "Porque, se o volume vendido cai, os mesmos fixos passam a pesar mais sobre a receita, por exemplo de 25% para 31,25%",
               "Porque o markup já inclui o lucro",
               "Porque o markup só vale para serviços",
               "Porque os custos fixos mudam de valor todo mês"
@@ -2277,8 +2482,8 @@
       {
         "id": "portfolio-receita-margem",
         "titulo": "Portfólio: qual serviço merece atenção",
-        "resumo": "Como cruzar receita e margem para decidir o que reprecificar, proteger, impulsionar ou descontinuar, com o exercício da clínica de exames.",
-        "minutos": 15,
+        "resumo": "Como cruzar receita e margem para decidir o que proteger, reprecificar, empurrar ou revisar, com o exercício da Clínica Vitalis.",
+        "minutos": 18,
         "blocos": [
           {
             "tipo": "texto",
@@ -2296,25 +2501,26 @@
             "linhas": [
               [
                 "Alta",
-                "Baixa",
-                "Reprecificar ou reduzir o custo: é onde uma mudança pequena mais mexe no resultado"
+                "Alta",
+                "Proteger: não mexa no preço sem testar"
               ],
               [
                 "Alta",
-                "Alta",
-                "Proteger: manter o preço e empurrar a venda; é o produto ideal"
+                "Baixa",
+                "Reprecificar (ou reduzir o custo): é a maior alavanca de caixa do portfólio"
               ],
               [
                 "Baixa",
                 "Alta",
-                "Impulsionar: pacotes, combos e oferta ativa, porque sobra muito em cada venda"
+                "Empurrar: venda mais, com pacotes, combos e indicação"
               ],
               [
                 "Baixa",
                 "Baixa",
-                "Descontinuar, ou reduzir muito o custo até a margem valer a pena"
+                "Revisar: reduza o custo ou descontinue"
               ]
-            ]
+            ],
+            "nota": "A curva ABC ordena os serviços pelo faturamento: A são os poucos que concentram a maior parte da receita, C os muitos que pesam pouco. Sozinha ela não decide: cruze com a margem."
           },
           {
             "tipo": "tabela",
@@ -2328,13 +2534,13 @@
             "linhas": [
               [
                 "P",
-                "R$ 30",
+                "R$ 30 (30%)",
                 "100",
                 "R$ 3.000"
               ],
               [
                 "Q",
-                "R$ 150",
+                "R$ 150 (50%)",
                 "10",
                 "R$ 1.500"
               ]
@@ -2349,7 +2555,7 @@
           {
             "tipo": "exercicio",
             "titulo": "Clínica de exames: o que fazer com cada serviço",
-            "enunciado": "Uma clínica tem três serviços e R$ 58.000 de custos fixos por mês. O preço de mercado do ultrassom fica entre R$ 160 e R$ 175.",
+            "enunciado": "A Clínica Vitalis tem três serviços e R$ 58.000 de custos fixos por mês. Os convênios pagam tabela fixa nos exames de sangue. Os concorrentes cobram de R$ 160 a R$ 175 pelo ultrassom.",
             "tabela": {
               "colunas": [
                 "Serviço",
@@ -2382,7 +2588,7 @@
               "Calcule a receita, a margem de contribuição (MC) e o peso de cada serviço na receita e na MC.",
               "Calcule o resultado do mês, o ponto de equilíbrio em reais e a margem de segurança.",
               "Classifique cada serviço no quadrante receita × margem e diga o que fazer com ele.",
-              "Quanto o resultado sobe se o ultrassom passar a custar R$ 165, com o mesmo volume?"
+              "Se o ultrassom subir de R$ 150 para R$ 165, quanto a clínica ganha por mês? Até que queda de volume o reajuste ainda compensa?"
             ],
             "gabaritoTabela": {
               "colunas": [
@@ -2428,7 +2634,7 @@
                 ]
               ]
             },
-            "gabarito": "Resultado do mês: R$ 66.600 de MC − R$ 58.000 de fixos = R$ 8.600.\nPonto de equilíbrio: R$ 58.000 ÷ 30,41% ≈ R$ 190,7 mil de receita.\nMargem de segurança: (R$ 219.000 − R$ 190.700) ÷ R$ 219.000 ≈ 12,9%. Se a receita cair cerca de 13%, a clínica empata.\n\nDecisões:\n• Exame de sangue (49% da receita e a maior fatia da MC): proteger. Manter o preço e buscar mais volume com campanhas, sem dar desconto.\n• Ultrassom (34% da receita, mas MC de só 20%): reprecificar. Há espaço até o teto do mercado, de R$ 160 a R$ 175.\n• Ecocardiograma (receita baixa, MC de 43%): impulsionar, por exemplo em pacotes e check-ups.\n\nProjeção: com o ultrassom a R$ 165, a MC sobe R$ 15 por exame. São 500 exames × R$ 15 = +R$ 7.500 por mês, e o resultado passa de R$ 8.600 para R$ 16.100, se o volume se mantiver. Apresente como projeção e deixe a premissa clara."
+            "gabarito": "Resultado do mês: R$ 66.600 de MC − R$ 58.000 de fixos = R$ 8.600 (3,9% da receita).\nPonto de equilíbrio: R$ 58.000 ÷ 30,41% ≈ R$ 190.721 de receita. De cada R$ 100 vendidos, sobram R$ 30,41 para pagar os fixos.\nMargem de segurança: (R$ 219.000 − R$ 190.721) ÷ R$ 219.000 ≈ 12,9%. A receita pode cair 12,9% antes de dar prejuízo.\n\nDecisões:\n• Exame de sangue (A: 49% da receita e 54% da MC): proteger. O preço é a tabela dos convênios, então a alavanca é manter o volume.\n• Ultrassom (B: 34% da receita, mas MC de só 20%): reprecificar. O mercado cobra de R$ 160 a R$ 175, então há espaço até o teto.\n• Ecocardiograma (C: só 16% da receita, mas MC de 43%): empurrar, por exemplo em pacotes e check-ups.\n\nUltrassom a R$ 165: a MC por exame sobe de R$ 30 para R$ 45 (27,3%).\n• Com o mesmo volume (500 exames): +R$ 7.500 por mês, e o resultado passa de R$ 8.600 para R$ 16.100.\n• Com volume 10% menor (450): +R$ 5.250. Com volume 20% menor (400): +R$ 3.000.\n• O reajuste só deixa de compensar se o volume cair mais de 33%, para menos de 333 exames (R$ 15.000 ÷ R$ 45).\nApresente como projeção e deixe as premissas claras."
           }
         ],
         "ferramentas": [
@@ -2450,15 +2656,15 @@
             "explicacao": "Ele já vende bem; melhorar a margem dele é a mudança que mais mexe no resultado."
           },
           {
-            "pergunta": "No exercício da clínica, por que não baixar o preço do exame de sangue para vender mais?",
+            "pergunta": "No exercício da clínica, qual é a alavanca para o exame de sangue?",
             "opcoes": [
-              "Porque ele tem o menor volume",
-              "Porque ele responde por 54% da MC: baixar o preço reduz a sobra que paga a estrutura, então o volume deve crescer por outras estratégias",
-              "Porque o mercado cobra menos por ele",
-              "Porque ele está abaixo do ponto de equilíbrio"
+              "Reprecificar até o teto do mercado",
+              "Manter o volume: o preço é a tabela dos convênios, e o serviço responde por 54% da MC",
+              "Descontinuar, porque a margem por exame é baixa",
+              "Dar desconto para ganhar volume"
             ],
             "correta": 1,
-            "explicacao": "O exame de sangue é o serviço a proteger. Desconto reduziria a MC que paga os fixos; o volume pode crescer com campanhas."
+            "explicacao": "O exame de sangue é o serviço a proteger: traz 49% da receita e 54% da MC, e o preço é fixado pelos convênios. A alavanca é manter o volume."
           },
           {
             "pergunta": "A clínica fatura R$ 219 mil e tem ponto de equilíbrio de R$ 190,7 mil. O que significa a margem de segurança de 12,9%?",
@@ -2476,8 +2682,8 @@
       {
         "id": "gerenciamento-indicadores",
         "titulo": "Gerenciamento financeiro: indicadores que viram decisão",
-        "resumo": "Que decisão cada indicador apoia, como investigar uma margem em queda e por que priorizar gastos e cobrar bem fazem parte do gerenciamento.",
-        "minutos": 12,
+        "resumo": "Que decisão cada indicador apoia, como investigar uma margem em queda, como ordenar os cortes com notas de 1 a 5 e cobrar pela régua, com o exercício da Costa Leste.",
+        "minutos": 25,
         "blocos": [
           {
             "tipo": "texto",
@@ -2488,60 +2694,267 @@
             "titulo": "Cada indicador, uma decisão",
             "colunas": [
               "Indicador",
+              "Como calcular",
               "Pergunta que responde",
-              "Decisão que apoia"
+              "Decisão que habilita"
             ],
             "linhas": [
               [
                 "Margem líquida",
-                "O negócio está ficando mais ou menos lucrativo?",
-                "Se cai, ir produto a produto atrás de onde ganhar mais"
+                "Resultado do mês ÷ receita do mês",
+                "O negócio está mais ou menos lucrativo?",
+                "Mexer em preço, custo ou mix"
               ],
               [
-                "MC por categoria (família de produtos)",
+                "Margem de contribuição por categoria",
+                "(Receita − custos variáveis) ÷ receita, de cada categoria",
                 "Quem paga a estrutura?",
-                "Priorizar a venda de quem tem margem boa; reprecificar ou cortar custo de quem tem margem ruim"
+                "Priorizar a venda ou reprecificar"
               ],
               [
                 "Ponto de equilíbrio e margem de segurança",
-                "Quanto preciso vender? Quanto a receita pode cair?",
-                "Metas de venda, limite de gastos e investimentos"
+                "Equilíbrio = fixos ÷ MC%. Segurança = (receita − equilíbrio) ÷ receita",
+                "Quanto a receita pode cair antes do prejuízo?",
+                "Quão agressivo pode ser um corte ou um investimento"
               ],
               [
-                "Inadimplência",
-                "Quem não está pagando?",
-                "Quem cobrar e como (régua de cobrança)"
+                "Inadimplência por faixa de atraso",
+                "Soma do que venceu e não foi pago, separada por dias de atraso",
+                "Quanto dinheiro está parado com o cliente?",
+                "Quem cobrar primeiro"
               ],
               [
-                "Prazo médio de recebimento e de pagamento",
-                "Em quantos dias recebo e pago?",
-                "Quando o dinheiro entra e sai: planejar o caixa"
+                "Prazo de receber × prazo de pagar",
+                "Dias médios da venda até receber, menos dias médios da compra até pagar",
+                "Quem está financiando quem?",
+                "Negociar prazos com clientes e fornecedores"
               ]
-            ]
+            ],
+            "nota": "Indicador sem pergunta é enfeite no painel. Antes de montar, escreva a decisão que ele vai ajudar a tomar."
           },
           {
             "tipo": "lista",
             "titulo": "A margem caiu: preço, custo ou mix?",
             "itens": [
-              "Preço: houve desconto ou o preço ficou defasado. Rever o preço ou tirar o desconto.",
-              "Custo: algum custo subiu. Renegociar com fornecedores, cortar gastos ou otimizar o processo.",
-              "Mix: passou a vender mais o produto de margem baixa. A margem média cai mesmo sem mudar preço nem custo; o caminho é focar nos produtos de margem maior, como as pizzarias fazem ao oferecer bebidas e sobremesas."
+              "Exemplo: a margem líquida de uma distribuidora caiu de 9% em julho para 7% em agosto e 5% em setembro. Teste três hipóteses.",
+              "Preço caiu? Veja se o preço médio por unidade vendida diminuiu ou se houve desconto demais. Decisão: rever descontos e reprecificar.",
+              "Custo subiu? Veja se o custo da mercadoria pesa mais sobre a receita ou se algum gasto fixo cresceu. Decisão: renegociar ou cortar o gasto.",
+              "Mix mudou? Veja se categorias de margem baixa passaram a ser a maior parte da venda: a margem média cai mesmo sem mudar preço nem custo. Decisão: priorizar as categorias de maior margem, como as pizzarias fazem ao oferecer bebidas e sobremesas."
             ]
           },
           {
-            "tipo": "texto",
-            "titulo": "Priorizar os gastos de 1 a 5",
-            "texto": "Classifique cada gasto pela importância para a operação. Numa dificuldade financeira, já se sabe o que cortar primeiro (benefícios não obrigatórios, programas de indicação) e o que não pode parar (sistemas essenciais, o que traz clientes). Decidir na hora, com a conta chegando, é tarde."
+            "tipo": "tabela",
+            "titulo": "Dê nota de 1 a 5 aos gastos desde o início",
+            "colunas": [
+              "Nota",
+              "O que significa",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "5",
+                "Para a operação se faltar",
+                "Energia e internet"
+              ],
+              [
+                "4",
+                "Prejudica a entrega",
+                "Software de gestão"
+              ],
+              [
+                "3",
+                "Reduz qualidade ou crescimento",
+                "Treinamentos"
+              ],
+              [
+                "2",
+                "Pode cortar em parte, se não houver retorno",
+                "Anúncios"
+              ],
+              [
+                "1",
+                "Sem efeito na entrega",
+                "Assinaturas sem uso"
+              ]
+            ],
+            "nota": "Quem dá a nota antes corta melhor depois: na hora do aperto, o corte já vem ordenado, começa pelas notas 1 e 2 e nunca toca na 5. Sem as notas, o corte vira discussão e atinge o que não devia. Crie a coluna \"nota\" no plano de contas do cliente, junto com a classificação dos gastos, e defina cada nota com o dono."
           },
           {
-            "tipo": "texto",
-            "titulo": "Cobrança também é gerenciamento",
-            "texto": "Dinheiro vendido e não recebido não paga nada. Uma régua de cobrança simples reduz muito a perda: lembrete automático pelo sistema, mensagem no dia do vencimento, cobrança frequente depois do atraso e lembrete antecipado para quem costuma atrasar."
+            "tipo": "tabela",
+            "titulo": "Régua de cobrança: quem cobrar primeiro",
+            "colunas": [
+              "Faixa",
+              "Atraso",
+              "O que fazer"
+            ],
+            "linhas": [
+              [
+                "A",
+                "1 a 15 dias",
+                "Lembrete amistoso e automático, por mensagem ou e-mail. Quase sempre foi esquecimento."
+              ],
+              [
+                "B",
+                "16 a 30 dias",
+                "Contato direto de uma pessoa, entendendo o motivo e propondo uma data de pagamento."
+              ],
+              [
+                "C",
+                "Mais de 30 dias",
+                "Negociação formal, acordo de parcelamento e pausa em novas vendas a prazo para esse cliente."
+              ]
+            ],
+            "nota": "Dinheiro vendido e não recebido não paga nada. A régua é uma sequência de ações combinada antes, conforme os dias de atraso: quanto mais velha a dívida, menor a chance de receber. Ajuda também avisar no dia do vencimento e mandar um lembrete antecipado para quem costuma atrasar."
           },
           {
             "tipo": "destaque",
             "titulo": "A DRE não se inventa",
             "texto": "A estrutura da DRE é padrão: vem da contabilidade. O projeto organiza e classifica os dados (plano de contas e centros de custo) para a DRE sair certa; não existe \"DRE própria\" do projeto. E a análise da DRE depende dos custos (CPV, CMV ou CSP): sem custeio, a DRE fica montada, mas não leva a uma decisão."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Costa Leste: como ler o painel de setembro",
+            "colunas": [
+              "Indicador",
+              "Como se chegou",
+              "O que significa"
+            ],
+            "linhas": [
+              [
+                "Margem bruta de 30%",
+                "(R$ 480.000 de receita − R$ 336.000 da mercadoria) ÷ R$ 480.000",
+                "De cada R$ 100 vendidos, R$ 70 pagam a mercadoria e R$ 30 sobram para despesas e lucro"
+              ],
+              [
+                "Ponto de equilíbrio de R$ 371 mil",
+                "R$ 82.000 de fixos ÷ 22,08% de MC (R$ 106.000 ÷ R$ 480.000)",
+                "A receita mínima para não ter prejuízo: de cada R$ 100 vendidos, sobram R$ 22,08 para pagar os fixos"
+              ],
+              [
+                "Margem de segurança de 22,6%",
+                "(R$ 480.000 − R$ 371.321) ÷ R$ 480.000",
+                "Quanto a receita pode cair antes do prejuízo. Quanto menor, mais perigoso perder cliente ou baixar preço"
+              ],
+              [
+                "Inadimplência de R$ 67,2 mil",
+                "Vendas vencidas e não pagas: R$ 67.200 ÷ R$ 480.000 = 14% da receita",
+                "Dinheiro já vendido que não entrou. Quanto mais velha a dívida, menor a chance de receber"
+              ],
+              [
+                "Receber em 38 dias × pagar em 21",
+                "38 − 21 = 17 dias. Venda de R$ 16 mil por dia × 17 dias",
+                "Nesses 17 dias a empresa paga do próprio bolso: cerca de R$ 272 mil de capital de giro financiado"
+              ]
+            ],
+            "nota": "A Costa Leste é uma distribuidora. Em setembro, faturou R$ 480 mil e teve resultado de R$ 24 mil (5% da receita), e a margem líquida vem caindo: 9% em julho, 7% em agosto e 5% em setembro. A margem bruta (30%) é maior que a MC (22,08%) porque a MC desconta também os outros custos variáveis, além da mercadoria."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Costa Leste: receita e margem por categoria",
+            "colunas": [
+              "Categoria",
+              "Receita",
+              "% da receita",
+              "MC %",
+              "MC em R$"
+            ],
+            "linhas": [
+              [
+                "Bebidas",
+                "R$ 200.000",
+                "41,7%",
+                "14%",
+                "R$ 28.000"
+              ],
+              [
+                "Mercearia",
+                "R$ 150.000",
+                "31,3%",
+                "21%",
+                "R$ 31.500"
+              ],
+              [
+                "Higiene e limpeza",
+                "R$ 80.000",
+                "16,7%",
+                "30%",
+                "R$ 24.000"
+              ],
+              [
+                "Congelados",
+                "R$ 50.000",
+                "10,4%",
+                "45%",
+                "R$ 22.500"
+              ],
+              [
+                "Total",
+                "R$ 480.000",
+                "100%",
+                "22,1%",
+                "R$ 106.000"
+              ]
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: cortar, priorizar e cobrar na Costa Leste",
+            "enunciado": "Com o painel de setembro e a margem por categoria da Costa Leste, decida o que cortar, o que priorizar e quem cobrar. Os gastos fixos somam R$ 82.000 por mês e já têm nota de prioridade (tabela abaixo). Os atrasos somam R$ 67.200: R$ 31.000 de 1 a 15 dias, R$ 18.200 de 16 a 30 dias e R$ 18.000 com mais de 30 dias. Quem compra bebidas costuma levar mercearia na mesma entrega.",
+            "tabela": {
+              "colunas": [
+                "Gasto fixo",
+                "R$ por mês",
+                "Nota"
+              ],
+              "linhas": [
+                [
+                  "Equipe operacional fixa",
+                  "26.000",
+                  "5"
+                ],
+                [
+                  "Aluguel do galpão",
+                  "16.000",
+                  "5"
+                ],
+                [
+                  "Equipe comercial fixa",
+                  "14.000",
+                  "4"
+                ],
+                [
+                  "Frota",
+                  "11.000",
+                  "4"
+                ],
+                [
+                  "Marketing e brindes",
+                  "6.000",
+                  "2"
+                ],
+                [
+                  "Consultorias e assinaturas diversas",
+                  "3.500",
+                  "1"
+                ],
+                [
+                  "Sistemas e software",
+                  "3.000",
+                  "4"
+                ],
+                [
+                  "Eventos e confraternizações",
+                  "2.500",
+                  "1"
+                ]
+              ]
+            },
+            "tarefas": [
+              "Cortar: escolha 2 gastos para cortar, justifique pela nota e calcule o novo resultado do mês.",
+              "Priorizar: que categorias a equipe comercial deve empurrar? Quanto a MC mudaria se R$ 20 mil de vendas saíssem de Bebidas para Congelados? Qual o risco?",
+              "Cobrar: por qual faixa de atraso começar, e por quê?"
+            ],
+            "gabarito": "1. Cortar: eventos e confraternizações (R$ 2.500) e consultorias e assinaturas diversas (R$ 3.500), as duas notas 1. São R$ 6.000 por mês: o resultado sobe de R$ 24.000 para R$ 30.000 (6,25% da receita), ou +R$ 72 mil por ano. Nota 5 não se corta. Marketing (nota 2) só em parte, e se os dados mostrarem baixo retorno.\n\n2. Priorizar: Congelados (MC de 45%) e Higiene e limpeza (30%). Mover R$ 20 mil de vendas de Bebidas (14%) para Congelados (45%) rende R$ 20.000 × (45% − 14%) = +R$ 6.200 de MC por mês. Risco: bebidas puxam a mercearia na mesma entrega; não tire o foco delas de uma vez.\n\n3. Cobrar: comece pela faixa de mais de 30 dias (R$ 18.000), a mais velha e com menor chance de recuperação. Em seguida, a de 16 a 30 dias (R$ 18.200). A de 1 a 15 dias (R$ 31.000) fica no lembrete automático."
           }
         ],
         "ferramentas": [
@@ -2584,14 +2997,25 @@
             ],
             "correta": 0,
             "explicacao": "A DRE é um demonstrativo padrão da contabilidade, pelo regime de competência. O projeto garante a classificação dos dados; a análise precisa dos custos."
+          },
+          {
+            "pergunta": "Pela régua de cobrança da oficina, por qual faixa de atraso começar a cobrar?",
+            "opcoes": [
+              "Pela de 1 a 15 dias, porque é o maior valor",
+              "Pela de mais de 30 dias, a mais velha e com menor chance de recuperação",
+              "Por todas ao mesmo tempo, com o mesmo tratamento",
+              "Pela de 16 a 30 dias, porque ainda é recente"
+            ],
+            "correta": 1,
+            "explicacao": "Quanto mais velha a dívida, menor a chance de receber. Na Costa Leste, a cobrança começa pelos R$ 18.000 com mais de 30 dias; a faixa de 1 a 15 dias fica no lembrete automático, porque quase sempre é esquecimento."
           }
         ]
       },
       {
         "id": "planejamento-premissas",
         "titulo": "Planejamento financeiro com premissas",
-        "resumo": "Os tipos de planejamento, como definir e acompanhar premissas, montar o fluxo de caixa projetado, a DRE projetada e cenários com motivo.",
-        "minutos": 15,
+        "resumo": "Os tipos de planejamento, como definir e revisar premissas, como montar o fluxo de caixa e a DRE projetados, cenários por evento e o previsto × realizado, com o exercício da Pavimax.",
+        "minutos": 25,
         "blocos": [
           {
             "tipo": "texto",
@@ -2603,25 +3027,26 @@
             "colunas": [
               "Tipo",
               "Pergunta",
-              "Como"
+              "Ferramenta"
             ],
             "linhas": [
               [
-                "De caixa",
-                "Quando entra e quando sai cada valor?",
-                "Fluxo de caixa projetado, data a data"
+                "De caixa (3 a 12 meses)",
+                "Vai faltar dinheiro?",
+                "Fluxo de caixa projetado: o saldo mês a mês, com entradas e saídas"
               ],
               [
-                "De resultado",
-                "Quanto vamos lucrar no período?",
-                "Orçamento e DRE projetada, metas de venda e limite de gastos"
+                "De resultado (1 ano)",
+                "Quanto vamos lucrar?",
+                "Orçamento e DRE projetada: metas de venda e limites de gasto"
               ],
               [
-                "De investimento",
-                "Vale a pena? Em quanto tempo se paga?",
-                "Um planejamento só do investimento, com payback, ROI e VPL"
+                "De investimento (longo prazo)",
+                "Vale a pena investir?",
+                "Payback e valor presente líquido: o que sai agora contra o que volta depois"
               ]
-            ]
+            ],
+            "nota": "Na prática eles se misturam. O orçamento mostra lucro, mas venda a prazo só vira dinheiro depois, e só o fluxo de caixa diz se dá para pagar as contas. Toda compra grande mexe nos dois: tira caixa agora e deve aumentar o resultado depois. E os cenários servem aos três: troque uma premissa e tudo se recalcula."
           },
           {
             "tipo": "tabela",
@@ -2630,70 +3055,315 @@
               "Premissa",
               "Valor",
               "De onde veio",
-              "Quem acompanha"
+              "Quem confirma",
+              "Revisar"
             ],
             "linhas": [
               [
                 "Saída de clientes",
                 "5% ao mês",
                 "Média dos últimos 12 meses",
-                "Financeiro"
+                "Financeiro",
+                "Todo mês"
               ],
               [
                 "Clientes novos",
                 "2 por mês",
-                "Conversão do comercial",
-                "Comercial"
+                "Propostas abertas × taxa de fechamento",
+                "Comercial",
+                "Todo mês"
               ],
               [
                 "Ticket médio",
                 "R$ 8.000",
-                "Histórico de vendas",
-                "Comercial"
+                "Contratos ativos hoje",
+                "Comercial",
+                "A cada reajuste"
               ]
             ],
-            "nota": "Parta de 6 a 12 meses de histórico e ajuste pelo que já se sabe que vai mudar: cliente que entra ou sai, reajuste de preço, projeto pausado. Registre a fonte e o dono de cada premissa e revise. Se o cliente não gostou do resultado, discuta as premissas, não o número final."
+            "nota": "Parta do histórico: a média dos últimos 6 a 12 meses ou, se há sazonalidade (chuva, datas fortes), o mesmo mês do ano anterior. Ajuste pelo que já se sabe que vai mudar (contrato novo, reajuste, obra parada, cliente saindo): pergunte ao dono e à equipe. Registre de onde veio cada premissa, quem confirma e quando será revista. Se o cliente discordar do resultado, a conversa é sobre a premissa, não sobre o número final."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Da premissa à projeção",
+            "formula": "Clientes no mês seguinte = clientes ativos − saídas + novos",
+            "legenda": [
+              "Hoje: 20 clientes ativos × R$ 8.000 = R$ 160.000 por mês",
+              "Saída de 5% = 1 cliente; entram 2 novos; ticket sem reajuste",
+              "Mês seguinte: 20 − 1 + 2 = 21 clientes × R$ 8.000 = R$ 168.000"
+            ],
+            "texto": "Mude a premissa e a projeção se refaz."
           },
           {
             "tipo": "formula",
             "titulo": "Fluxo de caixa projetado",
             "formula": "Saldo final = saldo inicial + entradas − saídas",
             "legenda": [
-              "Entradas na data em que o dinheiro entra, considerando o prazo médio de recebimento",
-              "Saídas: variáveis ligadas às vendas e fixos com data conhecida (folha, aluguel, parcelas, impostos)",
-              "Ache o mês de menor saldo e aja antes: adiar o que não é essencial, negociar prazos ou prever recursos"
+              "Saldo inicial: o dinheiro que está de fato no banco no primeiro dia",
+              "Entradas: as vendas convertidas em recebimentos pelo prazo. Se 50% é à vista e 50% em 30 dias, metade entra no mês e metade no seguinte",
+              "Saídas: custos variáveis (% das vendas), fixos, parcelas e impostos, no mês em que são pagos",
+              "O saldo final vira o saldo inicial do mês seguinte. Vale a data em que o dinheiro entra e sai, não a data da venda",
+              "Ache o pior mês (o de menor saldo), defina um saldo mínimo de segurança e aja antes de chegar nele"
             ]
           },
           {
             "tipo": "texto",
             "titulo": "DRE projetada",
-            "texto": "Projete a receita e aplique as proporções do negócio. Exemplo: receita 100%; custos variáveis 60%, sobra uma margem de contribuição de 40%; fixos de 30%, resultado de 10%. Os variáveis acompanham a projeção de vendas; os fixos são listados um a um, porque se sabe quanto e quando se paga cada um.\n\nO orçamento e a DRE olham a competência (quando a venda acontece); o fluxo de caixa olha quando o dinheiro entra."
+            "texto": "Projete a receita pelas premissas, aplique o % de custo variável do histórico, liste os fixos linha a linha (com a nota de 1 a 5) e compare o resultado com a meta. Exemplo: receita de R$ 200.000 (100%); custos variáveis de R$ 120.000 (60%), que deixam uma margem de contribuição de R$ 80.000 (40%); fixos de R$ 60.000 (30%) e resultado de R$ 20.000 (10%). O ponto de equilíbrio desse orçamento é R$ 60.000 ÷ 40% = R$ 150.000.\n\nO orçamento conta quando a venda acontece; o fluxo de caixa, quando o dinheiro entra. A empresa pode ter lucro e caixa negativo."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cenário bom tem nome: o evento",
+            "colunas": [
+              "Evento",
+              "Premissa que muda",
+              "Ação preparada"
+            ],
+            "linhas": [
+              [
+                "Perda do maior cliente",
+                "Receita −25% a partir do mês 3",
+                "Cortar gastos de nota 1 e 2 e renegociar prazos"
+              ],
+              [
+                "Atraso no recebimento",
+                "Prazo de receber sobe de 30 para 45 dias",
+                "Reforçar a cobrança ou buscar capital de giro"
+              ],
+              [
+                "Alta do insumo",
+                "Custo variável +8%",
+                "Repassar ao preço, dentro do teto do mercado"
+              ]
+            ],
+            "nota": "Cenário por humor (otimista +10%, pessimista −10%) não diz a ninguém o que fazer. O cenário por evento nomeia o que pode acontecer, a premissa que muda e a ação já preparada. Se um cliente é metade da receita, perdê-lo é o maior risco, e diversificar é urgente."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Prazo médio de recebimento",
+            "formula": "Prazo médio = soma de (valor × dias até receber) ÷ soma dos valores",
+            "legenda": [
+              "Projetos de R$ 30 mil (recebido em 15 dias), R$ 50 mil (30 dias) e R$ 20 mil (60 dias)",
+              "(30 × 15 + 50 × 30 + 20 × 60) ÷ 100 = 31,5 dias",
+              "É uma média ponderada: projetos de valor maior pesam mais"
+            ],
+            "texto": "O caixa conta quando o cliente paga, não quando o projeto fecha. Se você supõe 30 dias e ele paga em 45, aparece um buraco que ninguém previu. Ache o prazo real no contas a receber (data da venda ou do vencimento contra a data em que o dinheiro entrou) e, em projetos por etapas, registre cada parcela com a data prevista e a real. É a premissa do cenário \"atraso no recebimento\"; sem o prazo real, o cenário vira chute."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Previsto × realizado: o planejamento vivo",
+            "colunas": [
+              "Mês",
+              "Previsto",
+              "Realizado",
+              "Desvio"
+            ],
+            "linhas": [
+              [
+                "Mês 1",
+                "190",
+                "171",
+                "−10%"
+              ],
+              [
+                "Mês 2",
+                "200",
+                "176",
+                "−12%"
+              ],
+              [
+                "Mês 3",
+                "190",
+                "190",
+                "0%"
+              ],
+              [
+                "Mês 4",
+                "185",
+                "157",
+                "−15,1%"
+              ],
+              [
+                "Mês 5",
+                "175",
+                "158",
+                "−9,7%"
+              ],
+              [
+                "Mês 6",
+                "160",
+                "160",
+                "0%"
+              ],
+              [
+                "Total",
+                "1.100",
+                "1.012",
+                "−8,0%"
+              ]
+            ],
+            "nota": "Receita de uma empresa de serviços, em R$ mil. Todo mês, compare, registre a causa de cada desvio relevante e ajuste a premissa que errou. Projeção que ninguém confere vira ficção."
           },
           {
             "tipo": "lista",
-            "titulo": "Cenários com motivo",
+            "titulo": "Ajustar ou criar uma premissa?",
             "itens": [
-              "Pessimista: perda do maior cliente (se um cliente é metade da receita, esse é o maior risco e diversificar é urgente), atraso de 10 dias nos recebimentos, alta de um insumo, saída de clientes subindo de 10% para 20%.",
-              "Otimista: o maior cliente indica outros, o insumo fica mais barato.",
-              "Realista: as premissas do histórico.",
-              "\"Aumentei 10%\" não é cenário. Todo cenário precisa dizer por que o número muda, e 10% pode ser muito ou pouco dependendo do negócio."
+              "Premissa errada: o número estava fora da realidade. Ajuste o valor. Ex.: previmos saída de 5% dos clientes, o real foi 8%; a premissa passa a 8%.",
+              "Premissa que faltava: o desvio não cabe em nenhuma premissa existente. Crie uma nova. Ex.: a receita caiu porque um cliente grande paga com atraso; nasce a premissa \"prazo desse cliente\".",
+              "Fato novo: algo mudou no mundo do cliente (aluguel reajustado em março, contrato novo, máquina nova). Crie a premissa com a data de início.",
+              "Nunca apague a premissa antiga: guarde a versão, o motivo e a data, e revise todo mês, junto com o previsto × realizado."
             ]
           },
           {
-            "tipo": "texto",
-            "titulo": "Acompanhar: previsto × realizado",
-            "texto": "Planejar sem acompanhar não adianta. Compare o previsto com o realizado todo mês. Num desvio grande, ou a premissa estava errada (ajuste o valor), ou faltou uma premissa (inclua e atualize o planejamento), ou há um gasto a investigar e reduzir.\n\nAntecipar recebíveis dá caixa agora, mas custa parte do valor. Use quando o caixa realmente precisa, comparando o custo com a alternativa."
-          },
-          {
             "tipo": "exercicio",
-            "titulo": "Dinheiro no tempo: a máquina vale a pena?",
-            "enunciado": "Uma máquina custa R$ 200 mil e gera R$ 10 mil por mês durante 24 meses. A taxa mínima de atratividade é de 1% ao mês.",
+            "titulo": "Exercício: o caixa da Pavimax aguenta a prensa?",
+            "enunciado": "A Pavimax faz blocos e pisos de concreto. Quando chove (abril a julho), as vendas caem. O dono quer comprar uma prensa nova e pergunta se o caixa aguenta. Hoje há R$ 60 mil no banco. Cada venda é recebida metade no mês e metade no mês seguinte. O custo variável é de 60% da venda, pago no mês, e os fixos são de R$ 70 mil por mês. A prensa custa R$ 200 mil à vista ou 12 parcelas de R$ 18 mil a partir de abril, e só melhora a produção em julho. Janeiro, como exemplo: entradas de 90 + 80 (metade da venda de dezembro) = 170; saídas de 108 + 70 = 178; saldo de 60 + 170 − 178 = 52.",
+            "tabela": {
+              "colunas": [
+                "Mês",
+                "Vendas (R$ mil)"
+              ],
+              "linhas": [
+                [
+                  "Dezembro",
+                  "160"
+                ],
+                [
+                  "Janeiro",
+                  "180"
+                ],
+                [
+                  "Fevereiro",
+                  "190"
+                ],
+                [
+                  "Março",
+                  "170"
+                ],
+                [
+                  "Abril",
+                  "130"
+                ],
+                [
+                  "Maio",
+                  "110"
+                ],
+                [
+                  "Junho",
+                  "120"
+                ]
+              ]
+            },
             "tarefas": [
-              "Quanto valem hoje R$ 10.000 recebidos daqui a 10 meses?",
-              "Calcule o valor presente dos ganhos e o VPL da máquina.",
-              "Compare o payback simples com o descontado."
+              "Monte o fluxo de caixa de fevereiro a junho, como no exemplo de janeiro: entradas (50% da venda do mês + 50% da venda do mês anterior), saídas (variável + fixos + parcela) e saldo final.",
+              "Em que mês o caixa fica negativo, e em quanto?",
+              "Escolha uma ação: pedir para as parcelas começarem só em julho ou cortar 10% dos fixos. Refaça o saldo de junho.",
+              "Desafio: quanto o parcelamento custa em juros, comparado aos R$ 200 mil à vista? E se a chuva for 20% mais forte em maio e junho?"
             ],
-            "gabarito": "VP = valor futuro ÷ (1 + i)ⁿ. R$ 10.000 daqui a 10 meses, a 1% ao mês, valem hoje 10.000 ÷ 1,01¹⁰ ≈ R$ 9.053.\n\nValor presente dos 24 ganhos de R$ 10 mil, a 1% ao mês: ≈ R$ 212,4 mil. VPL = 212,4 − 200 ≈ +R$ 12,4 mil. VPL positivo: o investimento rende mais que a taxa mínima e vale a pena.\n\nPayback simples: 200 ÷ 10 = 20 meses. Descontando a taxa de 1% ao mês, sobe para cerca de 22,4 meses, porque o dinheiro futuro vale menos hoje."
+            "gabarito": "O caixa fecha junho em −R$ 34 mil. O saldo cai desde abril, quando começam as parcelas e as vendas diminuem. Sem a prensa, junho fecharia com +R$ 20 mil.\n\nAções:\n• Parcelas só a partir de julho, quando a produção melhora: junho passa de −R$ 34 mil para +R$ 20 mil.\n• Cortar 10% dos fixos (R$ 7 mil por mês, nos seis meses): junho vai para +R$ 8 mil.\n\nDesafio:\n• Chuva: junho fecha negativo em todos os cenários. Base, −34; chuva mais forte (vendas 20% menores em maio e junho), −40,4; chuva mais fraca (vendas 10% maiores), −30,8. A decisão não depende de acertar a chuva.\n• Juros: 12 × R$ 18 mil = R$ 216 mil, contra R$ 200 mil à vista. São R$ 16 mil de juros, cerca de 1,2% ao mês (função TAXA).\n\nRecomendação: negociar o início das parcelas para quando a máquina começar a render. Pagar só quando o retorno chega protege o caixa. Antecipar recebíveis para tapar o buraco custaria cerca de 3% ao mês, mais que o parcelamento: seria a saída mais cara.",
+            "gabaritoTabela": {
+              "colunas": [
+                "R$ mil",
+                "Jan",
+                "Fev",
+                "Mar",
+                "Abr",
+                "Mai",
+                "Jun"
+              ],
+              "linhas": [
+                [
+                  "Vendas do mês",
+                  "180",
+                  "190",
+                  "170",
+                  "130",
+                  "110",
+                  "120"
+                ],
+                [
+                  "Recebe 50% desta venda",
+                  "90",
+                  "95",
+                  "85",
+                  "65",
+                  "55",
+                  "60"
+                ],
+                [
+                  "Recebe 50% da venda anterior",
+                  "80",
+                  "90",
+                  "95",
+                  "85",
+                  "65",
+                  "55"
+                ],
+                [
+                  "Entradas",
+                  "170",
+                  "185",
+                  "180",
+                  "150",
+                  "120",
+                  "115"
+                ],
+                [
+                  "Custo variável (60%)",
+                  "108",
+                  "114",
+                  "102",
+                  "78",
+                  "66",
+                  "72"
+                ],
+                [
+                  "Custos fixos",
+                  "70",
+                  "70",
+                  "70",
+                  "70",
+                  "70",
+                  "70"
+                ],
+                [
+                  "Parcela da prensa",
+                  "0",
+                  "0",
+                  "0",
+                  "18",
+                  "18",
+                  "18"
+                ],
+                [
+                  "Saídas",
+                  "178",
+                  "184",
+                  "172",
+                  "166",
+                  "154",
+                  "160"
+                ],
+                [
+                  "Saldo inicial",
+                  "60",
+                  "52",
+                  "53",
+                  "61",
+                  "45",
+                  "11"
+                ],
+                [
+                  "Saldo final",
+                  "52",
+                  "53",
+                  "61",
+                  "45",
+                  "11",
+                  "−34"
+                ]
+              ]
+            }
           }
         ],
         "ferramentas": [
@@ -2726,6 +3396,103 @@
             "explicacao": "Uma boa premissa tem valor, fonte (o histórico) e dono que a acompanha."
           },
           {
+            "pergunta": "No exercício da Pavimax, o que recomendar ao dono?",
+            "opcoes": [
+              "Comprar a prensa à vista, para não pagar juros",
+              "Antecipar recebíveis para cobrir junho",
+              "Negociar que as parcelas comecem em julho, quando a prensa passa a render",
+              "Desistir da prensa, porque junho fica negativo"
+            ],
+            "correta": 2,
+            "explicacao": "Com as parcelas a partir de abril, junho fecha em −R$ 34 mil; começando em julho, quando a produção melhora, fecha em +R$ 20 mil. Pagar só quando o retorno chega protege o caixa. Antecipar recebíveis (cerca de 3% ao mês) seria a saída mais cara, e à vista não há caixa."
+          }
+        ]
+      },
+      {
+        "id": "dinheiro-no-tempo",
+        "titulo": "Dinheiro no tempo: antecipar, parcelar e investir",
+        "resumo": "Quanto custa antecipar um recebível, quando o à vista vale mais que o parcelado, que taxa usar e como avaliar um investimento com payback, VPL e TIR.",
+        "minutos": 15,
+        "ferramentas": [
+          "fluxo-de-caixa",
+          "projecao-financeira-cenarios"
+        ],
+        "blocos": [
+          {
+            "tipo": "formula",
+            "titulo": "Antecipar recebível: quanto custa de verdade?",
+            "formula": "Custo real ao mês = (valor de face ÷ valor recebido hoje) ^ (1 ÷ nº de meses) − 1",
+            "legenda": [
+              "Duplicata de R$ 100.000 que vence em 2 meses, antecipada com desconto de 3% ao mês",
+              "Desconto \"por fora\" (como o banco faz): 100.000 × 3% × 2 = R$ 6.000. O cliente recebe R$ 94.000, e o custo real é de 3,14% ao mês",
+              "Desconto \"por dentro\" (o cálculo justo): 100.000 ÷ 1,03² = R$ 94.260, custo de 3,00% ao mês"
+            ],
+            "texto": "Quando falta caixa, o cliente pode vender a duplicata (o papel que prova que alguém vai pagar) ao banco antes do vencimento. O banco cobra os 3% sobre o valor total, mas o cliente só recebe R$ 94.000; por isso o custo real passa de 3%. Sempre pergunte quanto vai entrar na conta hoje, compare com o valor de face e calcule o custo por mês antes de comparar com as alternativas."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "À vista ou parcelado: qual vale mais?",
+            "colunas": [
+              "Se o dinheiro custa ou rende",
+              "Valor das 10 parcelas hoje",
+              "O que vale mais"
+            ],
+            "linhas": [
+              [
+                "1,5% ao mês",
+                "R$ 92.222",
+                "À vista (R$ 95.000)"
+              ],
+              [
+                "0,5% ao mês",
+                "R$ 97.304",
+                "Parcelado"
+              ]
+            ],
+            "nota": "Venda de R$ 100.000: à vista com 5% de desconto (R$ 95.000 hoje) ou 10 parcelas de R$ 10.000 sem juros. Valor presente é quanto um dinheiro que só chega depois vale hoje, descontado o custo do dinheiro, e a resposta muda com esse custo."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Quanto o dinheiro custa ou rende por mês?",
+            "itens": [
+              "Dinheiro parado tem custo: o que ele deixaria de render (o custo de oportunidade). Esse valor vira a taxa mínima de atratividade, o mínimo que o cliente aceitaria ganhar.",
+              "Cliente com dívida: use a taxa que ele paga para conseguir dinheiro (capital de giro, antecipação de recebíveis, cheque especial). Está no contrato do empréstimo ou numa simulação no banco.",
+              "Cliente com sobra: use o que a sobra renderia aplicada, já descontados os impostos. Está no extrato da aplicação que ele já tem.",
+              "Na dúvida, teste uma taxa baixa e uma alta, como 0,5% e 1,5% ao mês. Se a decisão é a mesma nas duas, a taxa exata não importa.",
+              "Taxa anual em mensal: (1 + taxa anual) ^ (1/12) − 1. 12% ao ano são 0,95% ao mês, não 1%. Na planilha: =(1+12%)^(1/12)−1."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Payback e juros escondidos",
+            "texto": "Payback é o tempo que um investimento leva para se pagar: o investimento dividido pelo ganho de cada mês. O payback simples ignora o custo do dinheiro. O descontado traz cada ganho a valor de hoje antes de somar e, por isso, é sempre mais longo.\n\nParcelado \"sem juros\" costuma esconder juros: some as parcelas e compare com o preço à vista. A diferença é o juro, e a função TAXA da planilha dá a taxa mensal."
+          },
+          {
+            "tipo": "formula",
+            "titulo": "Valor presente, VPL e TIR",
+            "formula": "VP = valor ÷ (1 + taxa)ⁿ   ·   VPL = VP dos ganhos − investimento",
+            "legenda": [
+              "n é o número de meses até o dinheiro chegar",
+              "VPL positivo: o investimento rende mais que a taxa mínima. VPL negativo: o dinheiro rende mais fora dele",
+              "TIR (taxa interna de retorno): a taxa que deixa o VPL em zero. Se ela é maior que a taxa mínima, aceite",
+              "Na planilha: =VP(taxa; nº de meses; −ganho por mês) dá o valor presente dos ganhos, e =TAXA(nº de meses; ganho por mês; −investimento) dá a TIR"
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: a máquina vale a pena?",
+            "enunciado": "Uma máquina custa R$ 200 mil e gera R$ 10 mil por mês durante 24 meses. A taxa mínima de atratividade é de 1% ao mês.",
+            "tarefas": [
+              "Quanto valem hoje R$ 10.000 recebidos daqui a 10 meses?",
+              "Calcule o valor presente dos ganhos e o VPL da máquina.",
+              "Compare o payback simples com o descontado.",
+              "Qual é a TIR da máquina? Ela supera a taxa mínima?"
+            ],
+            "gabarito": "VP = valor futuro ÷ (1 + i)ⁿ. R$ 10.000 daqui a 10 meses, a 1% ao mês, valem hoje 10.000 ÷ 1,01¹⁰ ≈ R$ 9.053.\n\nValor presente dos 24 ganhos de R$ 10 mil, a 1% ao mês: ≈ R$ 212,4 mil. VPL = 212,4 − 200 ≈ +R$ 12,4 mil. VPL positivo: o investimento rende mais que a taxa mínima e vale a pena.\n\nPayback simples: 200 ÷ 10 = 20 meses. Descontando a taxa de 1% ao mês, sobe para cerca de 22,4 meses, porque o dinheiro futuro vale menos hoje.\n\nTIR: a taxa que zera o VPL é de cerca de 1,51% ao mês, acima do 1% exigido, então a máquina vale a pena. Na planilha: =VP(1%; 24; −10000) dá o valor presente dos ganhos, e =TAXA(24; 10000; −200000) dá a TIR. O payback descontado (22,4 meses, menos que os 24 meses de ganho) leva à mesma resposta."
+          }
+        ],
+        "quiz": [
+          {
             "pergunta": "Comparado ao payback simples, o payback descontado de um investimento costuma ser:",
             "opcoes": [
               "Igual",
@@ -2735,6 +3502,28 @@
             ],
             "correta": 2,
             "explicacao": "Ao trazer os ganhos futuros a valor presente, cada parcela vale menos, e leva mais tempo para recuperar o investimento: na máquina, de 20 para cerca de 22,4 meses."
+          },
+          {
+            "pergunta": "Uma duplicata de R$ 100.000 que vence em 2 meses é antecipada com desconto \"por fora\" de 3% ao mês. Quanto o cliente recebe e qual o custo real?",
+            "opcoes": [
+              "R$ 94.000, com custo real de cerca de 3,14% ao mês",
+              "R$ 97.000, com custo de 3% ao mês",
+              "R$ 94.000, com custo de exatamente 3% ao mês",
+              "R$ 94.260, com custo de 3,14% ao mês"
+            ],
+            "correta": 0,
+            "explicacao": "O banco desconta 100.000 × 3% × 2 = R$ 6.000 e paga R$ 94.000. Como os 3% incidem sobre o valor total e o cliente recebe menos, o custo real passa de 3%: cerca de 3,14% ao mês."
+          },
+          {
+            "pergunta": "Uma venda de R$ 100.000 pode ser recebida à vista com 5% de desconto ou em 10 parcelas de R$ 10.000 sem juros. Se o dinheiro custa 1,5% ao mês para o cliente, o que vale mais?",
+            "opcoes": [
+              "O parcelado, porque soma R$ 100.000",
+              "Tanto faz, porque não há juros",
+              "O à vista: as 10 parcelas valem cerca de R$ 92.222 hoje, menos que R$ 95.000",
+              "O parcelado, porque o desconto de 5% é alto"
+            ],
+            "correta": 2,
+            "explicacao": "Trazidas a valor presente a 1,5% ao mês, as 10 parcelas valem cerca de R$ 92.222, menos que os R$ 95.000 à vista. Se o dinheiro custasse 0,5% ao mês, o parcelado (R$ 97.304) valeria mais."
           }
         ]
       },
@@ -2746,37 +3535,43 @@
         "blocos": [
           {
             "tipo": "tabela",
-            "titulo": "O que cada escopo entrega",
+            "titulo": "Do escopo operacional ao estratégico",
             "colunas": [
               "Escopo",
-              "Entrega"
+              "O que já entregamos",
+              "O que acrescentar"
             ],
             "linhas": [
               [
                 "Controle financeiro",
-                "Classificação dos gastos, fluxo de caixa, contas a pagar e a receber e painel"
+                "Fluxo de caixa, contas, classificação dos gastos e painel",
+                "Para cada indicador, a pergunta e a decisão que ele habilita"
               ],
               [
                 "Custeio e precificação",
-                "Custo e margem por serviço, piso e teto de preço, produtos mais importantes e preço sugerido"
+                "Custo por serviço e markup",
+                "Piso e teto, margem de contribuição, curva ABC cruzada com a margem e simulação de reajuste"
               ],
               [
                 "Gerenciamento financeiro",
-                "Indicadores, decisões (o que cortar, priorizar ou reprecificar) e análise da DRE"
+                "Indicadores e DRE",
+                "Leitura da queda de margem, cortes por nota de prioridade e régua de cobrança"
               ],
               [
                 "Planejamento financeiro",
-                "Premissas, cenários, fluxo de caixa e DRE projetados e acompanhamento do previsto × realizado"
+                "Os três cenários",
+                "Premissas escritas, cenários por evento, previsto × realizado e dinheiro no tempo"
               ]
-            ]
+            ],
+            "nota": "Não é projeto novo: é um passo a mais dentro do escopo que já vendemos."
           },
           {
             "tipo": "lista",
             "titulo": "Três perguntas para todo número",
             "itens": [
-              "Que decisão este número ajuda a tomar?",
-              "Quanto essa decisão vale para a empresa?",
-              "Como vamos saber se deu certo?"
+              "Que decisão este número ajuda a tomar? (passos ler e decidir)",
+              "Quanto essa decisão vale por mês, e com quais premissas? (passo projetar)",
+              "Como vamos conferir se deu certo? (passo acompanhar)"
             ]
           },
           {
@@ -2787,7 +3582,7 @@
           {
             "tipo": "texto",
             "titulo": "Seu compromisso",
-            "texto": "Escolha um projeto em andamento ou que vai começar e uma coisa desta oficina para acrescentar: margem por serviço, piso e teto de preço, margem de segurança, prioridade dos gastos ou premissas com dono. Marque a data em que vai mostrar ao cliente."
+            "texto": "Escolha um projeto em andamento ou que vai começar e uma coisa pequena desta oficina para acrescentar: piso e teto de preço, nota de prioridade dos gastos, cenário por evento, margem por serviço ou premissas com dono. Marque a data em que vai mostrar ao cliente: uma data, não \"em breve\". Um compromisso que cabe na semana se cumpre. Depois, conte para a sua dupla."
           }
         ],
         "ferramentas": [
@@ -2801,8 +3596,8 @@
             "pergunta": "Qual destas NÃO é uma das três perguntas para todo número?",
             "opcoes": [
               "Que decisão este número ajuda a tomar?",
-              "Quanto essa decisão vale para a empresa?",
-              "Como vamos saber se deu certo?",
+              "Quanto essa decisão vale por mês, e com quais premissas?",
+              "Como vamos conferir se deu certo?",
               "Quantos gráficos cabem no painel?"
             ],
             "correta": 3,
