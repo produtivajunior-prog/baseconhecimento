@@ -785,9 +785,9 @@
   {
     "id": "oficina-estrategia",
     "titulo": "Oficina de Escopos: Análise de Mercado",
-    "subtitulo": "Como transformar a análise de concorrentes e clientes em ajustes de escopo com impacto que o cliente vê: o que comparar, como filtrar as propostas e como registrar a ficha de mercado.",
+    "subtitulo": "Do mercado ao projeto: entender o segmento, comparar o cliente com uma régua de indicadores, ir a campo e transformar o que se descobriu em ajustes no escopo.",
     "publico": "Gerentes de projetos e quem estuda para o PSGP",
-    "duracao": "cerca de 30 min",
+    "duracao": "cerca de 1h30",
     "escopoId": "pesquisa-de-mercado",
     "grupo": "Oficina de Escopos",
     "responsavel": {
@@ -799,62 +799,877 @@
       {
         "nome": "Oficina de Escopos: Estratégia, sobre análise de mercado (resumo e transcrição da gravação, nov/2026)",
         "url": ""
+      },
+      {
+        "nome": "Oficina de Escopos: Análise de Mercado (slides, nov/2026)",
+        "url": ""
       }
     ],
+    "slides": {
+      "nome": "Slides da Oficina de Escopos: Análise de Mercado",
+      "arquivo": "materiais/oficina-de-escopos-analise-de-mercado.pdf",
+      "paginas": 47,
+      "mb": 2.0
+    },
     "modulos": [
       {
-        "id": "analise-de-concorrentes-e-clientes",
-        "titulo": "Análise de concorrentes e clientes",
-        "resumo": "O que comparar nos concorrentes e no público para que a análise de mercado mude o escopo, e não vire uma pilha de dados.",
-        "minutos": 7,
+        "id": "mesmo-escopo-dois-clientes",
+        "titulo": "Mesmo escopo, dois clientes",
+        "resumo": "Por que o projeto padrão não serve igual para todo cliente e o método da oficina: segmento, régua, empresa, campo e ajuste.",
+        "minutos": 12,
+        "ferramentas": [
+          "pesquisa-de-mercado",
+          "fluxo-de-caixa",
+          "plano-de-contas"
+        ],
         "blocos": [
           {
             "tipo": "texto",
             "titulo": "Por que esta oficina existe",
-            "texto": "Muita análise de mercado termina em dados em cima de dados: tabelas de concorrentes e números do setor que não mudam nada no projeto. A proposta da oficina é o caminho contrário: usar os dados de mercado para deixar o escopo mais específico e com um impacto que o cliente consegue enxergar.\n\nA base da comparação é sempre a mesma: preço, oferta, atendimento e perfil do público, do cliente e dos concorrentes."
+            "texto": "Muita análise de mercado termina em dados em cima de dados: tabelas de concorrentes e números do setor que não mudam nada no projeto. A oficina propõe o caminho contrário: entender o segmento e a empresa do cliente para personalizar qualquer escopo, com um impacto que o cliente enxerga.\n\nO projeto padrão (as mesmas etapas, o mesmo painel e o mesmo plano do último cliente, só com outro nome) até sai bem feito, mas não responde à pergunta que o cliente faz: como isso impacta a minha empresa?"
           },
           {
             "tipo": "tabela",
-            "titulo": "O que observar em cada concorrente",
+            "titulo": "Dois consultores, o mesmo escopo",
             "colunas": [
-              "O que observar",
+              "",
+              "Consultor A",
+              "Consultor B"
+            ],
+            "linhas": [
+              [
+                "O que entrega",
+                "O projeto padrão",
+                "O projeto ajustado ao cliente"
+              ],
+              [
+                "Como trabalha",
+                "Repete as etapas, o painel e o plano do último cliente; troca o nome da empresa e entrega",
+                "Entende como o segmento ganha dinheiro, compara o cliente com o mercado e muda o projeto por causa do que descobriu"
+              ],
+              [
+                "O que o cliente diz",
+                "\"Está bem feito. Mas como isso impacta a minha empresa?\"",
+                "\"Vocês entenderam o meu negócio.\""
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Do mercado ao projeto em 5 passos",
+            "colunas": [
+              "Passo",
+              "Pergunta",
+              "Onde está aqui"
+            ],
+            "linhas": [
+              [
+                "1. Segmento",
+                "Como esse mercado funciona?",
+                "Módulo 2"
+              ],
+              [
+                "2. Régua",
+                "Que números comparam?",
+                "Módulo 3"
+              ],
+              [
+                "3. Empresa",
+                "Onde o cliente está?",
+                "Módulo 4"
+              ],
+              [
+                "4. Campo",
+                "O que só a visita mostra?",
+                "Módulo 5"
+              ],
+              [
+                "5. Ajuste",
+                "O que muda no projeto?",
+                "Módulo 6"
+              ]
+            ],
+            "nota": "A ficha de personalização (módulo 7) junta os cinco passos numa página por cliente."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Dois clientes fictícios",
+            "colunas": [
+              "",
+              "Clínica Vida Plena (saúde)",
+              "Móveis Aurora (fábrica)"
+            ],
+            "linhas": [
+              [
+                "O que faz",
+                "Consultas e exames de imagem",
+                "Móveis planejados sob medida"
+              ],
+              [
+                "Quem paga",
+                "Metade da receita vem de convênios, que pagam 30 a 60 dias depois; o resto é particular",
+                "Lojas e construtoras, em parcelas de 30, 60 e 90 dias"
+              ],
+              [
+                "Custo mais pesado",
+                "Equipe médica e aluguel, que são custos fixos",
+                "Matéria-prima, comprada antes da venda"
+              ],
+              [
+                "Risco de rotina",
+                "O convênio recusa parte do valor cobrado (a glosa)",
+                "Estoque parado ou material comprado a mais"
+              ]
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: o que o projeto padrão deixa de fora",
+            "enunciado": "O projeto padrão de controle financeiro entrega centros de custo, contas a pagar e a receber, fluxo de caixa e um painel de receita, despesa e saldo. Se a equipe entregar exatamente esse projeto à Clínica Vida Plena e à Móveis Aurora, o que fica de fora em cada uma?",
+            "tarefas": [
+              "Anote uma mudança no projeto para a Vida Plena e uma para a Aurora.",
+              "Para cada uma, escreva a pergunta estratégica que o gerente deveria fazer ao cliente."
+            ],
+            "gabarito": "O escopo é o mesmo, mas a pergunta que o gerente faz ao cliente é outra. Na Vida Plena, o que pesa é o convênio: quanto demora para pagar e quanto glosa. Na Aurora, é o dinheiro que sai na compra de material antes de a venda entrar.",
+            "gabaritoTabela": {
+              "colunas": [
+                "",
+                "Clínica Vida Plena",
+                "Móveis Aurora"
+              ],
+              "linhas": [
+                [
+                  "O que falta",
+                  "Separar a receita de convênio da particular e acompanhar o que foi glosado",
+                  "Ligar o caixa à compra de material e ao custo de cada móvel produzido"
+                ],
+                [
+                  "O que mudar",
+                  "A receita de convênio vira categoria própria, com prazo de recebimento e taxa de glosa",
+                  "O fluxo de caixa mostra a compra de material antes da venda, com folga para o prazo de 90 dias"
+                ],
+                [
+                  "Pergunta estratégica",
+                  "Quais convênios compensam, considerando prazo e glosa?",
+                  "Qual linha de móvel tem a melhor margem, e vale o dinheiro parado em estoque?"
+                ]
+              ]
+            }
+          },
+          {
+            "tipo": "destaque",
+            "titulo": "Seja estratégico, não genérico",
+            "texto": "Entregar o mesmo pacote para qualquer cliente (o CRM padrão, o plano padrão) é o oposto do que a oficina propõe. O escopo continua cobrindo o básico, mas é direcionado para o que mais pesa no resultado daquele cliente."
+          }
+        ],
+        "quiz": [
+          {
+            "pergunta": "O que diferencia o consultor B do consultor A?",
+            "opcoes": [
+              "Entrega mais etapas do que o escopo prevê",
+              "Ajusta o projeto ao cliente: entende como o segmento ganha dinheiro, compara o cliente com o mercado e muda o projeto pelo que descobriu",
+              "Usa um modelo de painel mais bonito",
+              "Troca o nome da empresa no projeto padrão"
+            ],
+            "correta": 1,
+            "explicacao": "O consultor A entrega o mesmo projeto do último cliente. O B personaliza, e por isso o cliente dele diz \"vocês entenderam o meu negócio\"."
+          },
+          {
+            "pergunta": "Qual é a ordem dos cinco passos da oficina?",
+            "opcoes": [
+              "Régua → segmento → campo → empresa → ajuste",
+              "Segmento → régua → empresa → campo → ajuste",
+              "Campo → ajuste → segmento → régua → empresa",
+              "Empresa → segmento → ajuste → régua → campo"
+            ],
+            "correta": 1,
+            "explicacao": "Primeiro se entende como o segmento funciona, depois se escolhem os números que comparam (a régua), se mede o cliente, se vai a campo e, por fim, se ajusta o projeto."
+          },
+          {
+            "pergunta": "Na Clínica Vida Plena, o que o projeto padrão de controle financeiro deixa de fora?",
+            "opcoes": [
+              "A receita de convênio separada da particular, com prazo de recebimento e taxa de glosa",
+              "O fluxo de caixa",
+              "As contas a pagar",
+              "O painel de receita e despesa"
+            ],
+            "correta": 0,
+            "explicacao": "Metade da receita da clínica vem de convênios, que pagam em 30 a 60 dias e glosam parte do valor. O projeto padrão não separa nem acompanha isso."
+          },
+          {
+            "pergunta": "Qual é o risco de uma análise de mercado que não termina num ajuste do escopo?",
+            "opcoes": [
+              "Virar dados em cima de dados, sem resultado para o cliente",
+              "Deixar o projeto mais curto",
+              "Reduzir o custo do projeto",
+              "Melhorar sozinha a precificação"
+            ],
+            "correta": 0,
+            "explicacao": "A oficina parte desse problema: sem transformar o achado numa frase ou num número com impacto, a análise não muda nada no projeto."
+          }
+        ]
+      },
+      {
+        "id": "entender-o-segmento",
+        "titulo": "Entender o segmento",
+        "resumo": "As seis perguntas que explicam como um segmento ganha dinheiro, onde achar as respostas e como usar a IA sem aceitar resposta genérica.",
+        "minutos": 14,
+        "ferramentas": [
+          "pesquisa-de-mercado",
+          "estudo-de-segmento"
+        ],
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Seis perguntas para entender um segmento",
+            "colunas": [
+              "Pergunta",
+              "O que olhar"
+            ],
+            "linhas": [
+              [
+                "1. Como o segmento ganha dinheiro?",
+                "Quem paga, quanto e quando"
+              ],
+              [
+                "2. O que o cliente final valoriza?",
+                "Preço, prazo, confiança ou conveniência"
+              ],
+              [
+                "3. O que pesa nos custos?",
+                "Pessoas, material, aluguel ou equipamento"
+              ],
+              [
+                "4. O que muda por regra ou época?",
+                "Leis, órgãos reguladores e sazonalidade"
+              ],
+              [
+                "5. Quem concorre, e como?",
+                "Por preço, qualidade, atendimento ou marca"
+              ],
+              [
+                "6. Para onde o segmento vai?",
+                "Tendências, tecnologia e novos concorrentes"
+              ]
+            ],
+            "nota": "O PESTAL (fatores políticos, econômicos, sociais, tecnológicos, ambientais e legais) ajuda a responder as perguntas 4 e 6. Ele organiza a pesquisa, não substitui a resposta."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "As mesmas perguntas, quatro segmentos",
+            "colunas": [
+              "Segmento",
+              "Quem paga e quando",
+              "O que pesa no custo",
+              "O que muda por regra ou época"
+            ],
+            "linhas": [
+              [
+                "Engenharia",
+                "O contratante, por etapas ou medição de obra",
+                "Equipe técnica, subcontratados e materiais",
+                "Contratos, licenças e clima durante a obra"
+              ],
+              [
+                "Saúde",
+                "Convênios (30 a 60 dias) e pacientes particulares",
+                "Equipe de saúde, equipamentos e insumos",
+                "Regras de órgãos reguladores e tabela do convênio"
+              ],
+              [
+                "Serviços",
+                "Mensalidade ou projeto, conforme o contrato",
+                "Pessoas, em geral o maior custo",
+                "Prazos de contrato e demanda que varia com o serviço"
+              ],
+              [
+                "Fábrica",
+                "Lojas, distribuidores e construtoras, em 30 a 90 dias",
+                "Matéria-prima, mão de obra e máquinas",
+                "Impostos, normas técnicas e demanda do mercado cliente"
+              ]
+            ],
+            "nota": "São exemplos gerais, para discussão. Cada cliente real exige pesquisa própria."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Perguntar bem à IA",
+            "colunas": [
+              "",
+              "Pergunta genérica",
+              "Pergunta específica"
+            ],
+            "linhas": [
+              [
+                "Exemplo",
+                "\"Fale sobre o mercado de clínicas.\"",
+                "\"Liste 5 fatores que mudam a receita de uma clínica de médio porte na região do cliente. Dê a fonte de cada um e diga o que você não conseguiu confirmar.\""
+              ],
+              [
+                "O que volta",
+                "Um texto bonito, que serve para qualquer clínica em qualquer cidade",
+                "Uma lista que dá para checar, e o que ainda falta pesquisar"
+              ]
+            ],
+            "nota": "A IA organiza a pesquisa. Conferir as fontes continua sendo trabalho de quem assina o projeto."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Onde procurar e como conferir",
+            "itens": [
+              "Onde procurar: dados oficiais de população e economia (IBGE), estudos para pequenas empresas (Sebrae), associações, sindicatos e conselhos do segmento, órgãos reguladores do setor, notícias e relatórios especializados e conversa com o dono, os clientes e os fornecedores.",
+              "Ao usar IA, peça a fonte de cada informação.",
+              "Peça número com data e local.",
+              "Cruze com uma segunda fonte.",
+              "Valide com quem vive o segmento."
+            ]
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: as seis perguntas para um segmento",
+            "enunciado": "Escolha um segmento: engenharia, saúde, serviços ou fábrica. Responda as seis perguntas pedindo a fonte de cada resposta, com ajuda da IA ou, como desafio, sem ela.",
+            "tarefas": [
+              "Responda as seis perguntas, com a fonte de cada resposta.",
+              "Marque o que não conseguiu confirmar.",
+              "Escolha a pergunta cuja resposta mais mudaria o projeto de um cliente desse segmento."
+            ],
+            "gabarito": "Exemplo para uma fábrica de móveis planejados, com respostas de exemplo que ainda precisam de pesquisa no caso real.\n\nAinda falta confirmar: o preço médio por ambiente na região, quanto da venda vem de lojas e quanto de construtoras, e quanto o prazo de entrega pesa na decisão de compra. Registrar o que falta também é resposta: mostra o que pesquisar em seguida.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Pergunta",
+                "Resposta de exemplo"
+              ],
+              "linhas": [
+                [
+                  "Como ganha dinheiro?",
+                  "Vende por projeto sob medida, para lojas e construtoras, em 30 a 90 dias"
+                ],
+                [
+                  "O que o cliente final valoriza?",
+                  "Prazo de entrega, acabamento e o projeto caber bem no ambiente"
+                ],
+                [
+                  "O que pesa nos custos?",
+                  "Chapas e ferragens (compradas antes da venda), mão de obra e montagem"
+                ],
+                [
+                  "O que muda por regra ou época?",
+                  "Impostos, normas técnicas e o ritmo de lançamentos de imóveis"
+                ],
+                [
+                  "Quem concorre, e como?",
+                  "Fábricas locais por prazo e preço; marcas maiores por marca e catálogo"
+                ],
+                [
+                  "Para onde o segmento vai?",
+                  "Mais projeto em 3D, personalização e acompanhamento da obra on-line"
+                ]
+              ]
+            }
+          }
+        ],
+        "quiz": [
+          {
+            "pergunta": "Para que serve o PESTAL na análise de um segmento?",
+            "opcoes": [
+              "Substituir as seis perguntas",
+              "Organizar a pesquisa sobre o que muda por regra ou época e para onde o segmento vai",
+              "Calcular a fatia de mercado",
+              "Definir o preço do cliente"
+            ],
+            "correta": 1,
+            "explicacao": "O PESTAL ajuda a responder as perguntas 4 (regras e época) e 6 (para onde o segmento vai). Ele organiza a pesquisa, mas não dá a resposta."
+          },
+          {
+            "pergunta": "Qual pergunta à IA segue o que a oficina ensina?",
+            "opcoes": [
+              "\"Fale sobre o mercado de clínicas.\"",
+              "\"Escreva um relatório completo do setor de saúde.\"",
+              "\"Liste 5 fatores que mudam a receita de uma clínica de médio porte na região do cliente, com a fonte de cada um e o que você não conseguiu confirmar.\"",
+              "\"Qual é a melhor clínica do Brasil?\""
+            ],
+            "correta": 2,
+            "explicacao": "A pergunta específica devolve uma lista que dá para checar, com fonte, e mostra o que ainda falta pesquisar. A genérica devolve um texto que serve para qualquer clínica."
+          },
+          {
+            "pergunta": "Depois de usar a IA para pesquisar um segmento, o que a oficina pede?",
+            "opcoes": [
+              "Copiar a resposta para o relatório",
+              "Pedir número com data e local, cruzar com uma segunda fonte e validar com quem vive o segmento",
+              "Usar só a resposta mais longa",
+              "Dispensar a conversa com o cliente"
+            ],
+            "correta": 1,
+            "explicacao": "As quatro regras são: pedir a fonte, pedir número com data e local, cruzar com outra fonte e validar com quem vive o segmento. Conferir as fontes é trabalho de quem assina o projeto."
+          }
+        ]
+      },
+      {
+        "id": "indicadores-a-regua",
+        "titulo": "Indicadores: a régua",
+        "resumo": "Por que um número só vira informação quando é comparado, as três réguas possíveis, os cinco indicadores que valem para qualquer mercado e os de cada segmento.",
+        "minutos": 14,
+        "ferramentas": [
+          "banco-de-indicadores",
+          "pesquisa-de-mercado",
+          "tam-sam-som"
+        ],
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Sem comparar, é só número",
+            "colunas": [
+              "Margem do cliente",
+              "Média do segmento",
+              "Leitura"
+            ],
+            "linhas": [
+              [
+                "18%",
+                "12%",
+                "Acima da régua"
+              ],
+              [
+                "18%",
+                "30%",
+                "Abaixo da régua"
+              ],
+              [
+                "18%",
+                "Não se sabe",
+                "Não dá para dizer"
+              ]
+            ],
+            "nota": "Números fictícios. Um número sozinho não diz nada; comparado, ele vira informação."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Três réguas possíveis",
+            "colunas": [
+              "Régua",
+              "Com o que comparar"
+            ],
+            "linhas": [
+              [
+                "O mercado",
+                "A média do segmento na região"
+              ],
+              [
+                "Os concorrentes",
+                "Quem disputa o mesmo cliente"
+              ],
+              [
+                "O próprio cliente",
+                "O mesmo mês do ano passado, ou um produto contra o outro"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cinco indicadores para qualquer mercado",
+            "colunas": [
+              "Indicador",
+              "Como calcular",
               "Pergunta que responde"
             ],
             "linhas": [
               [
-                "Preço",
-                "Quanto ele cobra pelo produto ou serviço equivalente?"
+                "Fatia de mercado (market share)",
+                "Vendas do cliente ÷ vendas totais do mercado",
+                "Quanto do mercado a empresa ocupa?"
               ],
               [
-                "Condição de pagamento",
-                "Parcela? Em quantas vezes e com que condição?"
+                "Crescimento",
+                "(Receita de agora − receita anterior) ÷ receita anterior",
+                "A empresa cresce, está parada ou encolhe?"
               ],
               [
-                "Promoções",
-                "Que promoções oferece e quando?"
+                "Margem",
+                "(Receita − custos) ÷ receita",
+                "Quanto cada R$ 100 vendidos deixam?"
+              ],
+              [
+                "Ticket médio",
+                "Receita ÷ número de vendas",
+                "Quanto cada venda rende, em média?"
+              ],
+              [
+                "Retenção",
+                "Clientes que voltaram ÷ clientes do período anterior",
+                "Os clientes continuam comprando?"
+              ]
+            ]
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cresceu, mas perdeu espaço",
+            "colunas": [
+              "",
+              "Ano passado",
+              "Este ano",
+              "Variação"
+            ],
+            "linhas": [
+              [
+                "Receita do cliente",
+                "R$ 1,80 mi",
+                "R$ 1,94 mi",
+                "+8%"
+              ],
+              [
+                "Mercado da região",
+                "R$ 36,0 mi",
+                "R$ 41,4 mi",
+                "+15%"
+              ],
+              [
+                "Fatia de mercado",
+                "5,0%",
+                "4,7%",
+                "−0,3 ponto"
+              ]
+            ],
+            "nota": "Números fictícios. A receita subiu 8%, o que parece boa notícia, mas o mercado subiu 15%: o cliente cresceu menos que o mercado e perdeu espaço. Cuidado: a fatia depende de como o mercado é definido (região, tipo de cliente e produto). Escreva a definição antes de calcular."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Cada segmento tem os seus indicadores",
+            "colunas": [
+              "Segmento",
+              "Olhar primeiro",
+              "Por que importa"
+            ],
+            "linhas": [
+              [
+                "Engenharia",
+                "Margem por obra, desvio de prazo e de custo (previsto × realizado) e carteira de obras contratadas",
+                "Mostram se as obras dão lucro e se há trabalho garantido"
+              ],
+              [
+                "Saúde",
+                "Ocupação da agenda, taxa de glosa e receita por convênio",
+                "Mostram se a estrutura fixa está aproveitada e quanto do faturado se perde"
+              ],
+              [
+                "Serviços",
+                "Utilização da equipe (horas vendidas ÷ horas disponíveis), receita recorrente e retenção",
+                "Pessoas são o maior custo, e a receita recorrente dá previsibilidade"
+              ],
+              [
+                "Fábrica",
+                "Aproveitamento da capacidade, giro de estoque e perdas na produção",
+                "Mostram se máquinas e material estão rendendo ou parados"
+              ]
+            ],
+            "nota": "Lista inicial, a confirmar com quem conhece o segmento. Cada cliente pode ter indicadores próprios."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Quatro clientes fictícios (para os exercícios dos módulos 3 a 6)",
+            "colunas": [
+              "Cliente",
+              "Receita e crescimento",
+              "Linha principal",
+              "Outra linha"
+            ],
+            "linhas": [
+              [
+                "Prisma Engenharia (engenharia)",
+                "R$ 3,2 mi · +6% (segmento: +11%)",
+                "Projetos residenciais: 70% da receita, margem de 22%",
+                "Reformas comerciais: 30% da receita, margem de 35%"
+              ],
+              [
+                "Clínica Vida Plena (saúde)",
+                "R$ 2,4 mi · +9% (segmento: +9%)",
+                "Consultas: 60% da receita, margem de 25%",
+                "Exames de imagem: 40% da receita, margem de 38%"
+              ],
+              [
+                "Contábil Atlas (serviços)",
+                "R$ 1,2 mi · +14% (segmento: +8%)",
+                "Mensalidades contábeis: 80% da receita, margem de 30%",
+                "Abertura de empresas: 20% da receita, margem de 45%"
+              ],
+              [
+                "Móveis Aurora (fábrica)",
+                "R$ 5,0 mi · +3% (segmento: +7%)",
+                "Cozinhas planejadas: 65% da receita, margem de 18%",
+                "Dormitórios e closets: 35% da receita, margem de 29%"
+              ]
+            ],
+            "nota": "Números fictícios. Receita do último ano e crescimento sobre o ano anterior. Margem é o que sobra de cada R$ 100 vendidos da linha, depois dos custos dela."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: a régua do seu cliente",
+            "enunciado": "Escolha um dos quatro clientes fictícios acima. Antes de olhar os números do próprio cliente, monte a régua dele.",
+            "tarefas": [
+              "Escolha 5 indicadores para olhar primeiro: 2 que valem para qualquer mercado e 3 do segmento.",
+              "Para cada um, diga onde achar o número e qual régua usar: mercado, concorrentes ou o próprio cliente.",
+              "Diga qual dos cinco, se estivesse fora da régua, mais mudaria o projeto do cliente."
+            ],
+            "gabarito": "Exemplo para a Móveis Aurora. O indicador que mais mudaria o projeto é a margem das cozinhas: se ela estiver fora da régua, o projeto deixa de ser \"organizar a produção\" e passa a ser \"rever preço e mix de produtos\".",
+            "gabaritoTabela": {
+              "colunas": [
+                "Indicador",
+                "Onde achar · régua",
+                "O que o número sugere"
+              ],
+              "linhas": [
+                [
+                  "Crescimento",
+                  "Vendas da empresa · segmento (+7%)",
+                  "+3% contra +7%: está perdendo espaço, mesmo vendendo mais"
+                ],
+                [
+                  "Margem por linha",
+                  "Custos da empresa · as duas linhas entre si",
+                  "Cozinhas rendem 18% e pesam 65% das vendas; dormitórios rendem 29%"
+                ],
+                [
+                  "Aproveitamento da capacidade",
+                  "Produção real ÷ produção máxima · o próprio cliente",
+                  "Fábrica parada encarece cada móvel e pode explicar a margem baixa"
+                ],
+                [
+                  "Giro de estoque",
+                  "Estoque do cliente · o próprio cliente ao longo do tempo",
+                  "Chapas paradas prendem caixa antes mesmo da venda"
+                ],
+                [
+                  "Ticket médio",
+                  "Vendas do cliente · concorrentes (cliente oculto)",
+                  "Mostra se o preço está alinhado ao que o mercado paga"
+                ]
+              ]
+            }
+          }
+        ],
+        "quiz": [
+          {
+            "pergunta": "A margem do cliente é de 18%. O que dá para concluir sem conhecer a média do segmento?",
+            "opcoes": [
+              "Que a margem é boa",
+              "Que a margem é ruim",
+              "Nada: sem régua, não dá para dizer se é boa ou ruim",
+              "Que o cliente cresce acima do mercado"
+            ],
+            "correta": 2,
+            "explicacao": "Um número sozinho não diz nada. Com média de 12%, 18% está acima da régua; com média de 30%, está abaixo."
+          },
+          {
+            "pergunta": "A receita do cliente cresceu 8%, e o mercado da região, 15%. O que aconteceu?",
+            "opcoes": [
+              "O cliente ganhou fatia de mercado",
+              "O cliente cresceu, mas perdeu espaço: a fatia caiu",
+              "A fatia ficou igual",
+              "O mercado encolheu"
+            ],
+            "correta": 1,
+            "explicacao": "Quem cresce menos que o mercado perde fatia: no exemplo, de 5,0% para 4,7%."
+          },
+          {
+            "pergunta": "Que indicadores a oficina sugere olhar primeiro numa empresa de serviços?",
+            "opcoes": [
+              "Taxa de glosa e receita por convênio",
+              "Giro de estoque e perdas na produção",
+              "Utilização da equipe, receita recorrente e retenção",
+              "Carteira de obras contratadas"
+            ],
+            "correta": 2,
+            "explicacao": "Em serviços, pessoas são o maior custo e a receita recorrente dá previsibilidade. Glosa é de saúde, giro de estoque é de fábrica e carteira de obras é de engenharia."
+          }
+        ]
+      },
+      {
+        "id": "a-empresa-frente-a-regua",
+        "titulo": "A empresa: onde ela está",
+        "resumo": "Como ler a posição do cliente frente à régua, achar o centro do negócio e dizer em uma frase o que torna o cliente diferente.",
+        "minutos": 10,
+        "ferramentas": [
+          "curva-abc",
+          "banco-de-indicadores"
+        ],
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Onde o cliente está frente à régua?",
+            "colunas": [
+              "Posição",
+              "O que é",
+              "Pergunta a fazer"
+            ],
+            "linhas": [
+              [
+                "Acima",
+                "Um ponto forte",
+                "Dá para apoiar o projeto nisso e vender mais?"
+              ],
+              [
+                "Na média",
+                "Nem problema nem vantagem",
+                "Vale a pena ser melhor aqui?"
+              ],
+              [
+                "Abaixo",
+                "Um alerta",
+                "É a causa do problema ou só um sintoma dele?"
+              ]
+            ],
+            "nota": "Nem todo indicador abaixo da régua merece projeto. Priorize o que mais pesa no resultado da empresa."
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Qual é o centro do negócio?",
+            "itens": [
+              "O que mais vende? A fatia da receita de cada linha.",
+              "O que mais deixa? A margem de cada linha.",
+              "O que mais cresce? A evolução de cada linha no último ano.",
+              "Todo cliente tem um produto ou serviço que sustenta a empresa. As três perguntas podem ter respostas diferentes, e esse desencontro costuma ser a melhor pista para o projeto."
+            ]
+          },
+          {
+            "tipo": "texto",
+            "titulo": "Uma frase, um número, um resultado",
+            "texto": "Depois da análise, resuma o achado numa frase ou num indicador e mostre o que ele mudaria para o cliente: que resultado traria. Uma forma simples de abrir a conversa é comparar: no mercado o número é este; vamos ver o seu para entender o que o mercado faz diferente, caso você esteja abaixo.\n\nSem esse passo, a análise fica no relatório e o projeto segue igual."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: onde o seu cliente está",
+            "enunciado": "Use os números do seu cliente fictício (tabela \"Quatro clientes fictícios\", no módulo 3).",
+            "tarefas": [
+              "Compare o crescimento e a margem dele com a régua do segmento: acima, na média ou abaixo?",
+              "Aponte o centro do negócio: o que mais vende, o que mais deixa e o que mais cresce.",
+              "Escreva em uma frase o que torna este cliente diferente dos outros do mesmo segmento."
+            ],
+            "gabarito": "Hipótese para o projeto da Vida Plena: aumentar a participação dos exames na receita (por exemplo, com indicação interna entre médicos e consultas), em vez de só \"organizar a agenda\".",
+            "gabaritoTabela": {
+              "colunas": [
+                "Pergunta",
+                "Exemplo: Clínica Vida Plena"
+              ],
+              "linhas": [
+                [
+                  "Frente à régua",
+                  "Crescimento de +9%, igual ao do segmento: na média. Nenhuma vantagem, nenhum alarme."
+                ],
+                [
+                  "O que mais vende",
+                  "Consultas: 60% da receita"
+                ],
+                [
+                  "O que mais deixa",
+                  "Exames de imagem: margem de 38%, contra 25% das consultas"
+                ],
+                [
+                  "O que mais cresce",
+                  "Não está nos números: pedir ao cliente a evolução de cada linha"
+                ],
+                [
+                  "O que a torna diferente",
+                  "Vive de consultas, mas o lucro por real vendido está nos exames de imagem"
+                ]
+              ]
+            }
+          }
+        ],
+        "quiz": [
+          {
+            "pergunta": "Um indicador do cliente está abaixo da régua. O que a oficina recomenda?",
+            "opcoes": [
+              "Abrir um projeto para corrigi-lo imediatamente",
+              "Perguntar se é a causa do problema ou só um sintoma, e priorizar o que mais pesa no resultado",
+              "Ignorá-lo",
+              "Trocar a régua"
+            ],
+            "correta": 1,
+            "explicacao": "Abaixo da régua é um alerta, mas nem todo alerta merece projeto. Primeiro, veja se é causa ou sintoma e quanto pesa no resultado."
+          },
+          {
+            "pergunta": "Quais três perguntas apontam o centro do negócio?",
+            "opcoes": [
+              "O que mais vende, o que mais deixa e o que mais cresce",
+              "Quem paga, quanto e quando",
+              "Preço, prazo e qualidade",
+              "Fatia, ticket e retenção"
+            ],
+            "correta": 0,
+            "explicacao": "Cruze a fatia da receita, a margem e a evolução de cada linha. Quando as três respostas não batem, aí costuma estar a melhor pista para o projeto."
+          },
+          {
+            "pergunta": "O que torna a Clínica Vida Plena diferente?",
+            "opcoes": [
+              "Cresce bem acima do segmento",
+              "Vive de consultas, mas o lucro por real vendido está nos exames de imagem",
+              "Os exames são a maior parte da receita",
+              "Não atende convênios"
+            ],
+            "correta": 1,
+            "explicacao": "Consultas são 60% da receita, mas os exames rendem 38% de margem, contra 25%. Daí a hipótese de aumentar a participação dos exames."
+          }
+        ]
+      },
+      {
+        "id": "o-campo-cliente-oculto",
+        "titulo": "O campo: cliente oculto",
+        "resumo": "O que a visita ao cliente e aos concorrentes mostra, como montar o roteiro de campo a partir dos números e o que observar além do preço.",
+        "minutos": 12,
+        "ferramentas": [
+          "cliente-oculto",
+          "matriz-de-concorrentes",
+          "buyer-persona"
+        ],
+        "blocos": [
+          {
+            "tipo": "tabela",
+            "titulo": "Cliente oculto como dado de campo",
+            "colunas": [
+              "Visita",
+              "O que mostra"
+            ],
+            "linhas": [
+              [
+                "Ao cliente",
+                "Como ele atende hoje, onde a venda trava e o que a equipe esquece"
+              ],
+              [
+                "Aos concorrentes",
+                "Preço praticado, prazo, argumento de venda e diferenciais reais"
+              ]
+            ],
+            "nota": "Números mostram o que acontece; o campo mostra por quê. Uma visita é uma observação, não uma estatística: use para entender o porquê dos números e formular hipóteses, e confirme com mais de uma visita."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Roteiro de campo que serve à estratégia",
+            "colunas": [
+              "Observar",
+              "Perguntas que o roteiro deve responder"
+            ],
+            "linhas": [
+              [
+                "Preço e oferta",
+                "Quanto cobra? Parcela? Quais condições, promoções e pacotes oferece?"
               ],
               [
                 "Argumento de venda",
-                "Como apresenta o produto para convencer o cliente?"
+                "O que diz para convencer? O que o comprador pergunta, e como o vendedor contorna as objeções?"
               ],
               [
-                "Contorno de objeções",
-                "O que responde quando o cliente hesita ou reclama do preço?"
+                "Prazo e processo",
+                "Quanto tempo leva do primeiro contato (muitas vezes pelo WhatsApp) à resposta e à entrega? Onde a compra empaca?"
               ],
               [
-                "Diferencial",
-                "O que ele diz que só ele tem?"
+                "Diferencial real",
+                "O que só este lugar faz? O que seria difícil de copiar?"
               ],
               [
-                "Prazo do processo",
-                "Quanto tempo leva do primeiro contato (muitas vezes pelo WhatsApp) até a resposta e até a entrega?"
-              ],
-              [
-                "Segmento e público",
-                "Quem ele atende? É o mesmo público do seu cliente?"
+                "Segmento atendido",
+                "Quem compra ali? É o mesmo público do nosso cliente?"
               ]
             ],
-            "nota": "Num estudo de concorrentes o segmento costuma ser o mesmo; o que muda é como cada um vende e atende."
+            "nota": "Antes de ir a campo, escreva as perguntas que os números deixaram sem resposta. O roteiro nasce delas."
           },
           {
             "tipo": "lista",
@@ -866,16 +1681,44 @@
             ]
           },
           {
-            "tipo": "destaque",
-            "titulo": "Exemplo: a clínica em que o paciente não faz o exame",
-            "texto": "Pergunta do cliente: por que poucos pacientes da consulta fazem o exame no próprio local? Muitas clínicas vivem isso: a consulta é feita num lugar e o exame em outro. Para responder, compare o preço dos exames com o mercado (o mesmo exame pode custar R$ 150 num lugar e R$ 70 em outro) e meça o processo: quanto tempo o paciente espera para marcar e para ser atendido. Esperar é comum em clínica; por isso, uma clínica em que não se espera vira motivo de indicação."
+            "tipo": "exercicio",
+            "titulo": "Exercício: o roteiro de campo",
+            "enunciado": "Parta da frase do módulo 4: o que torna o seu cliente fictício diferente.",
+            "tarefas": [
+              "Escreva 3 perguntas que os números deixaram sem resposta.",
+              "Para cada uma, diga o que observar numa visita ao cliente e numa visita ao concorrente.",
+              "Diga como usaria a resposta: o que mudaria no projeto se ela viesse \"sim\" ou \"não\"."
+            ],
+            "gabarito": "Cada pergunta nasceu de um número do módulo 4 e termina numa decisão do projeto. Isso é um roteiro de campo, não um passeio.\n\nNa prática, o mesmo exame pode custar R$ 150 numa clínica e R$ 70 em outra, e esperar é comum em clínica: uma clínica em que não se espera vira motivo de indicação.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Pergunta",
+                "Na própria clínica",
+                "Em concorrentes",
+                "Muda o projeto?"
+              ],
+              "linhas": [
+                [
+                  "Por que poucos pacientes da consulta fazem exame lá?",
+                  "O médico oferece o exame? A recepção sabe como agendar?",
+                  "Quem oferece exame junto da consulta, e com qual condição?",
+                  "Sim: define se o ajuste é indicação interna ou divulgação"
+                ],
+                [
+                  "O preço dos exames está dentro do mercado?",
+                  "Quanto cobra e o que informa ao paciente?",
+                  "Quanto cobram por exame equivalente?",
+                  "Sim: define se mexe no preço ou no pacote"
+                ],
+                [
+                  "Quanto o paciente espera para marcar e ser atendido?",
+                  "Quanto leva do contato até a data marcada?",
+                  "Em quanto tempo marcam e atendem?",
+                  "Sim: pode virar projeto de processo de atendimento"
+                ]
+              ]
+            }
           }
-        ],
-        "ferramentas": [
-          "matriz-de-concorrentes",
-          "cliente-oculto",
-          "pesquisa-de-mercado",
-          "buyer-persona"
         ],
         "quiz": [
           {
@@ -914,127 +1757,102 @@
         ]
       },
       {
-        "id": "do-dado-ao-ajuste-no-escopo",
-        "titulo": "Do dado ao ajuste no escopo",
-        "resumo": "Como transformar o que a análise mostrou numa frase ou num número, e como isso muda cada escopo.",
-        "minutos": 7,
-        "blocos": [
-          {
-            "tipo": "texto",
-            "titulo": "Uma frase, um número, um resultado",
-            "texto": "Depois da análise, resuma o achado numa frase ou num indicador e mostre o que ele mudaria para o cliente: que resultado traria. Uma forma simples de abrir a conversa é comparar: no mercado o número é este; vamos ver o seu para entender o que o mercado faz diferente, caso você esteja abaixo.\n\nSem esse passo, a análise fica no relatório e o projeto segue igual."
-          },
-          {
-            "tipo": "tabela",
-            "titulo": "O dado de mercado em cada escopo",
-            "colunas": [
-              "Escopo",
-              "Como os dados ajustam a entrega"
-            ],
-            "linhas": [
-              [
-                "Controle e gerenciamento financeiro",
-                "Mostrar o custo por linha e por produto, e não só o total da empresa."
-              ],
-              [
-                "Custeio e precificação",
-                "Rever os preços com base nos custos e na concorrência. O escopo já prevê análise de mercado: se o seu projeto não tiver, cobre a inclusão com o gerente."
-              ],
-              [
-                "Estruturação comercial",
-                "Fazer o processo comercial girar em torno do produto de maior margem, por exemplo com uma matriz de objeção só para ele. O processo continua atendendo todos os produtos, mas prioriza o principal."
-              ]
-            ]
-          },
-          {
-            "tipo": "destaque",
-            "titulo": "Exemplo: a loja de móveis",
-            "texto": "Na análise de uma loja de móveis, as cozinhas eram 65% das vendas. É o produto em que uma revisão de preço mais mexe no resultado; por isso foi nele que a oficina apontou a principal oportunidade de reprecificação e de estratégia de venda. A conclusão parece óbvia depois de olhar o número, e é esse o ponto: o dado diz onde concentrar o escopo."
-          },
-          {
-            "tipo": "destaque",
-            "titulo": "Seja estratégico, não genérico",
-            "texto": "Entregar o mesmo pacote para qualquer cliente (o CRM padrão, o plano padrão) é o oposto do que a oficina propõe. O escopo continua cobrindo o básico, mas é direcionado para o que mais pesa no resultado daquele cliente."
-          }
-        ],
+        "id": "do-achado-ao-ajuste",
+        "titulo": "O ajuste: do achado ao escopo",
+        "resumo": "A lógica achado, consequência e ajuste, como o mesmo achado muda cada escopo e o filtro de quatro perguntas que separa execução de recomendação.",
+        "minutos": 16,
         "ferramentas": [
           "metodos-de-custeio",
           "markup",
           "matriz-de-objecao",
-          "processo-comercial-outbound",
-          "matriz-de-concorrentes"
+          "plano-de-acao-5w2h",
+          "banco-de-indicadores"
         ],
-        "quiz": [
-          {
-            "pergunta": "Qual é o risco de uma análise de mercado que não termina num ajuste do escopo?",
-            "opcoes": [
-              "Virar dados em cima de dados, sem resultado para o cliente",
-              "Deixar o projeto mais curto",
-              "Reduzir o custo do projeto",
-              "Melhorar sozinha a precificação"
-            ],
-            "correta": 0,
-            "explicacao": "A oficina parte desse problema: sem transformar o achado numa frase ou num número com impacto, a análise não muda nada no projeto."
-          },
-          {
-            "pergunta": "Num projeto de custeio e precificação sem análise de mercado, o que a oficina orienta?",
-            "opcoes": [
-              "Seguir só com o markup sobre o custo",
-              "Esperar o fim do projeto para sugerir",
-              "Cobrar do gerente a inclusão da análise de mercado",
-              "Pedir que o cliente faça a análise sozinho"
-            ],
-            "correta": 2,
-            "explicacao": "O escopo de custeio e precificação prevê a análise de mercado para rever preços com base nos custos e na concorrência. Se o projeto não tiver, cobra-se a inclusão com o gerente."
-          },
-          {
-            "pergunta": "Na estruturação comercial orientada pelos dados, como tratar o produto de maior margem?",
-            "opcoes": [
-              "Tirá-lo do catálogo para simplificar a venda",
-              "Fazer o processo comercial girar em torno dele, com uma matriz de objeção própria, sem deixar de atender os demais",
-              "Tratar todos os produtos exatamente da mesma forma",
-              "Vender só esse produto"
-            ],
-            "correta": 1,
-            "explicacao": "O processo comercial atende todos os produtos, mas é desenhado para que o produto principal, o de maior margem, seja o mais bem atendido."
-          }
-        ]
-      },
-      {
-        "id": "quatro-perguntas-antes-do-ajuste",
-        "titulo": "Quatro perguntas antes de propor um ajuste",
-        "resumo": "Nem todo achado vira projeto: o filtro de impacto, viabilidade, evidência e medição.",
-        "minutos": 9,
         "blocos": [
           {
-            "tipo": "texto",
-            "texto": "Nem toda informação que você encontra precisa virar uma ação ou uma ideia de melhoria. Antes de colocar um ajuste no escopo, passe por quatro perguntas. Se alguma resposta for não, reveja a proposta."
+            "tipo": "tabela",
+            "titulo": "Achado, consequência, ajuste",
+            "colunas": [
+              "Etapa",
+              "O que é",
+              "Exemplo: Móveis Aurora"
+            ],
+            "linhas": [
+              [
+                "Achado",
+                "O que a análise mostrou, em uma frase com número",
+                "Cozinhas são 65% das vendas e rendem 18% de margem"
+              ],
+              [
+                "Consequência",
+                "O que isso significa para o resultado do cliente",
+                "A maior parte do faturamento deixa pouco"
+              ],
+              [
+                "Ajuste",
+                "O que muda no escopo por causa disso",
+                "O projeto de custeio inclui revisão de preço por linha e foco em dormitórios"
+              ]
+            ],
+            "nota": "Achado sem ajuste é só informação. O ajuste é o que torna o projeto deste cliente diferente do projeto do vizinho."
           },
           {
             "tipo": "tabela",
-            "titulo": "O filtro",
+            "titulo": "O mesmo achado muda cada escopo",
+            "colunas": [
+              "Escopo",
+              "O que o achado muda"
+            ],
+            "linhas": [
+              [
+                "Controle financeiro",
+                "O custo é apurado por linha, não só no total da empresa"
+              ],
+              [
+                "Precificação",
+                "O preço é revisto primeiro nessa linha, com base no custo real e nos concorrentes"
+              ],
+              [
+                "Estruturação comercial",
+                "O time comercial passa a priorizar a linha de maior margem, não a que vende mais fácil (por exemplo, com uma matriz de objeção só para ela), sem deixar de atender as outras"
+              ],
+              [
+                "Plano de marketing",
+                "A divulgação se concentra no produto e no público que mais deixam"
+              ],
+              [
+                "Processos",
+                "O primeiro processo a mapear é o que mais pesa nessa linha"
+              ]
+            ],
+            "nota": "Achado do exemplo: a linha que mais vende deixa a menor margem. O escopo de custeio e precificação já prevê análise de mercado; se o seu projeto não tiver, cobre a inclusão com o gerente."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Filtro: o ajuste vale a pena?",
             "colunas": [
               "Pergunta",
               "O que checar"
             ],
             "linhas": [
               [
-                "1. Tem impacto relevante?",
-                "O ajuste pesa no resultado: aumenta o lucro ou o faturamento, ou reduz custos?"
+                "1. Pesa no resultado?",
+                "Mexe numa parte grande da receita ou do lucro do cliente?"
               ],
               [
-                "2. É viável para o cliente?",
-                "Ele consegue fazer sem esforço desproporcional? Um grande esforço para subir pouco a margem de um produto pode valer menos que um esforço menor em outro."
+                "2. Tem prova?",
+                "Está em número ou em observação de campo, e não só em opinião?"
               ],
               [
-                "3. Tem evidência ou projeção?",
-                "Dá para provar com dados ou projetar o ganho, ou é só suposição?"
+                "3. O cliente consegue executar?",
+                "Tem equipe, tempo e dinheiro para fazer o que propomos? Um grande esforço para subir pouco a margem pode valer menos que um esforço menor em outro lugar."
               ],
               [
-                "4. Dá para medir depois?",
-                "Existe um número que mostre, no futuro, se deu certo?"
+                "4. Dá para medir?",
+                "Sabemos como veremos, mais adiante, se funcionou?"
               ]
-            ]
+            ],
+            "nota": "Ajuste que responde \"não\" a duas ou mais perguntas vai para a lista de recomendações, não para a nossa execução."
           },
           {
             "tipo": "destaque",
@@ -1042,9 +1860,53 @@
             "texto": "Num ajuste voltado a um produto específico, confirme duas coisas: o produto tem margem de verdade e o mercado ainda compra (ele vende em outros lugares?). Um item de moda passageira pode ter 200% de margem e, mesmo assim, investir nele é perder tempo, porque ninguém mais procura."
           },
           {
+            "tipo": "destaque",
+            "titulo": "Automação: escolha o processo antes de mapear",
+            "texto": "Num projeto de automação ou de processos, identifique primeiro qual processo é o mais importante, onde há oportunidade de melhoria. Começar mapeando tudo pode custar uma reunião inteira num fluxo sem nada a melhorar, como um processo de RH que só contrata, desliga e marca exames de rotina."
+          },
+          {
+            "tipo": "exercicio",
+            "titulo": "Exercício: do achado ao ajuste",
+            "enunciado": "Escolha o achado mais forte do seu cliente fictício, dos módulos 3 e 4.",
+            "tarefas": [
+              "Escreva a consequência para o resultado do cliente.",
+              "Para dois escopos da Produtiva, diga o que o achado muda em cada um.",
+              "Passe um dos ajustes pelo filtro das quatro perguntas e decida: entra no escopo ou vira recomendação?"
+            ],
+            "gabarito": "Exemplo para a Contábil Atlas. O mesmo achado gerou ajustes diferentes em dois escopos e passou pelo filtro. Ajuste que não passa vira recomendação.",
+            "gabaritoTabela": {
+              "colunas": [
+                "Etapa",
+                "Resposta de exemplo"
+              ],
+              "linhas": [
+                [
+                  "Achado",
+                  "Abertura de empresas é 20% das vendas e rende 45% de margem; mensalidades são 80% e rendem 30%"
+                ],
+                [
+                  "Consequência",
+                  "A linha mais rentável é pequena e quase não é divulgada. Crescer nela rende mais que crescer nas mensalidades."
+                ],
+                [
+                  "Ajuste em marketing",
+                  "Plano de marketing voltado a quem está abrindo empresa, com parcerias e conteúdo para esse público"
+                ],
+                [
+                  "Ajuste em estruturação comercial",
+                  "Oferecer a mensalidade logo após a abertura, em pacote único, para virar cliente recorrente"
+                ],
+                [
+                  "Filtro",
+                  "Pesa: sim. Prova: sim (margem). Executa: sim (a equipe já faz a abertura). Mede: sim (aberturas por mês e conversão em mensalidade). Entra no escopo."
+                ]
+              ]
+            }
+          },
+          {
             "tipo": "exercicio",
             "titulo": "Exercício: filtre as propostas",
-            "enunciado": "Depois da análise de mercado de uma loja de móveis, a equipe chegou a três propostas de ajuste no escopo. Use as quatro perguntas para decidir o que entra no projeto.",
+            "enunciado": "Depois da análise de mercado da Móveis Aurora, a equipe chegou a três propostas de ajuste no escopo. Use as quatro perguntas do filtro para decidir o que entra no projeto.",
             "tabela": {
               "colunas": [
                 "Proposta",
@@ -1053,7 +1915,7 @@
               "linhas": [
                 [
                   "Revisar o preço das cozinhas",
-                  "As cozinhas são 65% das vendas. Os preços dos concorrentes foram levantados no cliente oculto."
+                  "As cozinhas são 65% das vendas e rendem só 18% de margem. Os preços dos concorrentes foram levantados no cliente oculto."
                 ],
                 [
                   "Relançar uma linha antiga de alta margem",
@@ -1061,7 +1923,7 @@
                 ],
                 [
                   "Mapear todos os processos de RH para automatizar",
-                  "O RH da loja só contrata, desliga e marca exames de rotina."
+                  "O RH da fábrica só contrata, desliga e marca exames de rotina."
                 ]
               ]
             },
@@ -1069,7 +1931,7 @@
               "Responda às quatro perguntas para cada proposta.",
               "Diga qual entra no projeto e o que fazer com as outras."
             ],
-            "gabarito": "Entra a revisão do preço das cozinhas: mexe no produto que é 65% das vendas, é viável, tem evidência (custos e preços do mercado) e dá para medir depois (margem e vendas das cozinhas).\n\nO relançamento da linha antiga sai: margem alta não compensa um produto que o mercado não compra mais.\n\nO mapeamento de todo o RH não entra como está: antes de mapear para automatizar, escolha o processo mais importante. Um processo simples como esse tem pouca oportunidade de melhoria, e mapeá-lo inteiro gastaria uma reunião sem ganho.",
+            "gabarito": "Entra a revisão do preço das cozinhas: mexe no produto que é 65% das vendas e rende só 18% de margem, é viável, tem evidência (custos e preços do mercado) e dá para medir depois (margem e vendas das cozinhas).\n\nO relançamento da linha antiga sai: margem alta não compensa um produto que o mercado não compra mais.\n\nO mapeamento de todo o RH não entra como está: antes de mapear para automatizar, escolha o processo mais importante. Um processo simples como esse tem pouca oportunidade de melhoria, e mapeá-lo inteiro gastaria uma reunião sem ganho.\n\nRegra da oficina: ajuste que responde \"não\" a duas ou mais perguntas vai para a lista de recomendações, não para a nossa execução.",
             "gabaritoTabela": {
               "colunas": [
                 "Proposta",
@@ -1108,12 +1970,18 @@
             }
           }
         ],
-        "ferramentas": [
-          "pesquisa-de-mercado",
-          "banco-de-indicadores",
-          "plano-de-acao-5w2h"
-        ],
         "quiz": [
+          {
+            "pergunta": "Num projeto de custeio e precificação sem análise de mercado, o que a oficina orienta?",
+            "opcoes": [
+              "Seguir só com o markup sobre o custo",
+              "Esperar o fim do projeto para sugerir",
+              "Cobrar do gerente a inclusão da análise de mercado",
+              "Pedir que o cliente faça a análise sozinho"
+            ],
+            "correta": 2,
+            "explicacao": "O escopo de custeio e precificação prevê a análise de mercado para rever preços com base nos custos e na concorrência. Se o projeto não tiver, cobra-se a inclusão com o gerente."
+          },
           {
             "pergunta": "Qual destas NÃO é uma das quatro perguntas antes de propor um ajuste no escopo?",
             "opcoes": [
@@ -1124,6 +1992,17 @@
             ],
             "correta": 2,
             "explicacao": "As quatro perguntas são impacto, viabilidade, evidência ou projeção e medição posterior. A ferramenta usada não é critério."
+          },
+          {
+            "pergunta": "Um ajuste responde \"não\" a duas das quatro perguntas do filtro. O que fazer com ele?",
+            "opcoes": [
+              "Executar mesmo assim, se o cliente gostar",
+              "Levar para a lista de recomendações, fora da nossa execução",
+              "Descartar a análise inteira",
+              "Refazer a régua"
+            ],
+            "correta": 1,
+            "explicacao": "Pela regra da oficina, ajuste com \"não\" em duas ou mais perguntas vira recomendação, não execução."
           },
           {
             "pergunta": "Um produto tem 200% de margem, mas saiu de moda e quase não vende em lugar nenhum. O que fazer, segundo a oficina?",
@@ -1137,53 +2016,134 @@
             "explicacao": "Num ajuste para um produto específico é preciso confirmar que ele tem margem e que o mercado ainda compra. Sem demanda, a margem não vira resultado."
           },
           {
-            "pergunta": "Por que a quarta pergunta (dá para medir depois?) importa?",
+            "pergunta": "Num projeto de automação, o que fazer antes de mapear os processos?",
             "opcoes": [
-              "Sem medir, não há como mostrar ao cliente se o ajuste deu certo",
-              "Porque medir dispensa a evidência inicial",
-              "Porque substitui a análise de concorrentes",
-              "Porque toda proposta precisa de um painel novo"
+              "Mapear todos os processos com o mesmo nível de detalhe",
+              "Começar pelo processo mais simples",
+              "Identificar qual processo é o mais importante, onde há oportunidade de melhoria",
+              "Automatizar primeiro e mapear depois"
             ],
-            "correta": 0,
-            "explicacao": "Medir depois fecha o ciclo: mostra ao cliente o resultado do ajuste e permite corrigir o rumo se não funcionou."
+            "correta": 2,
+            "explicacao": "Escolher o processo mais importante evita gastar uma reunião inteira mapeando um fluxo sem nada a melhorar."
           }
         ]
       },
       {
-        "id": "ficha-de-analise-de-mercado",
-        "titulo": "Ficha de análise de mercado e o olhar do gerente",
-        "resumo": "Como resumir a análise de mercado de um cliente numa ficha curta, honesta e com números, e o que o gerente leva disso para o projeto.",
-        "minutos": 7,
+        "id": "ficha-de-personalizacao",
+        "titulo": "A ficha de personalização",
+        "resumo": "Como juntar os cinco passos numa ficha de uma página por cliente, como saber se ela está boa e o que cada escopo da Produtiva ganha com ela.",
+        "minutos": 15,
+        "ferramentas": [
+          "pesquisa-de-mercado",
+          "estudo-de-segmento",
+          "tam-sam-som",
+          "icp",
+          "cronograma-de-projeto"
+        ],
         "blocos": [
           {
-            "tipo": "texto",
-            "titulo": "A ficha",
-            "texto": "A ficha de análise de mercado resume, em poucos tópicos curtos, o que se sabe do mercado do cliente. Funciona como um relatório de uma página e se parece com o começo de um plano de negócio."
+            "tipo": "tabela",
+            "titulo": "Ficha de personalização: uma página por cliente",
+            "colunas": [
+              "Campo",
+              "O que vai escrito"
+            ],
+            "linhas": [
+              [
+                "1. Segmento em uma frase",
+                "Como ganha dinheiro, quem compra e para onde vai"
+              ],
+              [
+                "2. Régua",
+                "5 indicadores com a posição do cliente: acima, na média ou abaixo"
+              ],
+              [
+                "3. Centro do negócio",
+                "O que mais vende, deixa e cresce, e o que torna o cliente diferente"
+              ],
+              [
+                "4. Campo",
+                "O que as visitas mostraram e o que ainda precisa ser confirmado"
+              ],
+              [
+                "5. Ajustes",
+                "Até 3 ajustes: achado, consequência, mudança no escopo e como medir"
+              ]
+            ],
+            "nota": "Na gravação, ela aparece como ficha de análise de mercado. É feita antes de fechar o planejamento da execução e volta à mesa sempre que o cliente perguntar \"por que fazemos isso?\"."
           },
           {
-            "tipo": "lista",
-            "titulo": "O que a ficha registra",
-            "itens": [
-              "Indicadores do mercado.",
-              "Indicadores do cliente, para comparar com o mercado.",
-              "O produto mais importante daquele mercado.",
-              "O segmento em uma frase, a partir das perguntas do segmento: quem compra, quanto paga, qual é o principal diferencial."
-            ]
-          },
-          {
-            "tipo": "lista",
+            "tipo": "tabela",
             "titulo": "Como saber se a ficha está boa",
-            "itens": [
-              "É específica: fala daquele cliente e daquele mercado, não de qualquer empresa.",
-              "É honesta: não afirma o que não foi comprovado e deixa claro o que não se sabe.",
-              "Muda o escopo: leva a uma entrega diferente do pacote padrão (o CRM padrão, o plano padrão).",
-              "Tem número: traz indicadores que permitem medir o projeto. Projetos de gestão tendem a ficar no discurso; o engenheiro traz o número."
-            ]
+            "colunas": [
+              "Critério",
+              "O que significa"
+            ],
+            "linhas": [
+              [
+                "Específica",
+                "Se trocar o nome do cliente, a ficha deixa de servir. Isso é bom."
+              ],
+              [
+                "Com número",
+                "Cada achado tem um número e uma régua para compará-lo."
+              ],
+              [
+                "Honesta",
+                "Diz o que ainda não foi confirmado, em vez de fingir certeza."
+              ],
+              [
+                "Muda o escopo",
+                "Cada ajuste aponta o que muda no projeto e como saberemos que funcionou."
+              ]
+            ],
+            "nota": "Teste final: se a ficha serve a qualquer cliente do segmento, ainda não é personalizada."
           },
           {
-            "tipo": "destaque",
-            "titulo": "Automação: escolha o processo antes de mapear",
-            "texto": "Num projeto de automação ou de processos, identifique primeiro qual processo é o mais importante, onde há oportunidade de melhoria. Começar mapeando tudo pode custar uma reunião inteira num fluxo sem nada a melhorar, como um processo de RH que só contrata, desliga e marca exames de rotina."
+            "tipo": "exercicio",
+            "titulo": "Caso completo: a ficha de um cliente",
+            "enunciado": "Pegue um cliente fictício de outro segmento (tabela do módulo 3) e use os cinco passos: segmento, régua, empresa, campo e ajuste.",
+            "tarefas": [
+              "Preencha a ficha de uma página, com até 3 ajustes passados pelo filtro.",
+              "Em 2 minutos, apresente o ajuste mais forte e o que ainda falta confirmar."
+            ],
+            "gabarito": "Não há resposta única: confira a ficha pelos quatro critérios (específica, com número, honesta e muda o escopo). Um exemplo para a Prisma Engenharia:\n• Segmento: o contratante paga por etapa ou medição de obra; o custo pesa em equipe técnica, subcontratados e materiais; contratos, licenças e clima mudam o ritmo.\n• Régua: crescimento de +6% contra +11% do segmento (abaixo); margem de 22% nos projetos residenciais contra 35% nas reformas comerciais. A confirmar: desvio de prazo e de custo por obra e carteira de obras contratadas.\n• Centro do negócio: vende projetos residenciais (70% da receita), mas deixa mais nas reformas comerciais. O que mais cresce ainda falta pedir ao cliente.\n• Campo: por que as reformas são só 30% da receita? Quanto os concorrentes cobram por elas e em quanto tempo entregam?\n• Ajuste: se as reformas tiverem demanda, o plano de marketing e a estruturação comercial passam a priorizá-las. Medir pela fatia das reformas na receita e pela margem total."
+          },
+          {
+            "tipo": "tabela",
+            "titulo": "Estratégia em cada escopo da Produtiva",
+            "colunas": [
+              "Escopo",
+              "O que já entregamos",
+              "O que acrescentar"
+            ],
+            "linhas": [
+              [
+                "Controle financeiro",
+                "Custos e fluxo de caixa",
+                "Margem por linha comparada à régua do segmento"
+              ],
+              [
+                "Precificação",
+                "Cálculo do preço",
+                "Preço dos concorrentes (cliente oculto) e do mercado"
+              ],
+              [
+                "Estruturação comercial",
+                "Processo e CRM",
+                "Qual linha e qual público priorizar"
+              ],
+              [
+                "Plano de marketing",
+                "Plano com várias ferramentas",
+                "Público e produto escolhidos pelos números"
+              ],
+              [
+                "Planejamento estratégico",
+                "Análises e plano",
+                "Ficha de personalização e ajustes com o filtro"
+              ]
+            ]
           },
           {
             "tipo": "lista",
@@ -1193,15 +2153,16 @@
               "Se um projeto de custeio e precificação não trouxer análise de mercado, garanta a inclusão.",
               "Na avaliação de propostas, projetos virtuais ou com poucas viagens tendem a ser financeiramente mais interessantes do que projetos com muitos deslocamentos."
             ]
+          },
+          {
+            "tipo": "lista",
+            "titulo": "Compromisso para o próximo projeto",
+            "itens": [
+              "Antes de começar a execução, preencho a ficha de personalização do cliente, em uma página.",
+              "Comparo pelo menos 3 indicadores com a régua do segmento.",
+              "Levo ao cliente pelo menos um ajuste estratégico."
+            ]
           }
-        ],
-        "ferramentas": [
-          "pesquisa-de-mercado",
-          "estudo-de-segmento",
-          "tam-sam-som",
-          "icp",
-          "bpmn",
-          "cronograma-de-projeto"
         ],
         "quiz": [
           {
@@ -1216,15 +2177,15 @@
             "explicacao": "A ficha boa é específica, honesta, muda o escopo e tem número. Ela é curta: resume a análise em poucos tópicos."
           },
           {
-            "pergunta": "Num projeto de automação, o que fazer antes de mapear os processos?",
+            "pergunta": "Quantos ajustes, no máximo, vão na ficha de personalização?",
             "opcoes": [
-              "Mapear todos os processos com o mesmo nível de detalhe",
-              "Começar pelo processo mais simples",
-              "Identificar qual processo é o mais importante, onde há oportunidade de melhoria",
-              "Automatizar primeiro e mapear depois"
+              "Só 1",
+              "Até 3, passados pelo filtro",
+              "Até 10",
+              "Quantos a equipe encontrar"
             ],
-            "correta": 2,
-            "explicacao": "Escolher o processo mais importante evita gastar uma reunião inteira mapeando um fluxo sem nada a melhorar."
+            "correta": 1,
+            "explicacao": "A ficha cabe numa página: até 3 ajustes, cada um com achado, consequência, mudança no escopo e como medir."
           },
           {
             "pergunta": "Como a análise de mercado entra no cronograma de quem estuda para gerente?",

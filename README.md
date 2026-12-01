@@ -135,16 +135,16 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
 
   A lista separa os treinamentos por `grupo`. Em **Oficina de Escopos** (para gerentes e para quem estuda para o PSGP)
   estão as oficinas da Diretoria de Projetos de nov/2026: **Análise de Mercado** (a oficina da área de Estratégia, id
-  `oficina-estrategia`, 4 módulos), **Processos** (6), **Finanças** (7) e **Gestão de Estoque** (6). Foram escritas a partir
-  do resumo e da transcrição de cada gravação (a de Estoque, dos slides) e conferidas com os slides de Processos e
-  Finanças, de onde vêm também os exercícios integradores (Distribuidora Luar, Costa Leste e Pavimax). O texto não traz
+  `oficina-estrategia`, 7 módulos), **Processos** (6), **Finanças** (7) e **Gestão de Estoque** (6). Foram escritas a partir
+  do resumo e da transcrição de cada gravação (a de Estoque, dos slides) e conferidas com os slides de cada uma,
+  de onde vêm também os exercícios integradores (Distribuidora Luar, Costa Leste e Pavimax) e os clientes fictícios da
+  Análise de Mercado. O texto não traz
   nomes de clientes nem de membros. Além dos blocos de sempre, há `tabela` (colunas e linhas) e `exercicio` (enunciado,
   dados em tabela, tarefas e gabarito que só abre em "Ver gabarito", com `gabaritoTabela` opcional). Quem prefere estudar
   pelos slides usa o campo `slides` do treinamento (`{ nome, arquivo: "materiais/<nome>.pdf", paginas, mb }`): a lista
   mostra "Slides (PDF)" e o treinamento mostra "Estudar pelos slides". O PDF fica em `materiais/` e é publicado junto do
   app (`vercel.json` copia para `public/materiais`; o `Dockerfile` copia para o nginx). Hoje há slides no de Gestão de
-  Estoque (PTPJ 2026.2) e nas oficinas de Processos, Finanças e Gestão de Estoque; para a de Análise de Mercado, basta
-  pôr o PDF em `materiais/` e preencher `slides`. O `verify` confere se o arquivo existe, se é PDF e se o tamanho em
+  Estoque (PTPJ 2026.2) e nas quatro oficinas (sem as páginas de ministrantes e de texto de modelo). O `verify` confere se o arquivo existe, se é PDF e se o tamanho em
   `mb` bate.
 - **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): 479 perguntas para se preparar
   para o Processo Seletivo de Gerentes de Projetos, em 7 áreas (Revisão Geral, Gestão Estratégica, de Projetos,

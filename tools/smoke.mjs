@@ -824,8 +824,8 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   const nCards = await page.locator('[data-treino-card]').count();
   check(grupos.join('|') === 'Treinamentos de escopo (PTPJ)|Oficina de Escopos' && nCards === 5, `lista de treinamentos em 2 grupos, com 5 treinamentos (${grupos.join(' / ')}; ${nCards})`);
   const hrefs = await page.locator('a[data-treino-slides-card]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-  const comSlides = ['ptpj-2026-2-gestao-de-estoque.pdf', 'oficina-de-escopos-processos.pdf', 'oficina-de-escopos-financas.pdf', 'oficina-de-escopos-estoque.pdf'];
-  check(hrefs.length === 4 && comSlides.every((f) => hrefs.includes(VERCEL + f)), `treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel): ${hrefs.length} de 4`);
+  const comSlides = ['ptpj-2026-2-gestao-de-estoque.pdf', 'oficina-de-escopos-analise-de-mercado.pdf', 'oficina-de-escopos-processos.pdf', 'oficina-de-escopos-financas.pdf', 'oficina-de-escopos-estoque.pdf'];
+  check(hrefs.length === 5 && comSlides.every((f) => hrefs.includes(VERCEL + f)), `treinamentos com slides têm o botão "Slides (PDF)" (do disco, o link vai para a Vercel): ${hrefs.length} de 5`);
   await page.locator('[data-treino-card]', { hasText: 'Oficina de Escopos: Finanças' }).getByRole('button', { name: /Começar/ }).click(); await page.waitForTimeout(400);
   check(/#\/treinamento\/oficina-financas\/1$/.test(await page.evaluate(() => location.hash)) && /MÓDULO 1 DE 7/.test(await texto()) && /Projeto orientado à decisão/.test(await page.locator('[data-bloco-tabela] [data-tabela]').first().innerText()), 'Oficina de Finanças abre no módulo 1, com a tabela preenchida');
   await page.evaluate(() => { location.hash = '#/treinamento/oficina-financas/3'; }); await page.waitForTimeout(500);
