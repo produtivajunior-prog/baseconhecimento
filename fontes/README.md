@@ -296,6 +296,10 @@ guarda, por pergunta, a área e o tema do banco, o texto, o gabarito, a recorrê
 tema apareceu), o motivo de entrar e as fichas da Biblioteca que sustentam o gabarito. As planilhas das sabatinas
 não ficam no repositório: têm nome e nota dos trainees.
 
+Os gabaritos foram reescritos em 2026-12-01 no formato direto das respostas do Anki (cerca de 500 a 800
+caracteres, porque as perguntas têm várias partes), conferidos com os cards do Anki do mesmo tema e com as fichas e
+oficinas do Hangar (campo `gabaritos` do arquivo). Por isso não levam mais o aviso de "em validação".
+
 - **Mudar uma pergunta ou um gabarito:** edite `fontes/questoes-sabatinas.json` e rode
   `python3 tools/anki-questoes.py --so-extras` (refaz só essas perguntas no banco, sem precisar do Anki).
 - **Reimportar o Anki:** o mesmo script junta as perguntas das sabatinas de novo; os ids delas (q5000000NN) são
