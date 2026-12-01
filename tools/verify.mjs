@@ -51,7 +51,6 @@ const trilha = json('trilha');
 const produtiva = json('produtiva');
 const treinamentos = json('treinamentos');
 const questoes = json('questoes');
-const psgp = json('psgp');
 
 const enumDe = (obj) => Array.isArray(obj) ? obj : Object.keys(obj);
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -367,7 +366,7 @@ const TELAS = ['home', 'biblioteca', 'escopos', 'cases', 'novo-case', 'cadastro'
 }
 
 // ---------------------------------------------------------------- materiais (PDFs servidos em /materiais/)
-// Slides de treinamento e documentos (ex.: edital do PSGP) ficam em materiais/ e são publicados junto do app
+// Slides de treinamento e documentos ficam em materiais/ e são publicados junto do app
 // (vercel.json copia para public/materiais; o Dockerfile copia para o nginx). O dado guarda o caminho e o tamanho.
 const materialProblema = (m) => {
   if (!m || typeof m.arquivo !== 'string' || !/^materiais\/[a-z0-9][a-z0-9-]*\.pdf$/.test(m.arquivo)) return 'arquivo precisa ser materiais/<nome-kebab>.pdf';
@@ -433,24 +432,6 @@ const materialProblema = (m) => {
   const nMods = (Array.isArray(treinamentos) ? treinamentos : []).reduce((n, t) => n + (t.modulos || []).length, 0);
   const nQ = (Array.isArray(treinamentos) ? treinamentos : []).reduce((n, t) => n + (t.modulos || []).reduce((a, m) => a + (m.quiz || []).length, 0), 0);
   check(!problemas_.some((x) => x.startsWith('treinamentos')), `treinamentos.json  ${treinamentos.length} treinamento(s), ${nMods} módulos, ${nQ} perguntas`, 'treinamentos.json com erros');
-}
-
-// ---------------------------------------------------------------- psgp (edital na página de Questões)
-{
-  const ctx = 'psgp';
-  const ed = (psgp || {}).edital;
-  if (ed) {
-    const e = materialProblema(ed); if (e) p(ctx, `edital: ${e}`);
-    if (!ed.titulo || !ISO.test(ed.publicadoEm || '')) p(ctx, 'edital precisa de titulo e publicadoEm (AAAA-MM-DD)');
-    if (!Array.isArray(ed.etapas) || !ed.etapas.length || ed.etapas.some((x) => !x.nome || !x.quando)) p(ctx, 'edital.etapas precisa de nome e quando');
-    const areas = new Map((questoes.areas || []).map((a) => [a.id, new Set((a.temas || []).map((t) => t.id))]));
-    for (const tp of ed.topicos || []) {
-      if (!tp.nome) p(ctx, 'tópico sem nome');
-      if (tp.area && !areas.has(tp.area)) p(ctx, `tópico "${tp.nome}": área "${tp.area}" não existe no banco de questões`);
-      for (const tm of tp.temas || []) if (!tp.area || !areas.get(tp.area)?.has(tm)) p(ctx, `tópico "${tp.nome}": tema "${tm}" não existe na área ${tp.area}`);
-    }
-  }
-  check(!problemas_.some((x) => x.startsWith('psgp')), `psgp.json  edital ${ed ? ed.titulo + ' com ' + (ed.etapas || []).length + ' etapas e ' + (ed.topicos || []).length + ' tópicos' : 'ausente'}`, 'psgp.json com erros');
 }
 
 // ---------------------------------------------------------------- questões (banco do PSGP)
@@ -581,7 +562,7 @@ if (dist) {
   try { dados = extrairDados(dist.logic); }
   catch (e) { check(false, '', `o script do bundle não avalia: ${e.message}`); }
   if (dados) {
-    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes], ['psgp', psgp]];
+    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes]];
     for (const [chave, esperado] of pares) {
       const n = Array.isArray(esperado) ? `${esperado.length} itens` : 'ok';
       check(isDeepStrictEqual(dados[chave], esperado), `dist carrega DADOS.${chave}  ${n}`, `DADOS.${chave} no bundle DIVERGE de src/data — rode node tools/pack.mjs`);

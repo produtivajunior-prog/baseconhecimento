@@ -1267,8 +1267,8 @@
     "slides": {
       "nome": "Slides da Oficina de Escopos: Processos",
       "arquivo": "materiais/oficina-de-escopos-processos.pdf",
-      "paginas": 42,
-      "mb": 1.6
+      "paginas": 40,
+      "mb": 1.3
     },
     "modulos": [
       {
@@ -2193,7 +2193,7 @@
       "nome": "Slides da Oficina de Escopos: Finanças",
       "arquivo": "materiais/oficina-de-escopos-financas.pdf",
       "paginas": 54,
-      "mb": 3.2
+      "mb": 2.6
     },
     "modulos": [
       {

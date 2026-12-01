@@ -39,10 +39,9 @@ src/
     treinamentos.json       Capacitação › Treinamentos: o de Gestão de Estoque (PTPJ) e as 4 Oficinas de Escopos, em módulos
                             (texto, lista, fórmula, destaque, tabela, exercício com gabarito), teste rápido e slides em PDF
     questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki + 52 das sabatinas, áreas/temas e as 38 figuras (WebP embutido)
-    psgp.json               Capacitação › Questões do PSGP: o edital do processo seletivo (etapas, datas, tópicos da prova técnica e o PDF)
     rascunhos/              rascunhos gerados de fontes/, aguardando revisão — NUNCA entram no pack
 assets/            logo e fontes; index.json mapeia uuid ↔ arquivo
-materiais/        PDFs abertos em /materiais/<arquivo>.pdf: slides dos treinamentos e edital do PSGP (publicados junto do app)
+materiais/        PDFs abertos em /materiais/<arquivo>.pdf: slides dos treinamentos (publicados junto do app)
 vendor/            dc-runtime.js, React embutido e o invólucro do bundle
 tools/             pack / verify / rascunho / promover / smoke / unpack / ppgp-extrair.py / anki-questoes.py
 dist/              artefatos gerados — não editar à mão
@@ -172,9 +171,6 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   perguntas das sabatinas de `fontes/questoes-sabatinas.json` (reimportar o Anki não as perde); para mudar só uma
   delas, edite esse arquivo e rode `python3 tools/anki-questoes.py --so-extras`. O `verify` confere áreas, temas, ids,
   figuras, se sobrou HTML e se as perguntas das sabatinas no banco são as do arquivo (com revisão aprovada).
-  No topo fica o **edital do PSGP** em vigor (`src/data/psgp.json`: resumo, etapas com datas, PDF em `materiais/` e os
-  tópicos sugeridos para a prova técnica); cada tópico com `area` (e `temas`) filtra o banco. No próximo edital, troque o
-  PDF e o `psgp.json`.
 - **Como funciona a Produtiva** (`#/produtiva`, A Produtiva): página de boas-vindas com o que é a Produtiva e as áreas
   de atuação (cada uma abre os escopos do grupo), as 5 áreas da empresa com "o que faz" e "procure quando",
   os subnúcleos de Projetos (CIEP, CIT, CS), o caminho do primeiro contato ao projeto (SDR → closer → gerente
