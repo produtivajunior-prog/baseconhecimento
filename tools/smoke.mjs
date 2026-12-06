@@ -717,19 +717,22 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await page.evaluate(() => { localStorage.removeItem('hangar.questoes'); localStorage.removeItem('hangar.questoes.salvas'); location.hash = '#/biblioteca'; }); await page.waitForTimeout(300);
   await menu(page, 'Capacitação', 'Questões do PSGP');
   const achadas = async () => (await page.locator('[data-q-achadas]').innerText()).replace(/\s+/g, ' ');
-  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /Questões - Estudo para edital/.test(await texto()) && /Foram encontradas 479 questões/.test(await achadas())
-    && /427 do baralho Anki da Produtiva e 52 dos temas que mais se repetem nas sabatinas/.test(await page.locator('[data-q-intro]').innerText()),
-    'Capacitação › Questões abre o banco "Questões - Estudo para edital" com as 479 questões (427 do Anki + 52 das sabatinas)');
-  check((await page.locator('[data-q-item]').count()) === 10 && /Página 1 de 48/.test(await page.locator('[data-q-pag]').innerText()), 'lista mostra 10 questões por página (48 páginas)');
+  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /Questões - Estudo para edital/.test(await texto()) && /Foram encontradas 511 questões/.test(await achadas())
+    && /427 do baralho Anki da Produtiva, 52 dos temas que mais se repetem nas sabatinas do trainee e 32 escritas para os conteúdos do edital de gerência/.test(await page.locator('[data-q-intro]').innerText()),
+    'Capacitação › Questões abre o banco "Questões - Estudo para edital" com as 511 questões (427 do Anki + 52 das sabatinas + 32 do edital)');
+  check((await page.locator('[data-q-item]').count()) === 10 && /Página 1 de 52/.test(await page.locator('[data-q-pag]').innerText()), 'lista mostra 10 questões por página (52 páginas)');
   await page.getByRole('button', { name: 'Próxima ›' }).click(); await page.waitForTimeout(250);
   check((await page.locator('[data-q-item]').first().innerText()).startsWith('11'), 'Próxima leva para a página 2 (questão 11)');
   await page.locator('button[data-q-origem]', { hasText: 'Sabatinas' }).click(); await page.waitForTimeout(200);
   check(/Foram encontradas 52 questões/.test(await achadas()) && (await page.locator('[data-q-selo-sabatina]').count()) === 10
     && /^1\b/.test(await page.locator('[data-q-item]').first().innerText()), 'origem "Sabatinas" mostra as 52 perguntas das sabatinas, com o selo, a partir da página 1');
   await page.locator('button[data-q-origem]', { hasText: 'Baralho Anki' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 427 questões/.test(await achadas()) && (await page.locator('[data-q-selo-sabatina]').count()) === 0, 'origem "Baralho Anki" mostra as 427 do Anki, sem o selo');
+  check(/Foram encontradas 427 questões/.test(await achadas()) && (await page.locator('[data-q-selo-sabatina]').count()) === 0 && (await page.locator('[data-q-selo-edital]').count()) === 0, 'origem "Baralho Anki" mostra as 427 do Anki, sem selo');
+  await page.locator('button[data-q-origem]', { hasText: 'Novas do edital' }).click(); await page.waitForTimeout(200);
+  check(/Foram encontradas 32 questões/.test(await achadas()) && (await page.locator('[data-q-selo-edital]').count()) === 10 && (await page.locator('[data-q-selo-sabatina]').count()) === 0,
+    'origem "Novas do edital" mostra as 32 perguntas escritas para o edital, com o selo "Edital"');
   await page.getByRole('button', { name: '↺ Limpar filtros' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 479 questões/.test(await achadas()) && await page.locator('button[data-q-origem][aria-pressed="true"]').innerText().then((t) => /^Todas/.test(t)), 'Limpar filtros volta para todas as origens');
+  check(/Foram encontradas 511 questões/.test(await achadas()) && await page.locator('button[data-q-origem][aria-pressed="true"]').innerText().then((t) => /^Todas/.test(t)), 'Limpar filtros volta para todas as origens');
   await page.locator('select[data-q-area]').selectOption('gestao-da-producao'); await page.waitForTimeout(200);
   await page.locator('button[data-q-tema]', { hasText: 'Gestão de Estoque' }).click(); await page.waitForTimeout(200);
   check(/Foram encontradas 27 questões/.test(await achadas()) && /Gestão da Produção › Gestão de Estoque/.test(await page.locator('[data-q-item]').first().innerText()), 'filtro de área + tema mostra só Gestão de Estoque (17 do Anki + 10 das sabatinas)');
@@ -773,7 +776,7 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   await page.locator('[data-q-item]').first().getByRole('button', { name: 'Ver resposta' }).click(); await page.waitForTimeout(250);
   check(await page.evaluate(() => { const i = document.querySelector('[data-q-item] img[src^="data:image/webp"]'); return !!i && i.naturalWidth > 100; }), 'a figura do card aparece com a resposta');
   await page.getByRole('button', { name: 'Ver todas as questões →' }).click(); await page.waitForTimeout(200);
-  check(/Foram encontradas 479 questões/.test(await achadas()), '"Ver todas as questões" volta ao banco completo');
+  check(/Foram encontradas 511 questões/.test(await achadas()), '"Ver todas as questões" volta ao banco completo');
 }
 // ---- Treinamentos: lista, módulo, teste rápido com progresso salvo, calculadora ES/PP, exercício Curva ABC e busca ----
 {
@@ -816,6 +819,28 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   check(/Treinamentos/i.test(await texto()) && /Treinamento Gestão de Estoque · módulo 5/.test(await texto()), 'busca geral acha os módulos do treinamento');
   await page.keyboard.press('Escape'); await page.waitForTimeout(150);
 }
+// ---- Edital de Gerência: os 14 conteúdos do edital, cada um com as perguntas do banco, ver e simulado por conteúdo ----
+{
+  await menu(page, 'Capacitação', 'Edital de Gerência');
+  const conts = page.locator('[data-edital-conteudo]');
+  check(/#\/edital-gerencia$/.test(await page.evaluate(() => location.hash)) && (await conts.count()) === 14
+    && /São 14 conteúdos e 510 perguntas/.test(await page.locator('[data-edital-intro]').innerText()), 'Capacitação › Edital de Gerência abre os 14 conteúdos do edital, com 510 perguntas do banco');
+  await conts.nth(2).locator('[data-edital-ver]').click(); await page.waitForTimeout(400);
+  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /3\. Sucesso do Cliente/.test(await page.locator('[data-q-busca-titulo]').innerText())
+    && /10 leis do CS/.test(await page.locator('[data-q-lista], #q-lista').first().innerText()) && (await page.locator('[data-q-selo-edital]').count()) > 0,
+    '"Ver as perguntas" do conteúdo 3 abre no banco as perguntas de Sucesso do Cliente, com as novas do edital marcadas');
+  await page.locator('[data-q-voltar-edital]').click(); await page.waitForTimeout(300);
+  check((await conts.count()) === 14, '"← Voltar ao edital" volta para a lista de conteúdos');
+  await conts.nth(4).locator('[data-edital-simulado]').click(); await page.waitForTimeout(400);
+  check(/5\. Metodologias Ágeis/.test(await page.locator('[data-q-sim-titulo]').innerText()) && /Questão 1 de 10/.test(await page.locator('[data-q-pos]').innerText()),
+    '"Simulado deste conteúdo" sorteia 10 perguntas do conteúdo');
+  await page.evaluate(() => { location.hash = '#/edital-gerencia'; }); await page.waitForTimeout(400);
+  await page.locator('[data-edital-simulado-geral]').click(); await page.waitForTimeout(400);
+  check(/todos os conteúdos/.test(await page.locator('[data-q-sim-titulo]').innerText()) && /Questão 1 de 20/.test(await page.locator('[data-q-pos]').innerText()),
+    '"Simulado do edital" sorteia 20 perguntas de todos os conteúdos');
+  await page.getByRole('button', { name: '← Sair do simulado' }).click(); await page.waitForTimeout(200);
+}
+
 // ---- Oficinas de Escopos (grupos, tabelas, exercício com gabarito), slides dos treinamentos ----
 {
   const VERCEL = 'https://hangar-produtiva.vercel.app/materiais/';

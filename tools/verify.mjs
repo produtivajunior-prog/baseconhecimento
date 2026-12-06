@@ -51,6 +51,7 @@ const trilha = json('trilha');
 const produtiva = json('produtiva');
 const treinamentos = json('treinamentos');
 const questoes = json('questoes');
+const editalGerencia = json('edital-gerencia');
 
 const enumDe = (obj) => Array.isArray(obj) ? obj : Object.keys(obj);
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -439,6 +440,13 @@ const materialProblema = (m) => {
   const ctx = 'questoes';
   const areaIds = new Map((questoes.areas || []).map((a) => [a.id, new Set((a.temas || []).map((t) => t.id))]));
   const qIds = new Set(); const usadas = new Set();
+  // Perguntas de fora do Anki: cada origem tem o seu arquivo em fontes/ (tools/anki-questoes.py junta todos ao banco).
+  // As das sabatinas vêm das planilhas do trainee e só entram com revisão aprovada; as do edital registram o pedido.
+  const EXTRAS = [
+    { origem: 'sabatinas', arquivo: 'fontes/questoes-sabatinas.json', revisao: true },
+    { origem: 'edital', arquivo: 'fontes/questoes-edital-gerencia.json', revisao: false },
+  ];
+  const origens = new Set(EXTRAS.map((x) => x.origem));
   for (const a of questoes.areas || []) { if (!KEBAB.test(a.id || '') || !a.nome) p(ctx, `área inválida: ${JSON.stringify(a.id)}`); for (const t of a.temas || []) if (!KEBAB.test(t.id || '') || !t.nome) p(ctx, `tema inválido em ${a.id}: ${JSON.stringify(t.id)}`); }
   for (const c of questoes.cards || []) {
     if (!/^q\d+$/.test(c.id || '') || qIds.has(c.id)) p(ctx, `id inválido ou repetido: ${c.id}`); qIds.add(c.id);
@@ -447,33 +455,61 @@ const materialProblema = (m) => {
     if (typeof c.pergunta !== 'string' || !c.pergunta.trim() || typeof c.resposta !== 'string' || !c.resposta.trim()) p(ctx, `${c.id}: pergunta e resposta obrigatórias`);
     if (/<[a-z]/i.test(c.pergunta + c.resposta)) p(ctx, `${c.id}: sobrou HTML no texto`);
     for (const n of c.imagens || []) { usadas.add(n); if (!(questoes.imagens || {})[n]) p(ctx, `${c.id}: imagem "${n}" não está em imagens`); }
-    if (c.origem !== undefined && c.origem !== 'sabatinas') p(ctx, `${c.id}: origem "${c.origem}" desconhecida (sem origem = baralho Anki; "sabatinas" = fontes/questoes-sabatinas.json)`);
+    if (c.origem !== undefined && !origens.has(c.origem)) p(ctx, `${c.id}: origem "${c.origem}" desconhecida (sem origem = baralho Anki; ${EXTRAS.map((x) => `"${x.origem}" = ${x.arquivo}`).join('; ')})`);
   }
   for (const [n, u] of Object.entries(questoes.imagens || {})) {
     if (!/^data:image\/(webp|png|jpeg);base64,/.test(u)) p(ctx, `imagem "${n}" precisa ser data:image/…`);
     if (!usadas.has(n)) aviso(`questoes.json: imagem "${n}" não é usada por nenhuma pergunta`);
   }
-  // Perguntas de fora do Anki: a fonte é fontes/questoes-sabatinas.json (tools/anki-questoes.py as junta ao banco).
-  // O banco tem de ter exatamente as do arquivo, com o mesmo texto; e elas só entram com revisão aprovada.
-  let ext = null; try { ext = JSON.parse(readFileSync(join(ROOT, 'fontes/questoes-sabatinas.json'), 'utf8')); } catch { /* sem perguntas de fora do Anki */ }
-  const noBanco = (questoes.cards || []).filter((c) => c.origem === 'sabatinas');
-  if (ext) {
+  // O banco tem de ter exatamente as perguntas de cada arquivo, com o mesmo texto, e as fichas citadas têm de existir.
+  const idsFerr = new Set(ferramentas.map((f) => f.id));
+  const nOrigem = {};
+  for (const X of EXTRAS) {
+    let ext = null; try { ext = JSON.parse(readFileSync(join(ROOT, X.arquivo), 'utf8')); } catch { /* sem esse arquivo */ }
+    const noBanco = (questoes.cards || []).filter((c) => c.origem === X.origem);
+    nOrigem[X.origem] = noBanco.length;
+    if (!ext) { if (noBanco.length) p(ctx, `${noBanco.length} perguntas com origem "${X.origem}" sem o arquivo ${X.arquivo}`); continue; }
+    if (ext.origem !== X.origem) p(ctx, `${X.arquivo}: origem deve ser "${X.origem}"`);
     const rev = ext.revisao || {};
-    if (ext.origem !== 'sabatinas') p(ctx, 'fontes/questoes-sabatinas.json: origem deve ser "sabatinas"');
-    if (rev.status !== 'aprovado' || !rev.por || !/^\d{4}-\d{2}-\d{2}$/.test(rev.em || '')) p(ctx, 'fontes/questoes-sabatinas.json: precisa de revisao { status: "aprovado", por, em }');
-    const idsFerr = new Set(ferramentas.map((f) => f.id));
+    if (X.revisao && (rev.status !== 'aprovado' || !rev.por || !/^\d{4}-\d{2}-\d{2}$/.test(rev.em || ''))) p(ctx, `${X.arquivo}: precisa de revisao { status: "aprovado", por, em }`);
+    if (!X.revisao && !(ext.pedido && /^\d{4}-\d{2}-\d{2}$/.test(ext.pedido.em || '') && ext.pedido.nota)) p(ctx, `${X.arquivo}: precisa de pedido { em, nota }`);
     const porId = new Map(noBanco.map((c) => [c.id, c]));
     for (const c of ext.cards || []) {
       const b = porId.get(c.id);
-      if (!b) { p(ctx, `${c.id}: está em fontes/questoes-sabatinas.json mas não no banco (rode python3 tools/anki-questoes.py --so-extras)`); continue; }
-      if (b.area !== c.area || b.tema !== c.tema || b.pergunta !== c.pergunta || b.resposta !== c.resposta) p(ctx, `${c.id}: o banco difere de fontes/questoes-sabatinas.json (edite a fonte e rode --so-extras)`);
+      if (!b) { p(ctx, `${c.id}: está em ${X.arquivo} mas não no banco (rode python3 tools/anki-questoes.py --so-extras)`); continue; }
+      if (b.area !== c.area || b.tema !== c.tema || b.pergunta !== c.pergunta || b.resposta !== c.resposta) p(ctx, `${c.id}: o banco difere de ${X.arquivo} (edite a fonte e rode --so-extras)`);
       for (const f of c.fichas || []) if (!idsFerr.has(f)) p(ctx, `${c.id}: ficha "${f}" não existe em ferramentas.json`);
     }
     const naFonte = new Set((ext.cards || []).map((c) => c.id));
-    for (const c of noBanco) if (!naFonte.has(c.id)) p(ctx, `${c.id}: tem origem "sabatinas" mas não está em fontes/questoes-sabatinas.json`);
-  } else if (noBanco.length) p(ctx, `${noBanco.length} perguntas com origem "sabatinas" sem o arquivo fontes/questoes-sabatinas.json`);
+    for (const c of noBanco) if (!naFonte.has(c.id)) p(ctx, `${c.id}: tem origem "${X.origem}" mas não está em ${X.arquivo}`);
+  }
   const kb = Math.round(JSON.stringify(questoes.imagens || {}).length / 1024);
-  check(!problemas_.some((x) => x.startsWith('questoes')), `questoes.json  ${(questoes.cards || []).length} perguntas (${noBanco.length} das sabatinas), ${(questoes.areas || []).length} áreas, ${Object.keys(questoes.imagens || {}).length} imagens (${kb} KB)`, 'questoes.json com erros');
+  check(!problemas_.some((x) => x.startsWith('questoes')), `questoes.json  ${(questoes.cards || []).length} perguntas (${nOrigem.sabatinas} das sabatinas, ${nOrigem.edital} do edital), ${(questoes.areas || []).length} áreas, ${Object.keys(questoes.imagens || {}).length} imagens (${kb} KB)`, 'questoes.json com erros');
+}
+
+// ---------------------------------------------------------------- edital de gerência (Capacitação › Edital de Gerência)
+// Cada conteúdo do edital junta perguntas do banco por área, por área/tema ou por id; precisa sobrar ao menos uma.
+{
+  const ctx = 'edital';
+  const areas = new Map((questoes.areas || []).map((a) => [a.id, new Set((a.temas || []).map((t) => t.id))]));
+  const porId = new Set((questoes.cards || []).map((c) => c.id));
+  const vistos = new Set(); let total = new Set();
+  const conts = (editalGerencia && editalGerencia.conteudos) || [];
+  if (!editalGerencia || !editalGerencia.titulo || !conts.length) p(ctx, 'edital-gerencia.json precisa de titulo e conteudos');
+  const temaOk = (at) => { const [a, t] = String(at).split('/'); return areas.has(a) && areas.get(a).has(t); };
+  for (const c of conts) {
+    const cx = `${ctx}/${c.id}`;
+    if (!KEBAB.test(c.id || '') || vistos.has(c.id)) p(cx, 'id inválido ou repetido'); vistos.add(c.id);
+    if (!c.nome || !c.resumo) p(cx, 'nome e resumo obrigatórios');
+    for (const a of c.areas || []) if (!areas.has(a)) p(cx, `área "${a}" não existe no banco`);
+    for (const at of [...(c.temas || []), ...(c.excetoTemas || [])]) if (!temaOk(at)) p(cx, `tema "${at}" não existe no banco (use área/tema)`);
+    for (const i of [...(c.ids || []), ...(c.exceto || [])]) if (!porId.has(i)) p(cx, `pergunta "${i}" não existe no banco`);
+    const A = new Set(c.areas || []), TT = new Set(c.temas || []), ET = new Set(c.excetoTemas || []), I = new Set(c.ids || []), X = new Set(c.exceto || []);
+    const sel = (questoes.cards || []).filter((k) => { const at = `${k.area}/${k.tema || ''}`; return !X.has(k.id) && ((A.has(k.area) && !ET.has(at)) || TT.has(at) || I.has(k.id)); });
+    if (!sel.length) p(cx, 'nenhuma pergunta do banco entra neste conteúdo');
+    for (const k of sel) total.add(k.id);
+  }
+  check(!problemas_.some((x) => x.startsWith('edital')), `edital-gerencia.json  ${conts.length} conteúdos, ${total.size} perguntas do banco`, 'edital-gerencia.json com erros');
 }
 
 // ---------------------------------------------------------------- ritual trimestral de revisão
@@ -562,7 +598,7 @@ if (dist) {
   try { dados = extrairDados(dist.logic); }
   catch (e) { check(false, '', `o script do bundle não avalia: ${e.message}`); }
   if (dados) {
-    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes]];
+    const pares = [['ferramentas', ferramentas], ['escopos', escopos], ['taxonomia', T], ['problemas', problemas], ['modelos', modelos], ['documentoPadrao', documentoPadrao], ['cases', cases], ['trilha', trilha], ['produtiva', produtiva], ['treinamentos', treinamentos], ['questoes', questoes], ['editalGerencia', editalGerencia]];
     for (const [chave, esperado] of pares) {
       const n = Array.isArray(esperado) ? `${esperado.length} itens` : 'ok';
       check(isDeepStrictEqual(dados[chave], esperado), `dist carrega DADOS.${chave}  ${n}`, `DADOS.${chave} no bundle DIVERGE de src/data — rode node tools/pack.mjs`);

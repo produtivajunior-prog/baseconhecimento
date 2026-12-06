@@ -1,7 +1,7 @@
 {
  "titulo": "Banco de questões do PSGP",
- "fonte": "Baralho Anki \"PSGP\" usado na preparação para o Processo Seletivo de Gerentes de Projetos + perguntas recorrentes das sabatinas do trainee (25.1 a 26.2)",
- "atualizado": "2026-12-01",
+ "fonte": "Baralho Anki \"PSGP\" usado na preparação para o Processo Seletivo de Gerentes de Projetos + perguntas recorrentes das sabatinas do trainee (25.1 a 26.2) + perguntas escritas para os conteúdos do edital de gerência (Capacitação › Edital de Gerência)",
+ "atualizado": "2026-12-06",
  "areas": [
   {
    "id": "revisao-geral",
@@ -59,6 +59,14 @@
      "nome": "Conceitos básicos"
     },
     {
+     "id": "cronogramas",
+     "nome": "Cronogramas"
+    },
+    {
+     "id": "ferramentas-inovadoras",
+     "nome": "Ferramentas Inovadoras"
+    },
+    {
      "id": "gestao-hibrida",
      "nome": "Gestão Híbrida"
     },
@@ -71,12 +79,20 @@
      "nome": "Jornada do Projeto"
     },
     {
+     "id": "lideranca-e-pessoas",
+     "nome": "Liderança e Gestão de Pessoas"
+    },
+    {
      "id": "metodologias-ageis",
      "nome": "Metodologias Ágeis"
     },
     {
      "id": "pmbok",
      "nome": "PMBOK"
+    },
+    {
+     "id": "conflitos-e-cases",
+     "nome": "Resolução de Cases e Conflitos"
     },
     {
      "id": "rotina-do-gerente-e-ferramentas",
@@ -163,6 +179,10 @@
     {
      "id": "producao",
      "nome": "Produção"
+    },
+    {
+     "id": "visao-geral",
+     "nome": "Visão geral dos serviços"
     }
    ]
   },
@@ -3681,6 +3701,262 @@
    "origem": "sabatinas",
    "pergunta": "Quais são os 4 componentes da comunicação não violenta e como aplicá-los num feedback difícil com um consultor ou com o cliente?",
    "resposta": "1. Observação: o fato concreto, sem julgamento.\n2. Sentimento: o que você sente, sem acusar.\n3. Necessidade: a necessidade ou o valor por trás do sentimento.\n4. Pedido: uma solicitação específica, afirmativa e concreta, não uma exigência.\n\nCom um consultor: \"Nas duas últimas sprints, o relatório chegou depois do prazo (observação). Fico preocupado (sentimento), porque preciso revisar antes de enviar ao cliente (necessidade). Você me manda uma prévia até quarta? (pedido)\"\nCom o cliente: \"Dos cinco dados pedidos, recebemos dois. Ficamos apreensivos, porque sem eles o diagnóstico atrasa. Podemos definir um responsável e receber o resto até sexta?\"\n\nNa prática: prepare os fatos, fale em local reservado, escute a outra pessoa, evite \"sempre\" e \"nunca\" e feche com plano de ação, responsável e prazo."
+  },
+  {
+   "id": "q600000001",
+   "area": "gestao-de-projetos",
+   "tema": "cs",
+   "origem": "edital",
+   "pergunta": "O que é o NPS, como ele é calculado e como ler o resultado?",
+   "resposta": "NPS (Net Promoter Score) mede a lealdade do cliente: o quanto ele recomendaria a empresa. Pergunta: \"De 0 a 10, quanto você recomendaria nossa empresa a um amigo?\", mais uma pergunta aberta sobre o motivo da nota.\n• Promotores: 9 e 10. Neutros: 7 e 8. Detratores: 0 a 6.\n• NPS = % promotores − % detratores. Neutros não entram na conta, mas estão em risco. Ex.: 60% de promotores e 10% de detratores → NPS = 50.\nLeitura: vai de −100 a +100. De −100 a 0, crítico; de 1 a 49, aperfeiçoamento; de 50 a 74, qualidade; de 75 a 100, excelência. Compare o NPS com ele mesmo no tempo e leia os motivos. Contate detratores em até 48h e peça indicação a promotores."
+  },
+  {
+   "id": "q600000002",
+   "area": "gestao-de-projetos",
+   "tema": "cs",
+   "origem": "edital",
+   "pergunta": "Diferencie NPS, CSAT e CES. Quando usar cada um?",
+   "resposta": "Os três ouvem o cliente, mas medem coisas diferentes:\n• NPS: lealdade, o quanto ele recomendaria a empresa (0 a 10). NPS = % promotores − % detratores. Use para acompanhar a relação no tempo, em coletas periódicas e no fim do projeto.\n• CSAT: satisfação com uma entrega ou interação (1 a 5). CSAT (%) = respostas 4 e 5 ÷ total × 100. Use logo após cada entrega, etapa ou reunião. Na Produtiva, o CS aplica o CSAT em cada projeto.\n• CES (Customer Effort Score): o esforço para resolver algo. O cliente dá nota de 1 a 7 à frase \"A empresa facilitou resolver minha solicitação\"; o CES é a média. Use após atendimento, suporte ou processos como contratar e pagar.\nResumo: NPS olha a relação; CSAT, o momento; CES, a facilidade."
+  },
+  {
+   "id": "q600000003",
+   "area": "gestao-de-projetos",
+   "tema": "cs",
+   "origem": "edital",
+   "pergunta": "O que é churn? Como calcular a taxa de churn e a de retenção de clientes?",
+   "resposta": "Churn é a perda de clientes: os que cancelam ou deixam de comprar no período. Retenção é o oposto.\n• Churn (%) = clientes que saíram no período ÷ clientes ativos no início do período × 100.\n• Retenção (%) = 100% − churn. É o mesmo que (clientes no fim − clientes novos) ÷ clientes no início × 100: os novos não entram.\nEx.: 200 clientes no início, 10 saem e 15 entram (205 no fim). Churn = 10 ÷ 200 = 5%. Retenção = (205 − 15) ÷ 200 = 95%.\nDefina antes o que é cliente perdido (ex.: sem compra há 90 dias) e olhe a tendência, não um mês isolado. O churn também dá o tempo médio de relacionamento do LTV: ≈ 1 ÷ churn (5% ao mês → 20 meses)."
+  },
+  {
+   "id": "q600000004",
+   "area": "gestao-de-projetos",
+   "tema": "cs",
+   "origem": "edital",
+   "pergunta": "O que é health score (saúde do cliente) e que sinais ele pode combinar?",
+   "resposta": "Health score é uma nota única, de 0 a 100, que resume a saúde de cada cliente. Junta várias métricas com pesos e mostra quem corre risco de churn e quem está pronto para upsell.\nSinais que pode combinar (de 3 a 6):\n• satisfação: NPS e CSAT;\n• progresso do projeto frente ao cronograma;\n• engajamento: presença nas reuniões, respostas e envio de dados;\n• uso das ferramentas entregues;\n• adimplência e frequência de compra.\nHealth score = Σ (nota × peso), com cada métrica de 0 a 100 e pesos somando 100%. Ex.: satisfação 90 (40%), progresso 80 (30%) e engajamento 60 (30%) → 36 + 24 + 18 = 78, verde. No farol: 75 ou mais, verde; 50 a 74, amarelo; abaixo de 50, vermelho. Na Produtiva, o CS Hub mostra o farol de cada projeto (ok, neutro ou alerta)."
+  },
+  {
+   "id": "q600000005",
+   "area": "gestao-de-projetos",
+   "tema": "cs",
+   "origem": "edital",
+   "pergunta": "Como funciona a rotina de Customer Success num projeto da Produtiva (onboarding, acompanhamento e coletas)?",
+   "resposta": "Cada projeto tem uma pessoa de CS, que acompanha o cliente em três frentes:\n1. Onboarding: reunião inicial que apresenta os consultores e o papel do CS e alinha os pontos do contrato. Depois, definem-se os indicadores de sucesso, tirados do banco de indicadores do escopo.\n2. Acompanhamento: coletas mensais internas (equipe) e externas (cliente), acompanhamento das entregas e dos indicadores e atuação proativa, antes que o cliente reclame. Tudo vai para o farol e o CRM; clientes em alerta têm prioridade.\n3. Coletas: CSAT por entrega, percepção do gestor e dos consultores e NPS periódico, também na pós-finalização.\nNa RAF, apresentam-se as últimas entregas; com clientes promotores, o closer busca depoimento, indicação ou fidelização."
+  },
+  {
+   "id": "q600000006",
+   "area": "gestao-de-projetos",
+   "tema": "lideranca-e-pessoas",
+   "origem": "edital",
+   "pergunta": "O que é liderança situacional e como o estilo do líder muda com a maturidade do liderado?",
+   "resposta": "É o modelo de Hersey e Blanchard: não há estilo único certo. O líder ajusta quanto dirige (tarefa) e quanto apoia (relação) à maturidade do liderado naquela tarefa: competência e disposição.\n• M1, não sabe e está inseguro ou pouco disposto → E1 Determinar: muita direção, pouco apoio. Diz o que e como fazer e acompanha de perto.\n• M2, não sabe, mas está motivado → E2 Persuadir: muita direção e muito apoio. Explica o porquê e orienta.\n• M3, sabe, mas está inseguro ou pouco motivado → E3 Compartilhar: pouca direção, muito apoio. Decide junto e encoraja.\n• M4, sabe e quer → E4 Delegar: pouca direção, pouco apoio. Passa a responsabilidade e acompanha resultados.\nA maturidade é por tarefa: um consultor pode ser M4 em BPMN e M1 em precificação."
+  },
+  {
+   "id": "q600000007",
+   "area": "gestao-de-projetos",
+   "tema": "lideranca-e-pessoas",
+   "origem": "edital",
+   "pergunta": "Quais técnicas de feedback a Produtiva usa (CNV, sanduíche, 1:1 e CPC) e quando usar cada uma?",
+   "resposta": "• CNV (Comunicação Não Violenta): observação (o fato, sem julgamento), sentimento, necessidade e pedido claro. Use em feedback difícil ou corretivo e em conflitos, com os ânimos já calmos.\n• Sanduíche: ponto positivo, melhoria e outro ponto positivo. Use numa correção pontual, sem deixar a melhoria se perder no elogio.\n• 1:1 (one a one): conversa individual e periódica (ex.: mensal) sobre desempenho e desenvolvimento. Use como rotina, para não acumular feedbacks. Na Produtiva, a Gestão de Pessoas faz o one a one com os membros.\n• CPC (Comece, Pare, Continue): o que começar, parar e continuar fazendo. Use para orientar comportamentos de forma prática, com uma pessoa ou a equipe.\nEm todas: fatos, local reservado, escuta e plano de ação com prazo."
+  },
+  {
+   "id": "q600000008",
+   "area": "gestao-de-projetos",
+   "tema": "lideranca-e-pessoas",
+   "origem": "edital",
+   "pergunta": "Como delegar tarefas a um consultor sem perder o controle do projeto?",
+   "resposta": "Delegue com clareza e acompanhe, sem largar e sem microgerenciar:\n1. Ajuste à maturidade do consultor na tarefa: quem nunca fez recebe mais orientação e mais checagens.\n2. Combine resultado esperado, prazo, padrão (modelo, ficha do Hangar ou case anterior) e o que ele decide sozinho ou precisa validar.\n3. Registre a tarefa no quadro do projeto, com responsável e prazo, ligada ao MVP da sprint.\n4. Acompanhe no planejamento de sprint e nos alinhamentos semanais e peça prévia do que vai ao cliente.\n5. Revise, dê feedback e reconheça o que ficou bom.\nVocê delega a tarefa, não a responsabilidade: o resultado continua sendo do gerente."
+  },
+  {
+   "id": "q600000009",
+   "area": "gestao-de-projetos",
+   "tema": "lideranca-e-pessoas",
+   "origem": "edital",
+   "pergunta": "O que motiva e o que desmotiva uma equipe? Explique a teoria dos dois fatores de Herzberg.",
+   "resposta": "Para Herzberg, o que tira a insatisfação não é o que motiva. Há dois grupos de fatores:\n• Higiênicos (do ambiente): salário, condições de trabalho, políticas da empresa, supervisão, relação com colegas, segurança e status. Se faltam, desmotivam; se estão bons, só evitam a insatisfação.\n• Motivacionais (do trabalho em si): realização, reconhecimento, trabalho com sentido, responsabilidade e crescimento. São eles que motivam.\nNa prática, primeiro tire o que desmotiva (sobrecarga, falta de clareza, conflito, liderança ruim). Depois invista em reconhecimento, feedback, autonomia e desafios. Por isso a gamificação, que atua nos motivadores, não resolve salário, sobrecarga ou liderança. Para saber o que pesa, use pesquisa de clima (PCO)."
+  },
+  {
+   "id": "q600000010",
+   "area": "gestao-de-projetos",
+   "tema": "lideranca-e-pessoas",
+   "origem": "edital",
+   "pergunta": "Como o gerente de projetos desenvolve os consultores da equipe ao longo do projeto?",
+   "resposta": "Ensinando no próprio trabalho:\n1. No início, entenda o nível e os objetivos de cada consultor e divida as tarefas para equilibrar entrega e aprendizado.\n2. Ajuste a liderança à maturidade: mais direção no começo e mais autonomia conforme ele evolui.\n3. No planejamento de sprint, revise o que deu certo e o que melhorar e combine os próximos passos.\n4. Dê feedback frequente, positivo e construtivo, com plano de ação, sem guardar para o fim.\n5. Dê exposição: depois de preparar junto, deixe-o conduzir partes de reuniões e apresentar entregas.\n6. Indique estudo: fichas do Hangar, treinamentos e cases parecidos.\nNo fim, faça um feedback de fechamento, que soma com o one a one e o feedback 360 da Gestão de Pessoas."
+  },
+  {
+   "id": "q600000011",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "Quais são os 5 estilos de gestão de conflitos de Thomas-Kilmann e quando usar cada um?",
+   "resposta": "Os estilos cruzam assertividade (defender seu interesse) e cooperação (atender o do outro):\n• Competir (assertivo, não cooperativo): impor sua posição. Use em emergências, decisões impopulares necessárias ou para defender o inegociável (qualidade, ética).\n• Colaborar (assertivo e cooperativo): buscar juntos uma solução boa para ambos. Use quando o tema importa aos dois e há tempo.\n• Compromisso (meio-termo): cada lado cede uma parte. Use com prazo curto, poder equilibrado ou se colaborar falhar. Na negociação, exija contrapartida.\n• Evitar (nem assertivo nem cooperativo): adiar o conflito. Use em temas triviais, para esfriar os ânimos ou buscar informação.\n• Acomodar (cooperativo, não assertivo): ceder ao outro. Use se você errou, se o tema importa mais ao outro ou para manter a relação."
+  },
+  {
+   "id": "q600000012",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "Dois consultores da sua equipe estão em conflito e isso já atrasa as entregas. Como você conduz?",
+   "resposta": "Primeiro proteja a entrega, depois trate a causa:\n1. Reorganize a sprint: redistribua tarefas e ajuste o cronograma real para o cliente não sentir.\n2. Converse com cada um em separado e em local reservado. Escute fatos e visões, sem tomar partido.\n3. Ache a causa: divisão de tarefas, papéis sobrepostos, prazo ou comunicação.\n4. Reúna os dois com regras: fatos, sem ataques, CNV e foco no projeto. Busque uma solução que sirva aos dois.\n5. Registre os combinados: quem faz o quê, quem aprova (RACI, se preciso), prazos e como vão se comunicar.\n6. Acompanhe nos alinhamentos semanais e dê feedback a cada um.\nSe não melhorar, leve ao diretor de projetos e peça apoio à Gestão de Pessoas."
+  },
+  {
+   "id": "q600000013",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "O cliente pede uma entrega que não está no escopo contratado. O que você faz?",
+   "resposta": "Não diga sim nem não na hora. Entenda o pedido e negocie com base no contrato:\n1. Pergunte o que ele quer, por quê e para quando. Às vezes a dor já cabe num entregável previsto.\n2. Confira a proposta e o cronograma: está mesmo fora do escopo?\n3. Avalie o impacto no triângulo de ferro (escopo, prazo e esforço da equipe) e alinhe com o diretor de projetos.\n4. Leve opções ao cliente: trocar por algo de menor prioridade do escopo atual ou tratar como novo escopo, agora ou depois do projeto, com cronograma do gerente e proposta do closer. Não ceda sem contrapartida.\n5. Registre por escrito o combinado, atualize o cronograma real e acompanhe nas sprints."
+  },
+  {
+   "id": "q600000014",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "O cliente não envia os dados combinados e o projeto está atrasando. Como agir?",
+   "resposta": "Aja cedo: é risco de atraso e de desengajamento do gestor.\n1. Entenda o motivo: falta de tempo, não sabe onde estão os dados, não entendeu o pedido ou os dados não existem.\n2. Facilite: mande a lista do que falta, com modelo ou exemplo. Se ajudar, colete junto.\n3. Converse com CNV: o fato (dois de cinco dados recebidos), a preocupação, o impacto no prazo e um pedido claro, com responsável no cliente e data.\n4. Mostre o efeito no cronograma, combine as novas datas e registre.\n5. Replaneje: adiante o que não depende dos dados. Se eles não existem, adapte (ex.: coletar a partir de agora ou usar método qualitativo).\n6. Acompanhe: lembrete antes do prazo e cliente em alerta no farol do CS. Se não andar, leve ao diretor de projetos."
+  },
+  {
+   "id": "q600000015",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "O cliente está insatisfeito com o andamento do projeto. Como reverter a situação?",
+   "resposta": "Aja rápido, escute e mostre resultado:\n1. Em até 48h, faça uma reunião do gerente e do CS com o gestor. Não resolva por mensagem.\n2. Escute sem se defender. Entenda o motivo com fatos (prazo, qualidade, comunicação ou expectativa diferente da proposta e da RAC) e pergunte o que seria sucesso para ele.\n3. Reconheça o que procede e diga o que vai mudar.\n4. Monte um plano de recuperação (5W2H) e mande por escrito: ajuste do cronograma, uma entrega rápida que mostre valor e a frequência de contato.\n5. Alinhe a equipe, dê os feedbacks necessários e informe o diretor de projetos.\n6. Acompanhe de perto: CSAT nas próximas entregas e farol atualizado até voltar ao verde."
+  },
+  {
+   "id": "q600000016",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "Um consultor não está entregando as tarefas no prazo. Como você age como gerente?",
+   "resposta": "Converse cedo, ache a causa e combine um plano:\n1. Junte os fatos: quais tarefas atrasaram, quanto e o impacto no cronograma. Se preciso, ajuste o cronograma real.\n2. Converse a sós, com CNV: o fato (dois relatórios fora do prazo), o que você sente, por que importa (revisar antes do cliente) e um pedido claro (prévia até quarta).\n3. Escute a causa: sobrecarga, dúvida técnica, tarefa mal definida, prioridade confusa ou desmotivação.\n4. Aja na causa: redistribua a carga, oriente ou dê apoio, quebre a tarefa em partes com prévias e deixe claras as prioridades.\n5. Registre o combinado no quadro do projeto, acompanhe nos alinhamentos semanais e reconheça a melhora.\nSe persistir, leve ao diretor de projetos e à Gestão de Pessoas."
+  },
+  {
+   "id": "q600000017",
+   "area": "gestao-de-projetos",
+   "tema": "conflitos-e-cases",
+   "origem": "edital",
+   "pergunta": "Como estruturar a resposta a um case de gestão numa sabatina ou entrevista?",
+   "resposta": "Responda como num projeto: entender, priorizar, agir e acompanhar.\n1. Entenda o case: quem está envolvido, qual o problema e o que está em risco (prazo, cliente, equipe, escopo). Se puder, pergunte; se não, declare as premissas.\n2. Separe sintoma de causa (5 porquês) e diga que dados levantaria.\n3. Priorize o que fazer primeiro para proteger o cliente e a entrega (gravidade e urgência, como na GUT).\n4. Proponha ações em ordem, com responsável e prazo (5W2H). Cite ferramenta só quando ajudar.\n5. Diga como vai conversar com cada parte (CNV, feedback).\n6. Diga como registra (cronograma real, CRM, farol) e que indicador mostra que deu certo.\nSeja direto e use a rotina da Produtiva (sprints, RAC, CS)."
+  },
+  {
+   "id": "q600000018",
+   "area": "gestao-de-projetos",
+   "tema": "cronogramas",
+   "origem": "edital",
+   "pergunta": "Quais são os passos para criar o cronograma de um projeto?",
+   "resposta": "1. Entender o escopo: dor, entregáveis, prazo esperado e restrições. Na Produtiva, isso vem do repasse do closer.\n2. Quebrar o trabalho em entregas e atividades (EAP).\n3. Sequenciar: o que depende do quê.\n4. Estimar a duração de cada atividade, com base em projetos parecidos.\n5. Montar o calendário: datas, responsáveis, marcos e reuniões, conferindo feriados e a disponibilidade do cliente.\n6. Achar o caminho crítico e equilibrar o triângulo de ferro (escopo, prazo e custo).\n7. Validar e fixar a linha de base. Na Produtiva, o diretor de projetos valida e a proposta sai do cronograma.\n8. Acompanhar e revisar a cada sprint."
+  },
+  {
+   "id": "q600000019",
+   "area": "gestao-de-projetos",
+   "tema": "cronogramas",
+   "origem": "edital",
+   "pergunta": "O que é a EAP (estrutura analítica do projeto) e para que ela serve?",
+   "resposta": "A EAP (WBS, em inglês) é a quebra hierárquica de todo o escopo em partes menores: projeto → entregas → pacotes de trabalho. O pacote, último nível, é a menor parte que dá para estimar em prazo e custo. Ela não mostra ordem nem datas: isso é o cronograma.\nRegra dos 100%: tem todo o trabalho do projeto, e nada fora dele.\nServe para:\n• deixar claro o que está e o que não está no escopo;\n• estimar prazo, esforço e custo;\n• ser a base do cronograma (cada pacote vira atividades);\n• dar dono a cada parte e controlar o andamento.\nNa Produtiva, o cronograma quebra o escopo em macroetapas (com entregáveis), sprints (com MVP) e atividades do dia."
+  },
+  {
+   "id": "q600000020",
+   "area": "gestao-de-projetos",
+   "tema": "cronogramas",
+   "origem": "edital",
+   "pergunta": "O que é o caminho crítico e por que ele importa no controle do cronograma?",
+   "resposta": "É a sequência mais longa de atividades dependentes, do início ao fim do projeto. Ela define o prazo mínimo, e suas atividades não têm folga: se uma atrasa, o projeto atrasa.\nEx.: A (3 dias) vem antes de B (5 dias) e C (2 dias); D (2 dias) depende de B e C.\nA → B → D = 3 + 5 + 2 = 10 dias\nA → C → D = 3 + 2 + 2 = 7 dias\nCaminho crítico: A → B → D (10 dias). C tem 3 dias de folga (10 − 7).\nPor que importa:\n• mostra onde focar o controle e se um atraso muda a data final;\n• para recuperar prazo, aja nas atividades críticas (mais gente ou tarefas em paralelo);\n• atividade que atrasa além da folga vira crítica: reveja o caminho a cada atualização."
+  },
+  {
+   "id": "q600000021",
+   "area": "gestao-de-projetos",
+   "tema": "cronogramas",
+   "origem": "edital",
+   "pergunta": "Como a Produtiva monta o cronograma de um projeto em sprints?",
+   "resposta": "O gerente monta a partir do repasse do closer, em sprints de 5 dias úteis:\n1. Estuda o repasse (dor, escopo, contexto e restrições), o segmento e cronogramas anteriores do mesmo escopo.\n2. Define as macroetapas (ex.: diagnóstico situacional → gerenciamento financeiro → custeio e precificação).\n3. Quebra cada macroetapa em sprints. Prazo = nº de sprints × 5 dias úteis (ex.: 12 sprints = 60 dias úteis).\n4. Detalha as atividades de cada dia e, por macroetapa, o método e o entregável.\n5. Fecha cada sprint com um MVP e marca as reuniões com o gestor.\n6. Confere o triângulo de ferro: escopo, prazo e esforço da equipe.\n7. O diretor de projetos valida, e o closer leva ao cliente com a proposta.\n8. Projeto fechado, vira o cronograma real, com datas e feriados."
+  },
+  {
+   "id": "q600000022",
+   "area": "gestao-de-projetos",
+   "tema": "cronogramas",
+   "origem": "edital",
+   "pergunta": "Como controlar o cronograma durante a execução e o que fazer quando ele atrasa?",
+   "resposta": "Durante a execução:\n• No planejamento de cada sprint, veja o que foi feito e atualize o cronograma real.\n• Acompanhe o quadro do projeto (Kanban): onde os cartões acumulam, está o gargalo.\n• Confira se a sprint fechou o MVP e repasse o andamento ao diretor de projetos.\nSe atrasar:\n1. Ache com a equipe o tamanho e a causa do atraso (tarefa travada, dado do cliente ou estimativa ruim). Se afeta o caminho crítico ou o MVP, aja já.\n2. Replaneje: adie atividades desejáveis, reordene, faça em paralelo ou redistribua tarefas. Não corte entregável sem acordo.\n3. Avise o gestor do cliente antes do prazo, com a causa, a nova data e o que precisa dele.\n4. Registre no cronograma real e na retrospectiva e confira no planejamento seguinte."
+  },
+  {
+   "id": "q600000023",
+   "area": "escopos",
+   "tema": "visao-geral",
+   "origem": "edital",
+   "pergunta": "Quais são os escopos de consultoria da Produtiva hoje, e em que área fica cada um?",
+   "resposta": "Hoje são 15 escopos, em 4 áreas:\n• Estratégia (Gestão Estratégica): Planejamento Estratégico, Cultura Organizacional, Estruturação Comercial, Planejamento de Marketing, Pesquisa de Mercado e Idealização e Desenvolvimento de Novos Produtos.\n• Financeiro (Gestão Financeira): Gerenciamento e Controle Financeiro, Custeio e Precificação e Planejamento Financeiro.\n• Produção (Gestão da Produção): Processos (Mapeamento e Modelagem), Gestão de Estoque, Adequação de Layout, Capacidade Produtiva e Previsão de Demanda.\n• Tecnologia (Gestão da Tecnologia): Automação.\nEscopos antigos: o EVE foi descontinuado em 2026, e DCO e gamificação agora fazem parte de Cultura Organizacional."
+  },
+  {
+   "id": "q600000024",
+   "area": "escopos",
+   "tema": "visao-geral",
+   "origem": "edital",
+   "pergunta": "Como ligar a dor do cliente ao escopo certo da Produtiva? Dê três exemplos.",
+   "resposta": "Parta da dor, não do pedido. No diagnóstico, o closer entende como a empresa funciona, o problema principal, o objetivo, os dados e sistemas e o que já foi tentado. O roteiro de Diagnóstico Inicial de cada escopo no Hangar (o que saber e riscos) ajuda a confirmar, e o gerente confere isso no repasse.\nExemplos:\n1. \"Vendo bem, mas não sei se dou lucro\": Gerenciamento e Controle Financeiro (gastos classificados, DRE e indicadores). Se quer planejar sem esses dados, o Planejamento Financeiro fica para depois.\n2. \"Tem retrabalho, atraso e tudo depende de uma pessoa\": Processos (Mapeamento e Modelagem), com fluxogramas e POPs.\n3. \"Quero abrir outra unidade, mas não tenho processo de vendas\": Estruturação Comercial, com jornada do cliente, CRM e indicadores."
+  },
+  {
+   "id": "q600000025",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Como a Produtiva usa IA nos projetos e que cuidados tomar (engenharia de prompt)?",
+   "resposta": "Para acelerar pesquisas, relatórios, fórmulas, códigos e protótipos, escolhendo a IA pela tarefa:\n• Perplexity: pesquisa de mercado com fontes;\n• ChatGPT: textos, fórmulas e códigos simples;\n• Claude: relatórios longos, prompts e correção de código;\n• tl;dv: transcreve e resume reuniões on-line;\n• NotebookLM: estudo de um tema novo;\n• Lovable: protótipos e sistemas.\nPrompt em blocos: papel, contexto do cliente, tarefa, restrições e formato da resposta; depois, peça ajustes pontuais.\nCuidados:\n• a IA não substitui o consultor: revise tudo antes de enviar ao cliente;\n• peça a fonte e confira os números, porque a IA pode inventar;\n• não suba dados sensíveis do cliente sem autorização;\n• teste em ferramenta ilimitada antes de gastar créditos e salve o prompt que funcionou."
+  },
+  {
+   "id": "q600000026",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "O que é o n8n e quando faz sentido automatizar um fluxo com ele?",
+   "resposta": "É uma ferramenta low-code de automação que conecta sistemas em fluxos visuais (workflows). Um nó de gatilho dispara o fluxo (formulário, horário, nova linha na planilha) e nós de ação fazem as tarefas, inclusive com IA. Analogia com o BPMN: evento de início = gatilho, tarefa = nó de ação, gateway = nó de condição (IF).\nFaz sentido quando:\n• o processo já está mapeado, é repetitivo e tem regra clara;\n• a informação passa entre sistemas (formulário → planilha → e-mail, WhatsApp ou agenda);\n• há alertas ou avisos automáticos;\n• um fluxo simples substitui um sistema caro.\nNão automatize processo bagunçado nem sem alguém do cliente para manter. Teste com dados fictícios e meça o lead time antes e depois. Na Produtiva, ele entra no escopo de Automação."
+  },
+  {
+   "id": "q600000027",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Quando usar o Google Apps Script para automatizar as planilhas do cliente?",
+   "resposta": "Quando o cliente usa Google Sheets e a planilha entregue exige a mesma sequência manual toda semana. Ex.:\n• enviar e-mails ou alertas a partir dos dados;\n• juntar abas ou arquivos do Drive numa base única (ex.: para o Looker);\n• criar menus e botões para o cliente operar;\n• gerar documentos ou PDFs a partir das linhas.\nNão use se uma fórmula nativa resolve (PROCV, QUERY, FILTER, IMPORTRANGE), se o cliente usa Excel, se ninguém vai manter o script ou se o volume pede um sistema. Se o fluxo liga vários sistemas, avalie o n8n.\nComo fazer: mapeie a rotina, padronize a planilha, gere o código com IA, teste numa cópia, configure gatilhos e menu, use a conta do cliente e deixe um mini manual."
+  },
+  {
+   "id": "q600000028",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Para que serve um dashboard no Looker Studio e o que ele precisa ter para ser útil ao cliente?",
+   "resposta": "Serve para o cliente acompanhar os indicadores num painel que se atualiza sozinho a partir da base dele (ex.: Google Sheets) e decidir sem relatório manual. É gratuito e vai por link.\nPara ser útil:\n• poucos indicadores, ligados às decisões do gestor, com fórmula, meta e unidade;\n• base tratada: cabeçalho na linha 1, uma informação por coluna, datas como data, sem células mescladas;\n• layout limpo: cartões no topo, evolução no tempo no meio, detalhes por categoria embaixo;\n• filtros de período e categoria;\n• números conferidos com a planilha (taxas com SUM no numerador e no denominador, nunca média de %);\n• alguém do cliente que alimenta a base, com acesso e treino.\nLeve junto um plano de ação: só número não basta."
+  },
+  {
+   "id": "q600000029",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "O que é Design Thinking e quais são as suas etapas?",
+   "resposta": "Abordagem de solução de problemas centrada nas pessoas: entende a fundo quem vai usar a solução, gera muitas ideias e testa barato antes de implementar. No treinamento da Produtiva, são 6 etapas:\n1. Empatia: entrevistar e observar os usuários (o que fazem, sentem, pensam e precisam).\n2. Definição: o problema do ponto de vista do usuário (\"Como podemos... para...?\").\n3. Idealização: muitas ideias, sem julgar; depois escolher as melhores.\n4. Prototipação: versão simples e barata da ideia.\n5. Teste: o usuário usa o protótipo; aprovar, ajustar ou descartar.\n6. Implementação: plano de implantação (5W2H ou cronograma) e acompanhamento.\nÉ um ciclo: teste ruim faz voltar etapas. O modelo clássico da d.school tem as 5 primeiras."
+  },
+  {
+   "id": "q600000030",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Diferencie Design Thinking e Design Sprint. Quando usar cada um?",
+   "resposta": "• Design Thinking: abordagem centrada no usuário, sem prazo fixo (semanas), em 6 etapas que se repetem (empatia, definição, idealização, prototipação, teste e implementação). Explora o problema a fundo.\n• Design Sprint: 5 dias fixos para responder uma pergunta crítica: entender (segunda), esboçar soluções (terça), decidir (quarta), prototipar (quinta) e testar com 5 usuários (sexta). Pede equipe de 5 a 7 pessoas e um decisor.\nQuando usar:\n• Design Thinking: problema mal definido, quando não se sabe o que o usuário precisa (criar ou reformular produto, melhorar a experiência do cliente).\n• Design Sprint: problema específico, decisão travada ou antes de investir num sistema ou app.\nOs dois estão no que estudar do escopo de Idealização de Novos Produtos."
+  },
+  {
+   "id": "q600000031",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Para que serve o UX Research Canvas?",
+   "resposta": "Serve para planejar uma pesquisa antes de coletar dados. Em uma página, reúne objetivo, contexto e dados que já existem, perguntas-chave, hipóteses do cliente, abordagem (qualitativa, quantitativa ou mista) e critérios (público, amostra e focos).\nAssim a pesquisa responde à dúvida real do negócio, sem coleta à toa, e dá para medir o sucesso.\nNa Produtiva, é entregável do escopo de Pesquisa de Mercado, logo no início, e também entra na pesquisa com clientes da Idealização de Novos Produtos. É validado com o cliente numa reunião e orienta amostra, questionário e roteiro.\nCuidado: pergunta-chave da pesquisa não é pergunta do questionário."
+  },
+  {
+   "id": "q600000032",
+   "area": "gestao-de-projetos",
+   "tema": "ferramentas-inovadoras",
+   "origem": "edital",
+   "pergunta": "Como deve ser uma apresentação de entrega ao cliente feita no Canva?",
+   "resposta": "Curta, visual e focada no que o cliente precisa decidir:\n• Conte uma história: contexto, dados, análise e recomendação. Em melhorias, mostre antes, depois e a projeção com premissas.\n• Uma ideia por slide: escreva a conclusão antes de desenhar e corte texto.\n• Um número em destaque e gráfico simples, com rótulo e fonte. Nunca mude o dado para caber no design.\n• Identidade visual do cliente ou da Produtiva: cores pelo código HEX e fontes legíveis (ex.: Montserrat, Poppins), nada cursivo.\n• De preferência até 15 slides, com fotos e vídeos.\n• Revise ortografia, alinhamento e contraste e peça revisão a outro consultor.\n• Entregue o PDF e o link do Canva, salvos na pasta do projeto.\nNa reunião, saia com uma prioridade e um acordo de implementação."
   }
  ],
  "imagens": {

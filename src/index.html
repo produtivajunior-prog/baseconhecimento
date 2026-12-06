@@ -2297,7 +2297,7 @@
   <main class="hg-main" style="max-width:1000px;margin:0 auto;padding:30px 28px 80px">
     <div style="font-size:13px;color:#8AA0A7">Capacitação <span style="margin:0 6px">›</span> Questões</div>
     <h1 style="font-size:30px;font-weight:700;color:#163B45;letter-spacing:-0.025em;line-height:1.15;margin-top:8px">Questões - Estudo para edital</h1>
-    <p data-q-intro style="font-size:15px;color:#5E747B;margin:8px 0 0;line-height:1.55;max-width:720px">{{ qTotal }} perguntas para se preparar para o Processo Seletivo de Gerentes de Projetos: {{ qNAnki }} do baralho Anki da Produtiva e {{ qNSabatinas }} dos temas que mais se repetem nas sabatinas do trainee. Filtre por área, tema e origem, veja a resposta e marque como foi. O progresso fica neste navegador.</p>
+    <p data-q-intro style="font-size:15px;color:#5E747B;margin:8px 0 0;line-height:1.55;max-width:720px">{{ qTotal }} perguntas para se preparar para o Processo Seletivo de Gerentes de Projetos: {{ qOrigensTexto }}. Filtre por área, tema e origem, veja a resposta e marque como foi. O progresso fica neste navegador.</p>
 
     <div style="display:flex;align-items:center;gap:14px;margin:18px 0 0;max-width:520px">
       <div style="flex:1;height:7px;border-radius:100px;background:#E7EEF1;overflow:hidden"><div style="height:100%;width:{{ qPctAcertou }}%;background:#3DAFC7;border-radius:100px"></div></div>
@@ -2313,8 +2313,11 @@
     <!-- resultado da busca geral -->
     <sc-if value="{{ qDaBusca }}" hint-placeholder-val="{{ false }}">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#EAF6F9;border:1px solid #CDE6EC;border-radius:12px;padding:12px 16px;margin-top:20px">
-        <span style="font-size:14px;color:#1E7C92;font-weight:600">Questão encontrada na busca</span>
-        <button onclick="{{ qVerTodas }}" style="border:none;background:transparent;color:#1E7C92;font-size:14px;font-weight:600;cursor:pointer;padding:0">Ver todas as questões →</button>
+        <span data-q-busca-titulo style="font-size:14px;color:#1E7C92;font-weight:600">{{ qBuscaTitulo }}</span>
+        <span style="display:flex;gap:18px;flex-wrap:wrap">
+          <sc-if value="{{ qBuscaDoEdital }}" hint-placeholder-val="{{ false }}"><button onclick="{{ qVoltarEditalBusca }}" data-q-voltar-edital style="border:none;background:transparent;color:#1E7C92;font-size:14px;font-weight:600;cursor:pointer;padding:0">← Voltar ao edital</button></sc-if>
+          <button onclick="{{ qVerTodas }}" style="border:none;background:transparent;color:#1E7C92;font-size:14px;font-weight:600;cursor:pointer;padding:0">Ver todas as questões →</button>
+        </span>
       </div>
     </sc-if>
 
@@ -2375,7 +2378,7 @@
           <div style="display:flex;align-items:stretch;background:#F3F7F8;border-bottom:1px solid #E7EEF1;font-size:13px">
             <span style="padding:9px 12px;color:#8AA0A7;border-right:1px solid #E2EBEE;flex-shrink:0">{{ q.num }}</span>
             <span data-q-codigo style="padding:9px 12px;background:#9DB3BA;color:#fff;font-weight:700;flex-shrink:0">{{ q.codigo }}</span>
-            <span style="padding:9px 12px;color:#3C545B;flex:1;min-width:0;line-height:1.4">{{ q.onde }}<sc-if value="{{ q.daSabatina }}" hint-placeholder-val="{{ false }}"> <span data-q-selo-sabatina title="Pergunta recorrente nas sabatinas do trainee" style="display:inline-block;margin-left:4px;font-size:11.5px;font-weight:700;color:#1E7C92;background:#E3F2F6;padding:1px 7px;border-radius:6px;white-space:nowrap">Sabatinas</span></sc-if></span>
+            <span style="padding:9px 12px;color:#3C545B;flex:1;min-width:0;line-height:1.4">{{ q.onde }}<sc-if value="{{ q.daSabatina }}" hint-placeholder-val="{{ false }}"> <span data-q-selo-sabatina title="Pergunta recorrente nas sabatinas do trainee" style="display:inline-block;margin-left:4px;font-size:11.5px;font-weight:700;color:#1E7C92;background:#E3F2F6;padding:1px 7px;border-radius:6px;white-space:nowrap">Sabatinas</span></sc-if><sc-if value="{{ q.doEdital }}" hint-placeholder-val="{{ false }}"> <span data-q-selo-edital title="Pergunta escrita para um conteúdo do edital de gerência" style="display:inline-block;margin-left:4px;font-size:11.5px;font-weight:700;color:#6A4BB0;background:#F0EBFA;padding:1px 7px;border-radius:6px;white-space:nowrap">Edital</span></sc-if></span>
             <span style="display:flex;align-items:center;padding:0 12px 0 4px;flex-shrink:0"><span data-q-status-txt style="font-size:12px;font-weight:600;color:{{ q.statusCor }};background:{{ q.statusBg }};padding:3px 9px;border-radius:7px">{{ q.statusTxt }}</span></span>
           </div>
           <div style="padding:18px 22px 16px">
@@ -2438,6 +2441,7 @@
       </div>
     </sc-if>
     <sc-if value="{{ qSimEmSessao }}" hint-placeholder-val="{{ false }}">
+      <sc-if value="{{ qTemSimTitulo }}" hint-placeholder-val="{{ false }}"><div data-q-sim-titulo style="font-size:13.5px;color:#1E7C92;font-weight:600;margin-top:20px">Simulado: {{ qSimTitulo }}</div></sc-if>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 10px">
         <button onclick="{{ qSair }}" style="border:none;background:transparent;color:#1E7C92;font-size:14px;font-weight:600;cursor:pointer;padding:0">← Sair do simulado</button>
         <span data-q-pos style="font-size:13px;color:#5E747B">{{ qPosLinha }}</span>
@@ -2473,7 +2477,10 @@
           <span><b style="font-size:24px;color:#9A6B17">{{ qPlacar.quase }}</b><br>quase</span>
           <span><b style="font-size:24px;color:#9E2F3B">{{ qPlacar.errei }}</b><br>errei</span>
         </div>
-        <button onclick="{{ qSair }}" style="margin-top:22px;border:none;background:#1E7C92;color:#fff;font-size:14.5px;font-weight:600;padding:11px 20px;border-radius:11px;cursor:pointer">Fazer outro simulado</button>
+        <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px">
+          <button onclick="{{ qSair }}" style="border:none;background:#1E7C92;color:#fff;font-size:14.5px;font-weight:600;padding:11px 20px;border-radius:11px;cursor:pointer">Fazer outro simulado</button>
+          <sc-if value="{{ qSimDoEdital }}" hint-placeholder-val="{{ false }}"><button onclick="{{ qVoltarEdital }}" data-q-fim-edital style="border:1px solid #DCE7EB;background:#fff;color:#1E7C92;font-size:14.5px;font-weight:600;padding:10px 20px;border-radius:11px;cursor:pointer">Voltar ao Edital de Gerência</button></sc-if>
+        </div>
       </div>
     </sc-if>
 
@@ -2485,6 +2492,43 @@
   </sc-if>
 
   <!-- ============ TREINAMENTOS (src/data/treinamentos.json) ============ -->
+  <sc-if value="{{ isEdital }}" hint-placeholder-val="{{ false }}">
+  <main class="hg-main" data-edital style="max-width:1000px;margin:0 auto;padding:30px 28px 80px">
+    <div style="font-size:13px;color:#8AA0A7">Capacitação <span style="margin:0 6px">›</span> Edital de Gerência</div>
+    <h1 style="font-size:30px;font-weight:700;color:#163B45;letter-spacing:-0.025em;line-height:1.15;margin-top:8px">{{ edTitulo }}</h1>
+    <p data-edital-intro style="font-size:15px;color:#5E747B;margin:8px 0 0;line-height:1.55;max-width:720px">{{ edDescricao }} São {{ edNConteudos }} conteúdos e {{ edTotal }} perguntas. Abra as perguntas de um conteúdo para estudar com o gabarito ou faça um simulado só com ele. O progresso é o mesmo das Questões do PSGP e fica neste navegador.</p>
+    <div style="display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin-top:18px">
+      <div style="display:flex;align-items:center;gap:14px;flex:1;min-width:240px;max-width:520px">
+        <div style="flex:1;height:7px;border-radius:100px;background:#E7EEF1;overflow:hidden"><div style="height:100%;width:{{ edPct }}%;background:#3DAFC7;border-radius:100px"></div></div>
+        <span data-edital-geral style="font-size:13px;font-weight:600;color:#163B45;white-space:nowrap">{{ edAcertei }} de {{ edTotal }} acertadas</span>
+      </div>
+      <button onclick="{{ edSimuladoGeral }}" data-edital-simulado-geral style="border:none;background:#1E7C92;color:#fff;font-size:14.5px;font-weight:600;padding:11px 20px;border-radius:11px;cursor:pointer" style-hover="background:#17687A">Simulado do edital (20 perguntas) →</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;margin-top:26px">
+      <sc-for list="{{ edConteudos }}" as="c" hint-placeholder-count="3">
+        <article data-edital-conteudo style="background:#fff;border:1px solid #E7EEF1;border-radius:16px;padding:20px 22px">
+          <div style="display:flex;align-items:flex-start;gap:14px 16px;flex-wrap:wrap">
+            <div style="width:34px;height:34px;border-radius:10px;background:#EAF6F9;color:#1E7C92;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0">{{ c.n }}</div>
+            <div style="flex:1;min-width:200px">
+              <h2 style="font-size:18.5px;font-weight:700;color:#163B45;font-family:'Schibsted Grotesk';letter-spacing:-0.01em;line-height:1.3">{{ c.nome }}</h2>
+              <p style="font-size:14px;color:#5E747B;margin:5px 0 0;line-height:1.5">{{ c.resumo }}</p>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:190px">
+              <button onclick="{{ c.ver }}" data-edital-ver style="border:none;background:#1E7C92;color:#fff;font-size:14px;font-weight:600;padding:10px 16px;border-radius:11px;cursor:pointer" style-hover="background:#17687A">{{ c.verTxt }} →</button>
+              <button onclick="{{ c.simulado }}" data-edital-simulado style="border:1px solid #DCE7EB;background:#fff;color:#1E7C92;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:11px;cursor:pointer" style-hover="border-color:#9FD7E2;background:#EAF6F9">Simulado deste conteúdo</button>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:14px">
+            <div style="flex:1;height:7px;border-radius:100px;background:#EEF3F5;overflow:hidden"><div style="height:100%;width:{{ c.pct }}%;background:#3DAFC7;border-radius:100px"></div></div>
+            <span style="font-size:13px;color:#5E747B;white-space:nowrap">{{ c.progressoTexto }}</span>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+    <p style="font-size:12.5px;color:#8AA0A7;margin-top:22px;line-height:1.5">Uma pergunta pode aparecer em mais de um conteúdo. Todas estão no banco de questões, onde dá para filtrar por área e tema: <button onclick="{{ edIrQuestoes }}" style="border:none;background:transparent;color:#1E7C92;font-size:12.5px;font-weight:600;cursor:pointer;padding:0">abrir as Questões do PSGP</button>.</p>
+  </main>
+  </sc-if>
+
   <sc-if value="{{ isTreinamentos }}" hint-placeholder-val="{{ false }}">
   <sc-if value="{{ treinoListaVisivel }}" hint-placeholder-val="{{ true }}">
   <main class="hg-main" style="max-width:1000px;margin:0 auto;padding:34px 28px 80px">
