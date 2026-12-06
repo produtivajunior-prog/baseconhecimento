@@ -38,7 +38,8 @@ src/
     produtiva.json          páginas "Como funciona" (áreas, subnúcleos, fluxo comercial) e "Auxílios e reembolsos"
     treinamentos.json       Capacitação › Treinamentos: o de Gestão de Estoque (PTPJ) e as 4 Oficinas de Escopos, em módulos
                             (texto, lista, fórmula, destaque, tabela, exercício com gabarito), teste rápido e slides em PDF
-    questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki + 52 das sabatinas, áreas/temas e as 38 figuras (WebP embutido)
+    questoes.json           Capacitação › Questões do PSGP: 427 perguntas do baralho Anki + 52 das sabatinas + NN_EDITAL do edital, áreas/temas e as 38 figuras (WebP embutido)
+    edital-gerencia.json    Capacitação › Edital de Gerência: os 14 conteúdos do edital e que perguntas do banco entram em cada um
     rascunhos/              rascunhos gerados de fontes/, aguardando revisão — NUNCA entram no pack
 assets/            logo e fontes; index.json mapeia uuid ↔ arquivo
 materiais/        PDFs abertos em /materiais/<arquivo>.pdf: slides dos treinamentos (publicados junto do app)
@@ -101,7 +102,7 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   | Biblioteca | lista e ficha das ferramentas; o Recomendar (estrela do topo) também fica aqui |
   | Escopos | — |
   | Cases | galeria, ficha e cadastro de case |
-  | Capacitação | Treinamentos (`#/treinamentos`) · Questões do PSGP (`#/questoes`) |
+  | Capacitação | Treinamentos (`#/treinamentos`) · Questões do PSGP (`#/questoes`) · Edital de Gerência (`#/edital-gerencia`) |
   | A Produtiva | Comece aqui (`#/comece`) · Como funciona (`#/produtiva`) · Auxílios e reembolsos (`#/auxilios`) |
   | Cadastrar | Ferramentas e escopos (`#/cadastrar`) · Gerar documentação (`#/docs`) |
 
@@ -146,21 +147,30 @@ fonte não tinha ficam `null` com a pendência registrada, e o verify aceita iss
   app (`vercel.json` copia para `public/materiais`; o `Dockerfile` copia para o nginx). Hoje há slides no de Gestão de
   Estoque (PTPJ 2026.2) e nas quatro oficinas (sem as páginas de ministrantes e de texto de modelo). O `verify` confere se o arquivo existe, se é PDF e se o tamanho em
   `mb` bate.
-- **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): 479 perguntas para se preparar
+- **Questões - Estudo para edital** (`#/questoes`, Capacitação › Questões do PSGP): NN_TOTAL perguntas para se preparar
   para o Processo Seletivo de Gerentes de Projetos, em 7 áreas (Revisão Geral, Gestão Estratégica, de Projetos,
-  Financeira, da Produção, Escopos e Quiz de Leal) e 32 temas. São 427 do baralho Anki que a Produtiva usa e 52 dos
-  temas que mais se repetiram nas sabatinas do trainee de 25.1 a 26.2 (`origem: "sabatinas"`, aprovadas em
-  2026-11-30; a fonte é `fontes/questoes-sabatinas.json`). Três abas:
+  Financeira, da Produção, Escopos e Quiz de Leal) e NN_TEMAS temas. São 427 do baralho Anki que a Produtiva usa, 52 dos temas que mais se repetiram nas sabatinas do
+  trainee de 25.1 a 26.2 (`origem: "sabatinas"`, aprovadas em 2026-11-30; a fonte é `fontes/questoes-sabatinas.json`) e
+  NN_EDITAL escritas para os conteúdos do edital de gerência que o banco quase não cobria (`origem: "edital"`, selo
+  "Edital"; a fonte é `fontes/questoes-edital-gerencia.json`). Três abas:
   - **Banco de questões**: lista no estilo dos bancos de questões de cursinho, 10 por página. Cada questão tem
     número, código (Q + 6 dígitos), área › tema, o selo "Sabatinas" quando vem delas e o selo do status; "Ver
     resposta" abre o gabarito (com as figuras do card) e a pessoa marca Errei, Quase ou Acertei. Filtros: área (com os
-    temas da área em chips, dá para marcar vários), origem (todas, baralho Anki, sabatinas) e status (todas, não
+    temas da área em chips, dá para marcar vários), origem (todas, baralho Anki, sabatinas, novas do edital) e status (todas, não
     respondidas, acertei, quase, errei), com a contagem de cada um e "Limpar filtros".
     Quem acabou de ser marcada continua na tela até mudar um filtro ou a página.
   - **Simulado**: escolhe a área (ou "Só as das sabatinas") e 10, 20 ou 30 perguntas aleatórias, uma por vez, com o
     percentual de acerto no fim.
   - **Meu caderno**: as questões salvas ("Salvar no caderno", em `hangar.questoes.salvas`) e as que estão para revisar
     (errei ou quase).
+- **Edital de Gerência** (`#/edital-gerencia`, Capacitação › Edital de Gerência): os 14 conteúdos do edital do PSGP
+  (PMBOK, jornada do projeto, Sucesso do Cliente, gerenciamento de projetos, ágil e Scrum, pessoas e liderança, cases e
+  conflitos, cronogramas, serviços da Produtiva, gestão estratégica, processos e produção, ferramentas da qualidade,
+  gestão financeira e ferramentas inovadoras), cada um com as perguntas do banco que tratam dele. "Ver as N perguntas"
+  abre o banco só com elas (com "← Voltar ao edital"); "Simulado deste conteúdo" sorteia 10 e "Simulado do edital",
+  20 de todos. O progresso é o mesmo das Questões. Em `src/data/edital-gerencia.json`, cada conteúdo escolhe as
+  perguntas por `areas`, `temas` (`área/tema`), `ids`, `excetoTemas` e `exceto`; uma pergunta pode estar em mais de um
+  conteúdo. O `verify` confere áreas, temas e ids e se todo conteúdo tem ao menos uma pergunta.
 
   O progresso fica neste navegador (`hangar.questoes`: 0 = errou, 1 = quase, 2–4 = acertou; "já sabe" = 2+), com
   "Zerar meu progresso" (as salvas continuam). A busca geral também acha as perguntas e abre a questão no banco.

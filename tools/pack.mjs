@@ -47,6 +47,7 @@ const DADOS = {
   trilha: dados('trilha'),
   treinamentos: dados('treinamentos'),
   questoes: dados('questoes'),
+  editalGerencia: dados('edital-gerencia'),
   produtiva: dados('produtiva'),
 };
 

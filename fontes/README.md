@@ -12,6 +12,7 @@ fontes/
   ciep/<slug>.md       documento do CIEP que reformula um escopo, guardado como veio (o hash vai em fontes[])
   ciep/<slug>.txt      texto de um material do CIEP que não está no Drive (ex.: o dashboard de Diagnóstico de Cultura)
   questoes-sabatinas.json  perguntas das sabatinas do trainee aprovadas para o banco do PSGP, com gabarito (seção 8)
+  questoes-edital-gerencia.json  perguntas escritas para os conteúdos do edital de gerência, com gabarito (seção 8)
 ```
 
 ## 1. Extrair do Drive
@@ -305,3 +306,9 @@ oficinas do Hangar (campo `gabaritos` do arquivo). Por isso não levam mais o av
 - **Reimportar o Anki:** o mesmo script junta as perguntas das sabatinas de novo; os ids delas (q5000000NN) são
   fixos, então o progresso salvo no navegador continua valendo.
 - O `verify` falha se o banco e o arquivo divergirem, se faltar a revisão aprovada ou se uma ficha citada não existir.
+
+**Perguntas do edital de gerência** (`fontes/questoes-edital-gerencia.json`, `origem: "edital"`): as que faltavam no
+banco para os conteúdos do edital (indicadores de CS, pessoas e liderança, cases e conflitos, cronogramas, serviços da
+Produtiva e ferramentas inovadoras), escritas em 2026-12-06 a pedido do responsável pelo Hangar (campo `pedido`), com
+gabarito direto e as fichas da Biblioteca que o sustentam. Os temas novos (`temasNovos`) entram nas áreas do banco. Para
+mudar uma delas, edite o arquivo e rode `python3 tools/anki-questoes.py --so-extras`, que refaz as dos dois arquivos.

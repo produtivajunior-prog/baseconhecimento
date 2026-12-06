@@ -1,7 +1,7 @@
 {
  "titulo": "Banco de questões do PSGP",
- "fonte": "Baralho Anki \"PSGP\" usado na preparação para o Processo Seletivo de Gerentes de Projetos + perguntas recorrentes das sabatinas do trainee (25.1 a 26.2)",
- "atualizado": "2026-12-01",
+ "fonte": "Baralho Anki \"PSGP\" usado na preparação para o Processo Seletivo de Gerentes de Projetos + perguntas recorrentes das sabatinas do trainee (25.1 a 26.2) + perguntas escritas para os conteúdos do edital de gerência (Capacitação › Edital de Gerência)",
+ "atualizado": "2026-12-06",
  "areas": [
   {
    "id": "revisao-geral",
@@ -59,6 +59,14 @@
      "nome": "Conceitos básicos"
     },
     {
+     "id": "cronogramas",
+     "nome": "Cronogramas"
+    },
+    {
+     "id": "ferramentas-inovadoras",
+     "nome": "Ferramentas Inovadoras"
+    },
+    {
      "id": "gestao-hibrida",
      "nome": "Gestão Híbrida"
     },
@@ -71,12 +79,20 @@
      "nome": "Jornada do Projeto"
     },
     {
+     "id": "lideranca-e-pessoas",
+     "nome": "Liderança e Gestão de Pessoas"
+    },
+    {
      "id": "metodologias-ageis",
      "nome": "Metodologias Ágeis"
     },
     {
      "id": "pmbok",
      "nome": "PMBOK"
+    },
+    {
+     "id": "conflitos-e-cases",
+     "nome": "Resolução de Cases e Conflitos"
     },
     {
      "id": "rotina-do-gerente-e-ferramentas",
@@ -163,6 +179,10 @@
     {
      "id": "producao",
      "nome": "Produção"
+    },
+    {
+     "id": "visao-geral",
+     "nome": "Visão geral dos serviços"
     }
    ]
   },

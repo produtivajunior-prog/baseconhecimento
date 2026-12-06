@@ -84,12 +84,14 @@ class Component extends DCLogic {
   // Trilha do primeiro projeto e glossário — src/data/trilha.json.
   TRILHA = DADOS.trilha || { passos: [], glossario: [] };
   TREINOS = DADOS.treinamentos || [];
+  // Página "Edital de Gerência" (src/data/edital-gerencia.json): os conteúdos do edital e as perguntas do banco de cada um.
+  EDITAL = DADOS.editalGerencia || { conteudos: [] };
   GRUPOS_NAV = [
     { key:'home', label:'Início', telas:['home'] },
     { key:'biblioteca', label:'Biblioteca', telas:['biblioteca','conteudo','recomendar'] },
     { key:'escopos', label:'Escopos', telas:['escopos'] },
     { key:'cases', label:'Cases', telas:['cases','case','novo-case'] },
-    { key:'capacitacao', label:'Capacitação', sub:[{ key:'treinamentos', label:'Treinamentos' }, { key:'questoes', label:'Questões do PSGP' }] },
+    { key:'capacitacao', label:'Capacitação', sub:[{ key:'treinamentos', label:'Treinamentos' }, { key:'questoes', label:'Questões do PSGP' }, { key:'edital', label:'Edital de Gerência' }] },
     { key:'produtiva', label:'A Produtiva', sub:[{ key:'comece', label:'Comece aqui' }, { key:'produtiva', label:'Como funciona' }, { key:'auxilios', label:'Auxílios e reembolsos' }] },
     { key:'cadastrar', label:'Cadastrar', sub:[{ key:'cadastro', label:'Ferramentas e escopos' }, { key:'docs', label:'Gerar documentação' }] },
   ].map(g => ({ ...g, telas: g.telas || g.sub.map(x => x.key) }));
@@ -744,7 +746,7 @@ class Component extends DCLogic {
           open: () => this.openEscopo(e.id) })) },
       { key:'glossario', label:'Glossário', itens: (this.TRILHA.glossario || []).map(g => ({ titulo: g.sigla + (g.nome ? ' — ' + g.nome : ''), sub: 'Glossário',
           textos: [g.sigla, g.nome, g.definicao], open: () => this.irParaTela('comece', 'glossario', { glossQuery: g.sigla }) })) },
-      { key:'questoes', label:'Questões do PSGP', itens: this.QUESTOES.cards.map(c => ({ titulo: c.pergunta, sub: 'Questão · ' + this.qNomeArea(c) + (c.origem === 'sabatinas' ? ' · Sabatinas' : ''),
+      { key:'questoes', label:'Questões do PSGP', itens: this.QUESTOES.cards.map(c => ({ titulo: c.pergunta, sub: 'Questão · ' + this.qNomeArea(c) + this.qSufixoOrigem(c),
           textos: [c.pergunta, c.resposta], open: () => this.qAbrirBusca(c.id) })) },
       { key:'treinamentos', label:'Treinamentos', itens: this.TREINOS.flatMap(t => (t.modulos || []).map((m, i) => ({ titulo: m.titulo, sub: 'Treinamento ' + t.titulo + ' · módulo ' + (i + 1),
           textos: [m.titulo, m.resumo, ...this.textosDe(m.blocos), ...(m.quiz || []).map(q => q.pergunta)], open: () => this.abrirTreino(t.id, i) }))) },
@@ -1066,6 +1068,7 @@ class Component extends DCLogic {
       case 'produtiva': return '#/produtiva';
       case 'auxilios': return '#/auxilios';
       case 'questoes': return '#/questoes';
+      case 'edital': return '#/edital-gerencia';
       case 'treinamentos': return s.treinoId ? '#/treinamento/' + s.treinoId + '/' + ((s.treinoMod || 0) + 1) : '#/treinamentos';
       case 'monitoramento': return '#/monitoramento';
       default: return '#/';
@@ -1091,6 +1094,7 @@ class Component extends DCLogic {
     else if (tela === 'produtiva') this.nav('produtiva');
     else if (tela === 'auxilios') this.nav('auxilios');
     else if (tela === 'questoes') this.nav('questoes');
+    else if (tela === 'edital-gerencia') this.nav('edital');
     else if (tela === 'treinamentos') this.setState({ screen: 'treinamentos', treinoId: null });
     else if (tela === 'treinamento' && this.TREINOS.some(t => t.id === id)) this.abrirTreino(id, (Number(acao) || 1) - 1);
     else if (tela === 'monitoramento') this.abrirMonitoramento();
@@ -1279,7 +1283,8 @@ class Component extends DCLogic {
   // e hangar.questoes.salvas = { <id>: true }. As perguntas são abertas: "Ver resposta" mostra o gabarito e a pessoa marca como foi.
   qNomeArea(c) { const a = this.QUESTOES.areas.find(x => x.id === c.area); const t = a && (a.temas || []).find(x => x.id === c.tema); return (a ? a.nome : '') + (t ? ' › ' + t.nome : ''); }
   qCodigo(c) { return 'Q' + c.id.slice(-6); }
-  qDaOrigem(c, o) { return o === 'sabatinas' ? c.origem === 'sabatinas' : o === 'anki' ? !c.origem : true; }
+  qDaOrigem(c, o) { return o === 'sabatinas' ? c.origem === 'sabatinas' : o === 'edital' ? c.origem === 'edital' : o === 'anki' ? !c.origem : true; }
+  qSufixoOrigem(c) { return c.origem === 'sabatinas' ? ' · Sabatinas' : c.origem === 'edital' ? ' · Edital' : ''; }
   qEmbaralhar(a) { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; }
   qStatusDe(n) { return n === undefined ? 'nao' : n === 0 ? 'errei' : n === 1 ? 'quase' : 'acertei'; }
   // Questões que aparecem na lista. As que a pessoa acabou de marcar (qFixos) continuam na lista até mudar o filtro,
@@ -1293,7 +1298,7 @@ class Component extends DCLogic {
     return cs.filter(c => (s.qArea === 'todas' || c.area === s.qArea) && (!temas.length || temas.includes(c.tema)) && this.qDaOrigem(c, s.qOrigem)
       && (fixos[c.id] || s.qStatus === 'todas' || this.qStatusDe(prog[c.id]) === s.qStatus));
   }
-  qFiltro(mudanca) { this.setState(st => ({ ...mudanca, qPag: 1, qFixos: {}, qSoIds: null, qAbertas: mudanca.qAba && mudanca.qAba !== st.qAba ? {} : st.qAbertas })); }
+  qFiltro(mudanca) { this.setState(st => ({ ...mudanca, qPag: 1, qFixos: {}, qSoIds: null, qSoTitulo: null, qAbertas: mudanca.qAba && mudanca.qAba !== st.qAba ? {} : st.qAbertas })); }
   qNota(id, nota) {
     const prog = { ...(this.state.qProg || {}) }; const antes = prog[id];
     prog[id] = nota === 'acertei' ? (antes === undefined ? 2 : Math.min(4, Math.max(2, antes + 1))) : nota === 'quase' ? 1 : 0;
@@ -1308,7 +1313,7 @@ class Component extends DCLogic {
     if (this.showToast) this.showToast(salvas[id] ? 'Salva em Meu caderno.' : 'Removida de Meu caderno.');
   }
   qAbrirBusca(id) {
-    this.setState({ screen: 'questoes', qAba: 'banco', qSoIds: [id], qAbertas: {}, qPag: 1, qSessao: null });
+    this.setState({ screen: 'questoes', qAba: 'banco', qSoIds: [id], qSoTitulo: null, qAbertas: {}, qPag: 1, qSessao: null });
     if (typeof window !== 'undefined') window.scrollTo(0, 0);
   }
   // Simulado: perguntas aleatórias da área escolhida, uma por vez, com o percentual de acerto no fim.
@@ -1317,6 +1322,38 @@ class Component extends DCLogic {
     const ids = this.qEmbaralhar(pool).slice(0, s.qSimQtd).map(c => c.id);
     this.setState({ qSessao: { fila: ids, feitas: 0, total: ids.length, placar: { acertei: 0, quase: 0, errei: 0 }, fim: ids.length === 0 }, qMostrar: false });
     if (typeof window !== 'undefined') window.scrollTo(0, 0);
+  }
+  // Edital de Gerência: abre no banco só as perguntas de um conteúdo, ou um simulado com elas (até 10, ou 20 no geral).
+  editalIds(c) {
+    const areas = new Set(c.areas || []), temas = new Set(c.temas || []), excT = new Set(c.excetoTemas || []);
+    const ids = new Set(c.ids || []), exc = new Set(c.exceto || []);
+    return this.QUESTOES.cards.filter(k => { const at = k.area + '/' + (k.tema || '');
+      return !exc.has(k.id) && ((areas.has(k.area) && !excT.has(at)) || temas.has(at) || ids.has(k.id)); }).map(k => k.id);
+  }
+  qVerConteudo(ids, titulo) {
+    this.setState({ screen: 'questoes', qAba: 'banco', qSoIds: ids, qSoTitulo: titulo, qAbertas: {}, qFixos: {}, qPag: 1, qSessao: null });
+    if (typeof window !== 'undefined') window.scrollTo(0, 0);
+  }
+  qSimuladoDe(ids, titulo, qtd) {
+    const fila = this.qEmbaralhar(ids).slice(0, qtd);
+    this.setState({ screen: 'questoes', qAba: 'simulado', qSoIds: null, qSoTitulo: null, qMostrar: false,
+      qSessao: { fila, feitas: 0, total: fila.length, placar: { acertei: 0, quase: 0, errei: 0 }, fim: fila.length === 0, titulo, doEdital: true } });
+    if (typeof window !== 'undefined') window.scrollTo(0, 0);
+  }
+  editalVals(s) {
+    const prog = s.qProg || {};
+    const conteudos = (this.EDITAL.conteudos || []).map((c, i) => {
+      const ids = this.editalIds(c); const ok = ids.filter(id => (prog[id] || 0) >= 2).length;
+      const titulo = 'Edital de Gerência › ' + (i + 1) + '. ' + c.nome;
+      return { id: c.id, n: i + 1, nome: c.nome, resumo: c.resumo || '', total: ids.length, acertei: ok, pct: ids.length ? Math.round(ok / ids.length * 100) : 0,
+        progressoTexto: ok + ' de ' + ids.length + ' acertadas', verTxt: 'Ver as ' + ids.length + ' perguntas',
+        ver: () => this.qVerConteudo(ids, titulo), simulado: () => this.qSimuladoDe(ids, titulo, 10) };
+    });
+    const todas = [...new Set((this.EDITAL.conteudos || []).flatMap(c => this.editalIds(c)))];
+    const ok = todas.filter(id => (prog[id] || 0) >= 2).length;
+    return { edTitulo: this.EDITAL.titulo || 'Edital de Gerência', edDescricao: this.EDITAL.descricao || '', edConteudos: conteudos, edNConteudos: conteudos.length,
+      edTotal: todas.length, edAcertei: ok, edPct: todas.length ? Math.round(ok / todas.length * 100) : 0,
+      edSimuladoGeral: () => this.qSimuladoDe(todas, 'Edital de Gerência › todos os conteúdos', 20), edIrQuestoes: () => this.nav('questoes') };
   }
   qResponderSimulado(nota) {
     const ses = this.state.qSessao; if (!ses || !ses.fila.length) return;
@@ -1339,7 +1376,8 @@ class Component extends DCLogic {
     const semOrigem = Q.cards.filter(c => (s.qArea === 'todas' || c.area === s.qArea) && (!(s.qTemas || []).length || s.qTemas.includes(c.tema)));
     const doRecorte = semOrigem.filter(c => this.qDaOrigem(c, s.qOrigem));
     const cont = contaStatus(doRecorte);
-    const origemOps = [['todas', 'Todas'], ['anki', 'Baralho Anki'], ['sabatinas', 'Sabatinas']].map(([k, l]) => { const on = (s.qOrigem || 'todas') === k; return {
+    const nEdital = Q.cards.filter(c => c.origem === 'edital').length;
+    const origemOps = [['todas', 'Todas'], ['anki', 'Baralho Anki'], ['sabatinas', 'Sabatinas']].concat(nEdital ? [['edital', 'Novas do edital']] : []).map(([k, l]) => { const on = (s.qOrigem || 'todas') === k; return {
       label: l, n: semOrigem.filter(c => this.qDaOrigem(c, k)).length, go: () => this.qFiltro({ qOrigem: k }),
       bg: on ? '#1E7C92' : '#fff', cor: on ? '#fff' : '#3C545B', borda: on ? '#1E7C92' : '#DCE7EB', pressed: on ? 'true' : 'false' }; });
     const statusOps = [['todas', 'Todas'], ['nao', 'Não respondidas'], ['acertei', 'Acertei'], ['quase', 'Quase'], ['errei', 'Errei']].map(([k, l]) => ({
@@ -1356,7 +1394,7 @@ class Component extends DCLogic {
       const st = STATUS[this.qStatusDe(prog[c.id])]; const aberta = !!(s.qAbertas || {})[c.id]; const n = prog[c.id];
       const nota = (tipo, cor, bg, borda) => { const sel = aberta && this.qStatusDe(n) === tipo && (s.qFixos || {})[c.id];
         return { go: () => this.qNota(c.id, tipo), bg: sel ? cor : bg, cor: sel ? '#fff' : cor, borda: sel ? cor : borda }; };
-      return { id: c.id, num: (pag - 1) * POR_PAG + k + 1, codigo: this.qCodigo(c), onde: this.qNomeArea(c), daSabatina: c.origem === 'sabatinas', pergunta: c.pergunta, resposta: c.resposta,
+      return { id: c.id, num: (pag - 1) * POR_PAG + k + 1, codigo: this.qCodigo(c), onde: this.qNomeArea(c), daSabatina: c.origem === 'sabatinas', doEdital: c.origem === 'edital', pergunta: c.pergunta, resposta: c.resposta,
         aviso: c.aviso || '', temAviso: !!c.aviso,
         statusTxt: st.txt, statusCor: st.cor, statusBg: st.bg, aberta, fechada: !aberta,
         imagens: aberta ? (c.imagens || []).map(nm => ({ src: Q.imagens[nm] || '' })).filter(i => i.src) : [],
@@ -1375,7 +1413,10 @@ class Component extends DCLogic {
     const tudo = { qArea: 'todas', qTemas: [], qStatus: 'todas', qOrigem: 'todas' };
     return {
       qTotal: Q.cards.length, qAcertou: geral.acertei, qPctAcertou: Q.cards.length ? Math.round(geral.acertei / Q.cards.length * 100) : 0,
-      qNAnki: Q.cards.length - nSabatinas, qNSabatinas: nSabatinas,
+      qNAnki: Q.cards.length - nSabatinas - nEdital, qNSabatinas: nSabatinas, qNEdital: nEdital,
+      qOrigensTexto: (Q.cards.length - nSabatinas - nEdital) + ' do baralho Anki da Produtiva' + (nEdital ? ', ' : ' e ') + nSabatinas + ' dos temas que mais se repetem nas sabatinas do trainee'
+        + (nEdital ? ' e ' + nEdital + ' escritas para os conteúdos do edital de gerência' : ''),
+      qBuscaTitulo: s.qSoTitulo || 'Questão encontrada na busca', qBuscaDoEdital: !!s.qSoTitulo, qVoltarEditalBusca: () => this.setState({ screen: 'edital', qSoIds: null, qSoTitulo: null }),
       qAbas: abas, qAbaBanco: aba === 'banco', qAbaSimulado: aba === 'simulado', qAbaCaderno: aba === 'caderno',
       qDaBusca: !!s.qSoIds, qVerTodas: () => this.qFiltro(tudo), qFiltrosVisiveis: aba === 'banco' && !s.qSoIds,
       qAreaSel: s.qArea, qAreaOps: [{ value: 'todas', label: 'Todas as áreas (' + daOrigem.length + ')' }].concat(Q.areas.map(a => ({ value: a.id, label: a.nome + ' (' + daOrigem.filter(c => c.area === a.id).length + ')' }))),
@@ -1402,7 +1443,8 @@ class Component extends DCLogic {
       qPosLinha: ses ? 'Questão ' + (ses.feitas + 1) + ' de ' + ses.total : '',
       qBarra: ses && ses.total ? Math.round(ses.feitas / ses.total * 100) : 0,
       qAviso: card && card.aviso ? card.aviso : '', qTemAviso: !!(card && card.aviso),
-      qPergunta: card ? card.pergunta : '', qResposta: card ? card.resposta : '', qOnde: card ? this.qCodigo(card) + ' · ' + this.qNomeArea(card) + (card.origem === 'sabatinas' ? ' · Sabatinas' : '') : '',
+      qPergunta: card ? card.pergunta : '', qResposta: card ? card.resposta : '', qOnde: card ? this.qCodigo(card) + ' · ' + this.qNomeArea(card) + this.qSufixoOrigem(card) : '',
+      qSimTitulo: ses && ses.titulo ? ses.titulo : '', qTemSimTitulo: !!(ses && ses.titulo), qSimDoEdital: !!(ses && ses.doEdital), qVoltarEdital: () => this.setState({ screen: 'edital', qSessao: null, qMostrar: false, qSoIds: null, qSoTitulo: null }),
       qImagens: card && s.qMostrar ? (card.imagens || []).map(nm => ({ src: Q.imagens[nm] || '' })).filter(i => i.src) : [],
       qMostrar: !!s.qMostrar, qEscondida: !s.qMostrar, qVerResposta: () => this.setState({ qMostrar: true }),
       qAcertei: () => this.qResponderSimulado('acertei'), qQuase: () => this.qResponderSimulado('quase'), qErrei: () => this.qResponderSimulado('errei'),
@@ -2145,6 +2187,7 @@ class Component extends DCLogic {
       isComece: s.screen==='comece', goComece:()=>this.nav('comece'), ...this.trilhaVals(s, data, dec),
       isTreinamentos: s.screen==='treinamentos', ...this.treinoVals(s),
       isQuestoes: s.screen==='questoes', ...this.questoesVals(s),
+      isEdital: s.screen==='edital', ...this.editalVals(s),
       subnavItens, temSubnav: subnavItens.length > 0,
       isProdutiva: s.screen==='produtiva', isAuxilios: s.screen==='auxilios', ...this.produtivaVals(),
       isMonitoramento: s.screen==='monitoramento', ...this.monitoramentoVals(s),

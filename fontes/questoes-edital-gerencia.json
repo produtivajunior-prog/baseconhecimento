@@ -1,0 +1,18 @@
+{
+  "titulo": "Perguntas escritas para os conteúdos do edital de gerência",
+  "origem": "edital",
+  "fonte": "perguntas escritas para os conteúdos do edital de gerência (Capacitação › Edital de Gerência)",
+  "descricao": "Perguntas que cobrem os conteúdos do edital do PSGP que o baralho Anki e as sabatinas quase não tinham: indicadores de Sucesso do Cliente, gestão de pessoas e liderança, resolução de cases e conflitos, criação e controle de cronogramas, serviços da Produtiva e ferramentas inovadoras citadas na Produtiva. Os gabaritos seguem as fichas da Biblioteca do Hangar e a literatura de referência, no formato direto das respostas do Anki.",
+  "pedido": {
+    "em": "2026-12-06",
+    "nota": "Página Edital de Gerência pedida pelo responsável pelo Hangar, com as perguntas dos 14 conteúdos do edital; as que faltavam no banco foram escritas aqui."
+  },
+  "temasNovos": [
+    {"area": "gestao-de-projetos", "id": "lideranca-e-pessoas", "nome": "Liderança e Gestão de Pessoas"},
+    {"area": "gestao-de-projetos", "id": "conflitos-e-cases", "nome": "Resolução de Cases e Conflitos"},
+    {"area": "gestao-de-projetos", "id": "cronogramas", "nome": "Cronogramas"},
+    {"area": "gestao-de-projetos", "id": "ferramentas-inovadoras", "nome": "Ferramentas Inovadoras"},
+    {"area": "escopos", "id": "visao-geral", "nome": "Visão geral dos serviços"}
+  ],
+  "cards": []
+}

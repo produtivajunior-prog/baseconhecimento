@@ -816,6 +816,28 @@ check(await page.evaluate(() => !window.va && !document.querySelector('script[sr
   check(/Treinamentos/i.test(await texto()) && /Treinamento Gestão de Estoque · módulo 5/.test(await texto()), 'busca geral acha os módulos do treinamento');
   await page.keyboard.press('Escape'); await page.waitForTimeout(150);
 }
+// ---- Edital de Gerência: os 14 conteúdos do edital, cada um com as perguntas do banco, ver e simulado por conteúdo ----
+{
+  await menu(page, 'Capacitação', 'Edital de Gerência');
+  const conts = page.locator('[data-edital-conteudo]');
+  check(/#\/edital-gerencia$/.test(await page.evaluate(() => location.hash)) && (await conts.count()) === 14
+    && /São 14 conteúdos/.test(await page.locator('[data-edital-intro]').innerText()), 'Capacitação › Edital de Gerência abre os 14 conteúdos do edital');
+  await conts.nth(2).locator('[data-edital-ver]').click(); await page.waitForTimeout(400);
+  check(/#\/questoes$/.test(await page.evaluate(() => location.hash)) && /3\. Sucesso do Cliente/.test(await page.locator('[data-q-busca-titulo]').innerText())
+    && /10 leis do CS/.test(await page.locator('[data-q-lista], #q-lista').first().innerText()) && (await page.locator('[data-q-selo-edital]').count()) > 0,
+    '"Ver as perguntas" do conteúdo 3 abre no banco as perguntas de Sucesso do Cliente, com as novas do edital marcadas');
+  await page.locator('[data-q-voltar-edital]').click(); await page.waitForTimeout(300);
+  check((await conts.count()) === 14, '"← Voltar ao edital" volta para a lista de conteúdos');
+  await conts.nth(4).locator('[data-edital-simulado]').click(); await page.waitForTimeout(400);
+  check(/5\. Metodologias Ágeis/.test(await page.locator('[data-q-sim-titulo]').innerText()) && /Questão 1 de 10/.test(await page.locator('[data-q-pos]').innerText()),
+    '"Simulado deste conteúdo" sorteia 10 perguntas do conteúdo');
+  await page.evaluate(() => { location.hash = '#/edital-gerencia'; }); await page.waitForTimeout(400);
+  await page.locator('[data-edital-simulado-geral]').click(); await page.waitForTimeout(400);
+  check(/todos os conteúdos/.test(await page.locator('[data-q-sim-titulo]').innerText()) && /Questão 1 de 20/.test(await page.locator('[data-q-pos]').innerText()),
+    '"Simulado do edital" sorteia 20 perguntas de todos os conteúdos');
+  await page.getByRole('button', { name: '← Sair do simulado' }).click(); await page.waitForTimeout(200);
+}
+
 // ---- Oficinas de Escopos (grupos, tabelas, exercício com gabarito), slides dos treinamentos ----
 {
   const VERCEL = 'https://hangar-produtiva.vercel.app/materiais/';

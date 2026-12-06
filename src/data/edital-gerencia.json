@@ -1,0 +1,380 @@
+{
+  "titulo": "Edital de Gerência",
+  "descricao": "Os conteúdos do edital do Processo Seletivo de Gerentes de Projetos (PSGP), cada um com as perguntas do banco de questões que tratam dele.",
+  "conteudos": [
+    {
+      "id": "pmbok",
+      "nome": "Conceitos básicos do PMBOK",
+      "resumo": "O que é o guia e por que não é metodologia, as edições 6 e 7, áreas de conhecimento, grupos de processos, princípios e domínios de performance.",
+      "temas": [
+        "gestao-de-projetos/pmbok"
+      ],
+      "ids": [
+        "q429244682",
+        "q429251168",
+        "q430109399",
+        "q430937777",
+        "q316433529",
+        "q318103278",
+        "q318112998",
+        "q318125259",
+        "q318133132",
+        "q808552456"
+      ]
+    },
+    {
+      "id": "jornada-do-projeto",
+      "nome": "Jornada do Projeto na Produtiva",
+      "resumo": "As etapas do projeto na Produtiva, da configuração e demandas iniciais à pós-finalização, os rituais (RAV, RAP, RAC e RAF) e a rotina do gerente.",
+      "temas": [
+        "gestao-de-projetos/jornada-do-projeto"
+      ],
+      "ids": [
+        "q430017335",
+        "q533843474",
+        "q533861911",
+        "q533881290"
+      ]
+    },
+    {
+      "id": "sucesso-do-cliente",
+      "nome": "Sucesso do Cliente (10 leis do CS e indicadores)",
+      "resumo": "As 10 leis do Customer Success, a rotina de CS nos projetos e os indicadores: NPS, CSAT, CES, churn, retenção e health score.",
+      "temas": [
+        "gestao-de-projetos/cs"
+      ],
+      "ids": [
+        "q548022004",
+        "q430911538",
+        "q318042968",
+        "q548119922",
+        "q296951511"
+      ]
+    },
+    {
+      "id": "gerenciamento-de-projetos",
+      "nome": "Conceitos gerais sobre o gerenciamento de projetos",
+      "resumo": "Projeto e processo, triângulo de ferro, teoria das restrições, metodologia e framework, gestão de riscos e gestão híbrida.",
+      "temas": [
+        "gestao-de-projetos/gestao-de-riscos",
+        "gestao-de-projetos/gestao-hibrida"
+      ],
+      "ids": [
+        "q429977744",
+        "q312558580",
+        "q548210582",
+        "q430931077",
+        "q316450862",
+        "q548181969",
+        "q318167154",
+        "q429395696",
+        "q521316701",
+        "q429364164",
+        "q318155400"
+      ]
+    },
+    {
+      "id": "metodologias-ageis",
+      "nome": "Metodologias Ágeis (com destaque para o Scrum)",
+      "resumo": "O Manifesto Ágil, o Scrum (papéis, eventos, artefatos e como a Produtiva o aplica), Kanban, Lean e Design Sprint, e a diferença entre a visão tradicional e a ágil.",
+      "temas": [
+        "gestao-de-projetos/scrum",
+        "gestao-de-projetos/metodologias-ageis"
+      ],
+      "ids": [
+        "q548242213",
+        "q548284292",
+        "q430121902",
+        "q430520065",
+        "q430226323",
+        "q430854865",
+        "q429462443",
+        "q430365851",
+        "q429406577",
+        "q430085200",
+        "q318196635",
+        "q808572931",
+        "q429387130"
+      ],
+      "exceto": [
+        "q544832042",
+        "q544924118"
+      ]
+    },
+    {
+      "id": "pessoas-e-lideranca",
+      "nome": "Gestão de Pessoas e Liderança",
+      "resumo": "Estilos de liderança e o MLQ-6S, liderança situacional, feedback (CNV, sanduíche, 1:1 e CPC), CFR, delegação, motivação e desenvolvimento da equipe.",
+      "temas": [
+        "gestao-de-projetos/lideranca-e-pessoas"
+      ],
+      "ids": [
+        "q429258847",
+        "q081271746",
+        "q081307669",
+        "q430761050",
+        "q306921064",
+        "q500000052",
+        "q430694420"
+      ]
+    },
+    {
+      "id": "cases-e-conflitos",
+      "nome": "Resolução de cases e conflitos",
+      "resumo": "Estilos de gestão de conflitos e situações de projeto: cliente insatisfeito, pedido fora do escopo, dados que não chegam, conflito e atraso na equipe, e como estruturar a resposta a um case.",
+      "temas": [
+        "gestao-de-projetos/conflitos-e-cases"
+      ],
+      "ids": [
+        "q500000052",
+        "q429728736",
+        "q564231013"
+      ]
+    },
+    {
+      "id": "cronogramas",
+      "nome": "Criação e controle de cronogramas",
+      "resumo": "Como montar o cronograma (EAP, sequência, durações e caminho crítico), o cronograma em sprints da Produtiva e o controle durante a execução.",
+      "temas": [
+        "gestao-de-projetos/cronogramas"
+      ],
+      "ids": [
+        "q533646997",
+        "q533677090"
+      ]
+    },
+    {
+      "id": "servicos-da-produtiva",
+      "nome": "Serviços realizados pela Produtiva Júnior",
+      "resumo": "Os escopos de consultoria da Produtiva por área, as etapas de cada um, a ordem entre escopos e como ligar a dor do cliente ao escopo certo.",
+      "areas": [
+        "escopos"
+      ],
+      "ids": [
+        "q318515477",
+        "q430387226",
+        "q430064944",
+        "q312409579",
+        "q430045226",
+        "q315132543",
+        "q429236057",
+        "q500000011",
+        "q500000045",
+        "q500000049"
+      ]
+    },
+    {
+      "id": "gestao-estrategica",
+      "nome": "Conceitos da Gestão Estratégica",
+      "resumo": "Diretrizes estratégicas, ferramentas de análise (SWOT, PESTAL, Porter, BMC, Lean Canvas), acompanhamento estratégico (BSC, OKR), cultura, estrutura organizacional, comercial e sincronismo organizacional.",
+      "areas": [
+        "gestao-estrategica"
+      ],
+      "ids": [
+        "q429265317",
+        "q305839482",
+        "q305917916",
+        "q306046580",
+        "q316132427",
+        "q429453856",
+        "q312083823",
+        "q429447262",
+        "q312144489",
+        "q305546173",
+        "q429831121",
+        "q311966607",
+        "q305687579",
+        "q318090879",
+        "q429837355",
+        "q430459545",
+        "q311813207",
+        "q430986964",
+        "q306245403",
+        "q431013567",
+        "q316158307",
+        "q318399557",
+        "q318277008",
+        "q429783167",
+        "q318335484",
+        "q429817078",
+        "q318227723"
+      ]
+    },
+    {
+      "id": "processos-e-producao",
+      "nome": "Conceitos da Gestão de Processos e gestão da produção",
+      "resumo": "Mapeamento e modelagem de processos (BPMN, ASME, SIPOC, BPM), Lean, PCP, previsão de demanda, capacidade produtiva, gestão de estoque e layout.",
+      "areas": [
+        "gestao-da-producao"
+      ],
+      "excetoTemas": [
+        "gestao-da-producao/qualidade-e-melhoria-continua"
+      ],
+      "ids": [
+        "q429289760",
+        "q316012290",
+        "q429310658",
+        "q430241514",
+        "q430894745",
+        "q302905431",
+        "q429435939",
+        "q313043195",
+        "q316813766",
+        "q316861241",
+        "q316762882",
+        "q429752802",
+        "q430716220",
+        "q317857919",
+        "q317877413",
+        "q316534029",
+        "q316573181",
+        "q316609506",
+        "q289486946",
+        "q289802887",
+        "q290548046",
+        "q290599885",
+        "q291098992",
+        "q430024680",
+        "q429770698",
+        "q312947448",
+        "q429859558",
+        "q312858524",
+        "q430503144",
+        "q312234058",
+        "q316329438",
+        "q287017713",
+        "q287132690",
+        "q287837077",
+        "q429915703",
+        "q429939050",
+        "q430419274",
+        "q291336165",
+        "q291473666",
+        "q291518972",
+        "q295579969",
+        "q296114863",
+        "q296300581",
+        "q429340640",
+        "q429346800",
+        "q430724618",
+        "q316488475",
+        "q430998178",
+        "q430945805",
+        "q429932784",
+        "q312786743",
+        "q429958093",
+        "q316507867",
+        "q429969749",
+        "q429304218",
+        "q429329474",
+        "q429950867",
+        "q430711010",
+        "q313422545",
+        "q316273915",
+        "q316315477",
+        "q297954465",
+        "q298056194",
+        "q298450894",
+        "q298663970",
+        "q430036802",
+        "q312521645",
+        "q430347080",
+        "q318059702",
+        "q430510512",
+        "q312190040"
+      ]
+    },
+    {
+      "id": "ferramentas-da-qualidade",
+      "nome": "Conceitos de ferramentas da qualidade",
+      "resumo": "As 7 ferramentas da qualidade (Ishikawa, Pareto, folha de verificação, carta de controle e outras), 5 porquês, FMEA, PDCA, MASP, DMAIC, 5S e as matrizes de priorização (GUT, REI, BASICO, RICE).",
+      "temas": [
+        "gestao-da-producao/qualidade-e-melhoria-continua"
+      ],
+      "ids": [
+        "q430273157",
+        "q312309704",
+        "q520228747",
+        "q430924462",
+        "q430451457",
+        "q296350854",
+        "q296453423",
+        "q296470040",
+        "q520314043",
+        "q520425607",
+        "q520503796",
+        "q520580624",
+        "q521118978",
+        "q521179977",
+        "q430486578",
+        "q311702413",
+        "q544832042",
+        "q544924118",
+        "q429925924",
+        "q302937435",
+        "q316408839",
+        "q521738904",
+        "q521830792",
+        "q521773478",
+        "q500000051",
+        "q521463598",
+        "q521556418",
+        "q521702337",
+        "q521880549"
+      ]
+    },
+    {
+      "id": "gestao-financeira",
+      "nome": "Conceitos da Gestão Financeira",
+      "resumo": "Regimes contábeis, DRE, fluxo de caixa e balanço, custeio e precificação, ponto de equilíbrio, indicadores, planejamento financeiro e estudo de viabilidade (TMA, VPL, TIR, payback).",
+      "areas": [
+        "gestao-financeira"
+      ],
+      "ids": [
+        "q303060101",
+        "q303296575",
+        "q429764399",
+        "q315304112",
+        "q430743042",
+        "q315072139",
+        "q430956242",
+        "q303480597",
+        "q430978863",
+        "q429271303",
+        "q429866789",
+        "q315210219",
+        "q429427493",
+        "q429744330",
+        "q315622127",
+        "q429278461",
+        "q316023650",
+        "q316082096",
+        "q429417293",
+        "q315866013",
+        "q429823217",
+        "q429875998",
+        "q315172245",
+        "q430703496",
+        "q304334162"
+      ]
+    },
+    {
+      "id": "ferramentas-inovadoras",
+      "nome": "Ferramentas inovadoras aplicadas ou citadas na Produtiva",
+      "resumo": "IA e engenharia de prompt, automação com n8n e Google Apps Script, dashboards no Looker Studio, apresentações no Canva, Design Thinking, Design Sprint, UX Research Canvas, OKR, RICE e gamificação.",
+      "temas": [
+        "gestao-de-projetos/ferramentas-inovadoras",
+        "gestao-estrategica/estruturacao-e-implementacao-de-gameficacao"
+      ],
+      "ids": [
+        "q806659330",
+        "q521773478",
+        "q520854796",
+        "q080381767",
+        "q519451581",
+        "q500000028",
+        "q500000029"
+      ]
+    }
+  ]
+}

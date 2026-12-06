@@ -3,7 +3,7 @@
 anki-questoes.py — gera src/data/questoes.json a partir do baralho Anki do PSGP.
 
     python3 tools/anki-questoes.py <ANKI PSGP.colpkg | pasta extraída> [--saida src/data/questoes.json] [--baralho PSGP]
-    python3 tools/anki-questoes.py --so-extras      # sem o Anki: só refaz as perguntas de fontes/questoes-sabatinas.json
+    python3 tools/anki-questoes.py --so-extras      # sem o Anki: só refaz as perguntas de fora do Anki (fontes/questoes-*.json)
 
 A entrada pode ser o próprio .colpkg (ou o .colpkg.zip do WhatsApp) ou a pasta com o que tem dentro dele:
 collection.anki21b (ou collection.anki21 / .anki2), o arquivo `media` e as figuras numeradas (0, 1, 2…).
@@ -14,8 +14,9 @@ O que ele faz:
     não junta), tabelas de uma coluna viram uma etapa por linha, sem linhas vazias sobrando;
   - converte as figuras para WebP de até 1000 px (precisa do ffmpeg; sem ele, embute o arquivo original);
   - mantém o id de cada pergunta (q + fim do id da nota no Anki), então o progresso salvo no navegador continua valendo;
-  - junta as perguntas aprovadas fora do Anki (fontes/questoes-sabatinas.json, as recorrentes das sabatinas do
-    trainee), com `origem` marcada e o id fixo do arquivo. Reimportar o Anki não as perde.
+  - junta as perguntas de fora do Anki (fontes/questoes-sabatinas.json, as recorrentes das sabatinas do trainee, e
+    fontes/questoes-edital-gerencia.json, as escritas para os conteúdos do edital de gerência), com `origem` marcada e o
+    id fixo do arquivo. Reimportar o Anki não as perde.
 
 Precisa do pacote zstandard para o formato novo do Anki (pip install zstandard). Depois: node tools/pack.mjs && node tools/verify.mjs
 """
@@ -25,7 +26,7 @@ from html.parser import HTMLParser
 
 ORDEM_AREAS = ['revisao-geral', 'gestao-estrategica', 'gestao-de-projetos', 'gestao-financeira', 'gestao-da-producao', 'escopos', 'quiz-de-leal']
 RECUO = '\x01'  # vira espaço não separável no fim (o CSS white-space:pre-line não junta)
-EXTRAS = os.path.join(os.path.dirname(__file__), '..', 'fontes', 'questoes-sabatinas.json')
+EXTRAS = [os.path.join(os.path.dirname(__file__), '..', 'fontes', n) for n in ('questoes-sabatinas.json', 'questoes-edital-gerencia.json')]
 
 
 def zstd(dados):
@@ -174,14 +175,27 @@ def figura_webp(origem, tmp):
     return destino if r.returncode == 0 and os.path.exists(destino) else None
 
 
-def mesclar_extras(saida, caminho):
-    """Junta ao banco as perguntas aprovadas fora do Anki (ex.: fontes/questoes-sabatinas.json).
+def mesclar_extras(saida, caminhos):
+    """Junta ao banco cada arquivo de perguntas de fora do Anki (fontes/questoes-*.json) e devolve quantas entraram."""
+    base = saida['fonte'].split(' + ')[0]
+    fontes, n = [], 0
+    for caminho in caminhos:
+        k, fonte = mesclar_um(saida, caminho)
+        n += k
+        if fonte:
+            fontes.append(fonte)
+    saida['fonte'] = ' + '.join([base] + fontes)
+    return n
+
+
+def mesclar_um(saida, caminho):
+    """Junta ao banco as perguntas de um arquivo de fora do Anki (ex.: fontes/questoes-sabatinas.json).
 
     Cada uma entra com `origem` (ex.: "sabatinas") e o id fixo do arquivo, então o progresso salvo no navegador continua
     valendo. As que já estavam no banco com essa origem saem antes: rodar de novo não duplica nada. Os temas novos do
     arquivo entram na área indicada, em ordem alfabética com os do Anki."""
     if not os.path.exists(caminho):
-        return 0
+        return 0, None
     ext = json.load(open(caminho, encoding='utf8'))
     origem = ext['origem']
     areas = {a['id']: a for a in saida['areas']}
@@ -196,8 +210,7 @@ def mesclar_extras(saida, caminho):
         aviso = c.get('aviso', ext.get('aviso'))  # ex.: gabarito ainda em validação; aparece embaixo da resposta
         saida['cards'].append({'id': c['id'], 'area': c['area'], 'tema': c['tema'], 'origem': origem,
                                'pergunta': c['pergunta'], 'resposta': c['resposta'], **({'aviso': aviso} if aviso else {})})
-    saida['fonte'] = saida['fonte'].split(' + ')[0] + ' + ' + ext['fonte']
-    return len(ext['cards'])
+    return len(ext['cards']), ext['fonte']
 
 
 def gravar(saida, caminho, n_extras):
@@ -213,9 +226,11 @@ def main():
     ap.add_argument('--saida', default=os.path.join(os.path.dirname(__file__), '..', 'src', 'data', 'questoes.json'))
     ap.add_argument('--baralho', default='PSGP')
     ap.add_argument('--data', default=date.today().isoformat(), help='data de atualização gravada no JSON (AAAA-MM-DD)')
-    ap.add_argument('--extras', default=EXTRAS, help='perguntas aprovadas fora do Anki que entram junto (padrão: fontes/questoes-sabatinas.json)')
+    ap.add_argument('--extras', action='append', help='arquivo de perguntas de fora do Anki que entra junto (repita para mais de um; '
+                    'padrão: fontes/questoes-sabatinas.json e fontes/questoes-edital-gerencia.json)')
     ap.add_argument('--so-extras', action='store_true', help='não lê o Anki: refaz só as perguntas de --extras no questoes.json atual')
     args = ap.parse_args()
+    args.extras = args.extras or EXTRAS
     if args.so_extras:
         saida = json.load(open(args.saida, encoding='utf8'))
         n = mesclar_extras(saida, args.extras); saida['atualizado'] = args.data
